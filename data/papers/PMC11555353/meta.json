@@ -1,0 +1,48 @@
+{
+ "id": "PMC11555353",
+ "pmcid": "PMC11555353",
+ "doi": "10.1038/s41467-024-53789-y",
+ "pmid": 39528469,
+ "title": "Evasion of antiviral bacterial immunity by phage tRNAs",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Nov 11;15:9586. doi: 10.1038/s41467-024-53789-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-53789-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11555353/",
+ "caption": "a Genomic comparison of T5 and T5-like phage SP15. The tRNA-rich region (TRR; genomic region of ~8 kb) in T5j and SP15, was missing in T5n and SP15m. Visualized using Clinker41, the TRR is marked in green, and the highlighted TRR in SP15 is outlined with a brown box. This boxed line indicates the specific area chosen for further experiments. b Heatmap depicting the change in the efficiency of plating (EOP) of the phage assay on the bacteria carrying the defense system from Gao et al.3. Bacteria carrying pLG001, labeled as Empty vector, served as the negative control. EOP was calculated by dividing the number of phage plaques on bacteria carrying the defense system by the number of phage plaques on bacteria carrying the empty vector. The names of retrons, specifically Ec67 (Eco2), Ec78 (Eco7), and Ec86 (Eco1), were updated based on the retron classification and nomenclature introduced by Mestre et al.5. The photograph of the spot assay and the phage count graph are provided in Supplementary Fig. 2a, b. c Fragmentation of TRR from SP15. A TRR map, comprising the open reading frame (ORF) indicated in dark green and the tRNA in dark blue, is presented. The numerical annotations above the map correspond to the genomic positions in SP15 (accession number: AP019559). Synthetic fragments of TRR were produced through PCR, assembled into plasmid under pBAD inducible promoter, and subsequently introduced into bacteria that harbor retrons. d Genetic organization of the TRR fragment 6 (F6) and 8 (F8). Heatmap illustrating the EOP of phages on bacteria carrying retron-Eco7 (e) or Eco2 (f) and various TRR fragments; the photograph of the spot assay and the phage count graph are provided in Supplementary Fig. 3a–d. g Heatmap illustrating the EOP of phages on bacteria carrying retron-Eco2 and fragmented F8; the photograph of the spot assay and the phage count graph are provided in Supplementary Fig. 4a, b. h Heatmap illustrating the EOP of phages on bacteria carrying retron-Eco7 and fragmented F8 and F6. The photograph of the spot assay and the phage count graph are presented in Supplementary Fig. 4c–f. The phage assay used to calculate the EOP presented in this figure was performed in triplicate. Source data are provided as a Source Data File.",
+ "caption_title": "Identification of phage genes involved in retron evasion.",
+ "abstract": "Retrons are bacterial genetic elements that encode a reverse transcriptase and, in combination with toxic effector proteins, can serve as antiphage defense systems. However, the mechanisms of action of most retron effectors, and how phages evade retrons, are not well understood. Here, we show that some phages can evade retrons and other defense systems by producing specific tRNAs. We find that expression of retron-Eco7 effector proteins (PtuA and PtuB) leads to degradation of tRNATyr and abortive infection. The genomes of T5 phages that evade retron-Eco7 include a tRNA-rich region, including a highly expressed tRNATyr gene, which confers protection against retron-Eco7. Furthermore, we show that other phages (T1, T7) can use a similar strategy, expressing a tRNALys, to counteract a tRNA anticodon defense system (PrrC170).",
+ "n_figs": 4,
+ "quote": "Synthetic fragments of TRR were produced through PCR, assembled into plasmid under pBAD inducible promoter, and subsequently introduced into bacteria that harbor retrons.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.6,
+ "claim": "A specific genomic region carried by wild-type phages is mapped, by progressive fragmentation and rescue assays, to the particular genes that overcome host defense systems.",
+ "layout": "8 panels: genome comparison top, defense heatmap and fragmentation scheme middle, gene maps and rescue heatmaps below",
+ "tags": [
+  "phage-defense-evasion",
+  "genomic-deletion-mapping",
+  "fragment-rescue-assay",
+  "efficiency-of-plating",
+  "narrowing-to-candidate-genes"
+ ],
+ "panel_mix": [
+  "sequence/alignment",
+  "quantitative plot",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A multi-panel figure that narrows a phenotype down to a few genes. Panel a, across the top, is a wide genome alignment of four related phages. Pink and purple arrows are genes, grey-blue bands link homologous regions, and a green block marks a region missing in two of the phages. A brown box outlines the sub-region chosen for follow-up. Panel b is a tall purple heatmap of infection efficiency for four phages across about 30 defense systems. Panel c is a flow cartoon showing the region cut into nine PCR fragments, cloned into a plasmid and introduced into bacteria that carry the defense. Panel d shows gene maps with small tRNA cloverleaf icons. Panels e to h are small purple heatmaps showing which fragments or single genes restore infection. White cells mean full infection and dark purple means strong blocking.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11555353.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11555353.webp",
+ "img": "cc-by"
+}

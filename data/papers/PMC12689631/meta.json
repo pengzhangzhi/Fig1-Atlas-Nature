@@ -1,0 +1,49 @@
+{
+ "id": "PMC12689631",
+ "pmcid": "PMC12689631",
+ "doi": "10.1038/s41467-025-66896-1",
+ "pmid": 41361167,
+ "title": "Search-and-remove genome editing allows selection of cells by DNA sequence",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Dec 8;16:10985. doi: 10.1038/s41467-025-66896-1",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-66896-1",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12689631/",
+ "caption": "a Strategy of antibiotic selection compared to antinucleic “SNIPE” selection. Unedited cells are colored in gray, cells with the intended edit in green and edited cells with indels in blue. Active antibiotic resistance is shown in rose and dying cells in red. b Strength of single-mismatch cleavage prevention by nucleotide distance from the PAM for Cas930 and Cas12a/Cpf131. The percentage of cleavage prevention is shown as a color gradient from blue (weak prevention) to red (strong prevention). The base positions that are opposite to the PAM (NGG for Cas9, TTTV for Cas12a/Cpf1) on the non-target strand are indicated by purple frames. c Sketch of part of the puromycin resistance gene with a stop codon and surrounding amino acid sequence. Prime editing reverts the stop codon (depicted by red asterisk) to threonine which activates the puromycin resistance. The introduced edit destroys the gRNA target site and prevents SNIPE cleavage of the functional puromycin resistance gene. d PE of 409B2 iPrime stem cells with a stop codon in the puromycin resistance gene can restore the puromycin resistance in successfully edited cells. The mixed cell population is then split for subsequent selection with puromycin or SNIPE. Unedited cells are colored in gray, cells with the intended edit in green, and edited cells with indels in blue. Active antibiotic resistance is shown in rose and dying cells in red. e Genome editing efficiencies for puromycin resistance by PE before selection. PE is depicted in rose, indels in blue, imperfect PE in purple and unedited cells in gray. f Genome editing efficiencies of cells from e selected by SNIPE. g Genome editing efficiencies of cells from e selected by 1 or 1.5 µg/ml puromycin. h Cell death after selection by SNIPE or antibiotic treatment quantified by a resazurin assay. Independent biological replicates were performed (n = 3) and are depicted as dots. Error bars show the s.e.m.",
+ "caption_title": "Comparison of antibiotic selection and antinucleic “SNIPE”.",
+ "abstract": "The selection of cells that have acquired a desired gene edit is often done by the introduction of additional genes that confer drug resistance or encode fluorophores. However, such marker genes can have unintended physiological effects and are not compatible with editing of single nucleotides. Here, we present SNIPE, a method that allows the marker-free selection of edited cells based on single nucleotide differences to unedited cells. SNIPE drastically enriches for cells, which have been precisely edited (median 7-fold). We validate the approach for 42 different edits using Cas9 or Cas12a in different cell types and species. We use it to enrich for combinations of substitutions that change missense mutations carried by all people today back to the ancestral state seen in Neandertals and Denisovans. We also show that it can be used to kill cultured tumor cells with aberrant genotypes and to repair heterozygous tumorigenic mutations.",
+ "n_figs": 5,
+ "quote": "Strategy of antibiotic selection compared to antinucleic “SNIPE” selection. Unedited cells are colored in gray, cells with the intended edit in green",
+ "role": "concept-schematic",
+ "role2": "headline-result",
+ "role_confidence": 0.55,
+ "claim": "A marker-free selection scheme that kills unedited cells by sequence-specific cleavage can enrich precisely edited cells as well as conventional drug selection, without added resistance genes.",
+ "layout": "8 panels: schematic comparison and design rules on top, donut and bar data below",
+ "tags": [
+  "marker-free-selection",
+  "genome-editing-enrichment",
+  "single-nucleotide-discrimination",
+  "prime-editing",
+  "selection-vs-antibiotic"
+ ],
+ "panel_mix": [
+  "schematic",
+  "sequence/alignment",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "data-dense"
+ ],
+ "description": "Top row has four schematic panels. Panel a stacks two cell-flow cartoons, antibiotic selection above and the new sequence-based selection below. Each runs left to right from mixed cells through treatment and cell death to expansion. Gray, green, blue and rose cells mark unedited cells, intended edits, indels and resistance. Panel b is a pair of numbered circle strips along a guide RNA, shaded blue to red for how strongly a single mismatch blocks cleavage at each position, with the PAM outlined. Panel c shows a DNA and amino-acid sequence where a stop codon is edited to threonine, which removes the cleavage site. Panel d is a flow cartoon of the test experiment: edit, split the population, then select by drug or by the new method. The bottom row shows three pairs of donut charts comparing edit outcomes before and after each selection, and a bar chart of cell death with error bars and dots.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12689631.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12689631.webp",
+ "img": "cc-by"
+}

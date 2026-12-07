@@ -1,0 +1,47 @@
+{
+ "id": "PMC10582254",
+ "pmcid": "PMC10582254",
+ "doi": "10.1038/s41467-023-42289-0",
+ "pmid": 37848411,
+ "title": "Visible-to-mid-IR tunable frequency comb in nanophotonics",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Oct 17;14:6549. doi: 10.1038/s41467-023-42289-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-42289-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582254/",
+ "caption": "a Schematic of a doubly resonant optical parametric oscillator fabricated on an X-cut thin-film lithium niobate consisting of a periodically poled region for efficient parametric nonlinear interaction. The waveguides (dimensions: width of 2.5 μm, etch depth of 250 nm) support guided-modes in the mid-infrared corresponding to the idler wave. b Quasi-phase matched parametric gain tuning from visible-to-mid-IR. Phase-matching curves leading to tunable mid-infrared idler emission enabled by optical parametric oscillator devices with slightly different poling periods (Λ) integrated on the same chip. The same chip is capable of producing tunable visible frequency combs thanks to the sum-frequency generation (SFG) process between the pump with the signal and idler waves. Other accompanying up-conversion processes include the second-harmonic (SH) of the signal and the idler. The phase-matching curves for the up-conversion processes are plotted (dotted lines) according to the energy conservation relations and do not strictly satisfy quasi-phase-matching. Some second-harmonic phase-matching curves have been omitted for better clarity. c The emission from the chip overlaps with strong molecular absorption lines in the mid-infrared, covering a spectral window important for molecular spectroscopy. The spectral coverage in the visible includes atomic transition wavelengths corresponding to commonly used trapped ions/ neutral atoms/color centers.",
+ "caption_title": "Ultra-widely tunable frequency combs from nanophotonic parametric oscillators.",
+ "abstract": "Optical frequency comb is an enabling technology for a multitude of applications from metrology to ranging and communications. The tremendous progress in sources of optical frequency combs has mostly been centered around the near-infrared spectral region, while many applications demand sources in the visible and mid-infrared, which have so far been challenging to achieve, especially in nanophotonics. Here, we report widely tunable frequency comb generation using optical parametric oscillators in lithium niobate nanophotonics. We demonstrate sub-picosecond frequency combs tunable beyond an octave extending from 1.5 up to 3.3 μm with femtojoule-level thresholds on a single chip. We utilize the up-conversion of the infrared combs to generate visible frequency combs reaching 620 nm on the same chip. The ultra-broadband tunability and visible-to-mid-infrared spectral coverage of our source highlight a practical and universal path for the realization of efficient frequency comb sources in nanophotonics, overcoming their spectral sparsity.",
+ "n_figs": 4,
+ "quote": "Quasi-phase matched parametric gain tuning from visible-to-mid-IR. Phase-matching curves leading to tunable mid-infrared idler emission",
+ "role": "concept-schematic",
+ "role2": "background-primer",
+ "role_confidence": 0.6,
+ "claim": "A single chip design, tuned by one adjustable parameter, can reach far more spectral regions than prior sources, and these regions matter for applications.",
+ "layout": "3 panels: device schematic top-left, tuning curves right, absorption/transition spectra bottom-left",
+ "tags": [
+  "tunable-frequency-comb",
+  "nonlinear-nanophotonics",
+  "phase-matching-design",
+  "spectral-coverage",
+  "device-concept"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Three panels. Panel (a), top left, is a 3D perspective schematic of a chip: a pink slab on a layered substrate, with a straight pumped waveguide and a looped ring-like resonator. Labels mark the pump input, the poling period Λ along the waveguide, an adiabatic coupler, the depleted pump, and the signal and idler pulses leaving the loop. Panel (b), on the right, is a tall plot of output frequency and wavelength against pump wavelength. It has three stacked bands, labelled sum-frequency, second-harmonic and parametric oscillation. Coloured solid and dashed curves for different poling periods cross grey shaded regions. Panel (c), bottom left, has two spectra: molecular absorption lines in the infrared and vertical lines for atomic transitions in the visible. The eye goes first to the pink chip, then to the curves.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10582254.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10582254.webp",
+ "img": "cc-by"
+}

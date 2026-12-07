@@ -1,0 +1,48 @@
+{
+ "id": "PMC9938118",
+ "pmcid": "PMC9938118",
+ "doi": "10.1038/s41467-023-36634-6",
+ "pmid": 36808136,
+ "title": "Hypothesis-free phenotype prediction within a genetics-first framework",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Feb 17;14:919. doi: 10.1038/s41467-023-36634-6",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-36634-6",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9938118/",
+ "caption": "a Positioning relative to heritability interpretation from two prevailing genetic association analyses2 of many. G2P: Gene-to-phenotype databases, GWA: Genome wide association, PRS: Polygenic risk scores. The colour bar shows the genetic unit of analysis employed by each method. b Framework overview. The method takes an individual’s genetic data as input and produces a list of ontology terms for which the person is a potential outlier. It uses a large background of genomes to which the individual is compared, ontology databases with gene-phenotype relationships, and evolutionary intolerance of mutations in protein domain families encoded by hidden Markov models (HMMs). c Schematic illustration of the genetic landscape for an ontology term (HP:0000834 ‘abnormality of the adrenal glands’) highlighting genomes with high outlier scores. Each node represents a genome, and edges are proportional to genetic distance in eigenspace – in essence, a reduced dimensional feature space between genomes.",
+ "caption_title": "Framework incentive and design.",
+ "abstract": "Cohort-wide sequencing studies have revealed that the largest category of variants is those deemed ‘rare’, even for the subset located in coding regions (99% of known coding variants are seen in less than 1% of the population. Associative methods give some understanding how rare genetic variants influence disease and organism-level phenotypes. But here we show that additional discoveries can be made through a knowledge-based approach using protein domains and ontologies (function and phenotype) that considers all coding variants regardless of allele frequency. We describe an ab initio, genetics-first method making molecular knowledge-based interpretations for exome-wide non-synonymous variants for phenotypes at the organism and cellular level. By using this reverse approach, we identify plausible genetic causes for developmental disorders that have eluded other established methods and present molecular hypotheses for the causal genetics of 40 phenotypes generated from a direct-to-consumer genotype cohort. This system offers a chance to extract further discovery from genetic data after standard tools have been applied.",
+ "n_figs": 6,
+ "quote": "Positioning relative to heritability interpretation from two prevailing genetic association analyses2 of many.",
+ "role": "gap-framing",
+ "role2": "concept-schematic",
+ "role_confidence": 0.5,
+ "claim": "Existing association and database methods cover only the extremes of effect size and frequency, leaving a middle space that a new knowledge-based framework is designed to fill.",
+ "layout": "3 panels: large landscape map left, pipeline schematic top right, network bottom right",
+ "tags": [
+  "rare-variant-interpretation",
+  "genetics-first-framework",
+  "unexplored-middle-ground",
+  "knowledge-based-prediction",
+  "outlier-scoring"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "minimal",
+  "icon-heavy"
+ ],
+ "description": "Three panels. Panel a, on the left, is a two-axis map with allele frequency (rare to common) on the x axis and effect size (low to high) on the y axis. A purple oval at top left marks gene-to-phenotype databases for rare Mendelian variants. A blue oval at bottom right marks association studies and polygenic scores for common small-effect variants. A large orange blur in the middle, labelled with the new method's name, covers the space between them. A colour bar maps genetic units (genome, domain family, gene, variant) to hues. Panel b, top right, is a pipeline: a person and DNA helix feed a boxed system containing a crowd of background genomes, a heat-map-like table and an ontology tree, and the output is a set of phenotype silhouettes. Panel c, bottom right, is a star-like network of genomes. Blue edges show global distance, grey edges show local distance, and node colour runs from yellow to red with outlier score.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC9938118.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC9938118.webp",
+ "img": "cc-by"
+}

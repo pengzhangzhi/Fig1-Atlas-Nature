@@ -1,0 +1,48 @@
+{
+ "id": "PMC11111453",
+ "pmcid": "PMC11111453",
+ "doi": "10.1038/s41467-024-48710-6",
+ "pmid": 38778029,
+ "title": "Origin of the light-induced spin currents in heavy metal/magnetic insulator bilayers",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 May 22;15:4362. doi: 10.1038/s41467-024-48710-6",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-48710-6",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11111453/",
+ "caption": "a Crystal structure of YIG. The blue, green, purple, and red spheres represent the Tet.-Fe3+, Oct.-Fe3+, Dod.-Y3+ and O2- ions, respectively. b Representative θ−2θ XRD pattern for a YIG (180 nm)/GGG film. c AFM images of the processed GGG substrate and a representative YIG (180 nm)/GGG heterostructure. d Normalized hysteresis loops measured with the magnetic field along the in-plane and out-of-plane at 300 K, respectively. Ms is the saturation magnetization.",
+ "caption_title": "Properties of YIG/GGG films.",
+ "abstract": "Light-induced spin currents with the faster response is essential for the more efficient information transmission and processing. Herein, we systematically explore the effect of light illumination energy and direction on the light-induced spin currents in the W/Y3Fe5O12 heterojunction. Light-induced spin currents can be clearly categorized into two types. One is excited by the low light intensity, which mainly involves the photo-generated spin current from spin photovoltaic effect. The other is caused by the high light intensity, which is the light-thermally induced spin current and mainly excited by spin Seebeck effect. Under low light-intensity illumination, light-thermally induced temperature gradient is very small so that spin Seebeck effect can be neglected. Furthermore, the mechanism on spin photovoltaic effect is fully elucidated, where the photo-generated spin current in Y3Fe5O12 mainly originates from the process of spin precession induced by photons. These findings provide some deep insights into the origin of light-induced spin current.",
+ "n_figs": 5,
+ "quote": "Representative θ−2θ XRD pattern for a YIG (180 nm)/GGG film.",
+ "role": "system-qualification",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "The thin-film material system is shown to be high-quality, epitaxial, smooth and magnetically well-behaved, so it is fit for the experiments that follow.",
+ "layout": "4 panels in 2x2 grid: structure and XRD on top, AFM and hysteresis loops below",
+ "tags": [
+  "thin-film-characterization",
+  "epitaxial-quality",
+  "spin-current-origin",
+  "crystal-structure-xrd",
+  "magnetic-hysteresis"
+ ],
+ "panel_mix": [
+  "molecular structure",
+  "quantitative plot",
+  "micrograph/photo"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Four-panel characterization figure of an epitaxial oxide film on a substrate. Panel a, top left, is a 3D ball-and-polyhedra rendering of the crystal lattice. Purple tetrahedra and green octahedra hold red oxygen spheres, with magenta dodecahedral ions. A legend sits at right and axis arrows sit at lower right. Panel b, top right, is an XRD theta-2theta line plot in blue. It has broken axes, and film and substrate peaks are labelled in blue and red text. Panel c, bottom left, shows two side-by-side 5x5 micron AFM height maps in orange-purple false colour. Substrate and film are labelled with RMS roughness values of 0.08 and 0.27 nm, and a colour bar is included. Panel d, bottom right, plots normalized magnetization against field for in-plane (red) and out-of-plane (blue) loops at 300 K, with dual x-axes. The eye goes first to the colourful lattice.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11111453.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11111453.webp",
+ "img": "cc-by"
+}

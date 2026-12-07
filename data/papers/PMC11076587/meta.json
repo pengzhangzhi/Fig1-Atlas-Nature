@@ -1,0 +1,48 @@
+{
+ "id": "PMC11076587",
+ "pmcid": "PMC11076587",
+ "doi": "10.1038/s41467-024-47505-z",
+ "pmid": 38714679,
+ "title": "A comprehensive genetic map of cytokine responses in Lyme borreliosis",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 May 7;15:3795. doi: 10.1038/s41467-024-47505-z",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-47505-z",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11076587/",
+ "caption": "a Overview of the LymeProspect project. Schematic created with BioRender.com. b Heatmap of cytokine-stimulation correlation. Samples were taken at the start of antibiotic treatment. Spearman’s correlation of the cytokine concentrations. c–e Heatmap of the significance of associations. *FDR <0.05, **FDR <0.01, ***FDR <0.001. Created with BioRender.com. c Paired two-sided Wilcoxon signed-rank test of cytokine values before and after antibiotic treatment. d Two-sided Wilcoxon rank-sum test of cytokine responses in patients with disseminated Lyme borreliosis and patients with erythema migrans. e Spearman’s correlation of C6-ELISA, i.e., B. burgdorferi s.l antibody index., and cytokine responses.",
+ "caption_title": "Cytokine responses are organized around the different cytokines measured.",
+ "abstract": "The incidence of Lyme borreliosis has risen, accompanied by persistent symptoms. The innate immune system and related cytokines are crucial in the host response and symptom development. We characterized cytokine production capacity before and after antibiotic treatment in 1,060 Lyme borreliosis patients. We observed a negative correlation between antibody production and IL-10 responses, as well as increased IL-1Ra responses in patients with disseminated disease. Genome-wide mapping the cytokine production allowed us to identify 34 cytokine quantitative trait loci (cQTLs), with 31 novel ones. We pinpointed the causal variant at the TLR1-6-10 locus and validated the regulation of IL-1Ra responses at transcritpome level using an independent cohort. We found that cQTLs contribute to Lyme borreliosis susceptibility and are relevant to other immune-mediated diseases. Our findings improve the understanding of cytokine responses in Lyme borreliosis and provide a genetic map of immune function as an expanded resource.",
+ "n_figs": 6,
+ "quote": "Heatmap of cytokine-stimulation correlation. Samples were taken at the start of antibiotic treatment. Spearman’s correlation of the cytokine concentrations.",
+ "role": "headline-result",
+ "role2": "study-design",
+ "role_confidence": 0.55,
+ "claim": "A patient cohort sampled before and after treatment and ex vivo stimulated shows immune readouts cluster by measured analyte, and shift with treatment, disease stage and antibody level.",
+ "layout": "5 panels: schematic top-left, clustered heatmap top-right, three aligned significance heatmaps below, left-to-right",
+ "tags": [
+  "cohort-overview",
+  "ex-vivo-stimulation",
+  "cytokine-response",
+  "treatment-effect",
+  "heatmap-association"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Panel a is a BioRender-style schematic. A patient group icon sits above a timeline running from baseline through antibiotic treatment to 6 weeks. Below it, a flow shows stimulants (bacterial species, Pam3Cys, LPS, yeast) acting on a cell system (PBMCs or whole blood) that releases four cytokines, which are colour-coded. Panel b is a large red-white-blue Spearman correlation heatmap. Colour bars along its left side mark cytokine, cell system and stimulation, and the block structure follows the cytokine colour bar. Panels c, d and e are three rows of signed log10 p-value heatmaps. Rows are stimulations, split into PBMC and whole-blood groups. Columns are the four cytokines. Panel c shows treatment effect, d shows disseminated disease versus early localized disease at baseline and 6 weeks, and e shows antibody-level correlation at both time points. Red marks positive and blue marks negative associations, with asterisks for significance.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11076587.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11076587.webp",
+ "img": "cc-by"
+}

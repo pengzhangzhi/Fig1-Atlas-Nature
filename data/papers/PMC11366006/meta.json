@@ -1,0 +1,49 @@
+{
+ "id": "PMC11366006",
+ "pmcid": "PMC11366006",
+ "doi": "10.1038/s41467-024-52037-7",
+ "pmid": 39217206,
+ "title": "Targeted isolation of Methanobrevibacter strains from fecal samples expands the cultivated human archaeome",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Aug 31;15:7593. doi: 10.1038/s41467-024-52037-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-52037-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11366006/",
+ "caption": "Enrichment process encompassed strategies without (1) and with (2) bacterial partners. Created with BioRender.com.",
+ "caption_title": "General workflow of the cultivation strategy.",
+ "abstract": "Archaea are vital components of the human microbiome, yet their study within the gastrointestinal tract (GIT) is limited by the scarcity of cultured representatives. Our study presents a method for the targeted enrichment and isolation of methanogenic archaea from human fecal samples. The procedure combines methane breath testing, in silico metabolic modeling, media optimization, FACS, dilution series, and genomic sequencing through Nanopore technology. Additional analyzes include the co-cultured bacteriome, comparative genomics of archaeal genomes, functional comparisons, and structure-based protein function prediction of unknown differential traits. Successful establishment of stable archaeal cultures from 14 out of 16 fecal samples yielded nine previously uncultivated strains, eight of which are absent from a recent archaeome genome catalog. Comparative genomic and functional assessments of Methanobrevibacter smithii and Candidatus Methanobrevibacter intestini strains from individual donors revealed features potentially associated with gastrointestinal diseases. Our work broadens available archaeal representatives for GIT studies, and offers insights into Candidatus Methanobrevibacter intestini genomes’ adaptability in critical microbiome contexts.",
+ "n_figs": 4,
+ "quote": "Enrichment process encompassed strategies without (1) and with (2) bacterial partners.",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.82,
+ "claim": "A single stepwise pipeline, with two parallel enrichment arms, takes samples from pre-screened donors to isolated novel strains.",
+ "layout": "Single vertical flowchart, top-to-bottom, splitting into two numbered arms that rejoin",
+ "tags": [
+  "targeted-isolation-workflow",
+  "enrichment-with-and-without-partners",
+  "cultivation-pipeline",
+  "sequencing-based-confirmation",
+  "method-overview"
+ ],
+ "panel_mix": [
+  "flow/consort diagram",
+  "schematic",
+  "cartoon organism"
+ ],
+ "style": [
+  "icon-heavy",
+  "colorful",
+  "minimal"
+ ],
+ "description": "A tall single-column flowchart with no data plots, drawn in BioRender-style icons. At the top a person blows into a handheld breath analyser reading '>5ppm', labelled as a pre-screening breath test. An arrow leads to a stool icon, which splits into two circled arms. Arm 1 has two culture bottles (MS and MpT1 medium) with antibiotic plus lysozyme. Arm 2 has bottles of the same media co-cultured with two bacterial partners, shown as tan and red rod cartoons. Arm 2 passes into a blue-shaded box with methane and F420 measurements and a FACS sorter icon, then an antibiotic plus lysozyme step. Both arms rejoin at 'enriched Methanobrevibacter', then Sanger screening and Nanopore sequencing, ending in green and orange rods labelled novel strains. The eye goes first to the breath-test person at the top.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11366006.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11366006.webp",
+ "img": "cc-by"
+}

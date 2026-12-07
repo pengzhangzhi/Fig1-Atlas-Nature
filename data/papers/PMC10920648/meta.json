@@ -1,0 +1,48 @@
+{
+ "id": "PMC10920648",
+ "pmcid": "PMC10920648",
+ "doi": "10.1038/s41467-024-45346-4",
+ "pmid": 38453892,
+ "title": "Desymmetric homologating annulation to access chiral pentafulvenes and their application in bioimaging",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Mar 7;15:2101. doi: 10.1038/s41467-024-45346-4",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-45346-4",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920648/",
+ "caption": "A Biologically relevant and electrochromic motifs containing pentafulvenes. B Metal catalyzed enantioselective homologation of cycloalkanones. C Asymmetric vinylogous desymmetrizing annulation of cycloalkanones. D Reaction design for H-bond catalyzed desymmetrizing (4 + 2) annulation. E Asymmetric vinylogous enantioselective homologating annulation between cyclopent-4-ene-1,3-dienone and 3-cyano-4-methylcoumarin.",
+ "caption_title": "Reaction background and our discovery.",
+ "abstract": "The architectural design of polycyclic/multisubstituted pentafulvenes has demonstrated great potential for the development of electrochromic materials and biologically active motifs. Unfortunately, the enantioselective construction of such distinctive cores with all carbon quaternary chiral centers has remained untouched to date. Herein, we disclose an enantioselective homologating annulation of cyclopent-4-ene-dione with 3-cyano-4-methylcoumarins through L-tert-leucine derived thiourea catalysis, affording a wide range of enantioenriched polycyclic multisubstituted embedded aminopentafulvenes with excellent stereocontrol (up to 99:1 er) and chemical yields up to 87%. A detailed photophysical and cytotoxicity analysis of racemic and chiral homologated adducts unveils the exceptional behavior of chiral adducts over their racemic analogs, highlighting the importance of stereoselectivity of the developed scaffolds. A cellular uptake experiment in a mammalian fibroblast cell line confirmed the potential of developed polycyclic aminopentafulvene cores as a highly promising labeling dye that can be utilized for bioimaging without any adverse effects.",
+ "n_figs": 7,
+ "quote": "Asymmetric vinylogous enantioselective homologating annulation between cyclopent-4-ene-1,3-dienone and 3-cyano-4-methylcoumarin.",
+ "role": "gap-framing",
+ "role2": "concept-schematic",
+ "role_confidence": 0.6,
+ "claim": "Prior catalytic strategies for ring homologation and desymmetrizing annulation are laid out, then a new design is shown to unexpectedly yield a different, valuable scaffold.",
+ "layout": "5 boxed panels, 2x2 grid below a wide top banner, reading top-to-bottom",
+ "tags": [
+  "asymmetric-catalysis",
+  "desymmetrization",
+  "prior-art-comparison",
+  "reaction-design",
+  "serendipitous-outcome"
+ ],
+ "panel_mix": [
+  "schematic",
+  "molecular structure"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "minimal"
+ ],
+ "description": "A single figure of five boxed panels with black header bars. A wide top panel (A) shows chemical structures of biologically active and electrochromic compounds containing the target core, with the shared motif shaded gray and red dots labelling application classes. Below, two columns of reaction schemes read left to right as reactants, arrow with catalyst label, then product. Panel B shows three metal-catalyzed ring-expansion (homologation) examples. Panel C shows three desymmetrizing annulations with organocatalysis. The bottom row has panel D, the planned H-bond catalyzed (4+2) annulation, and panel E, the unexpected homologating annulation giving the fused product. Colour is used consistently: red for the reacting scaffold and new bonds, blue for partner reagents and gray balls for substituents. The eye goes first to the top structures, then to the final products in D and E.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10920648.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10920648.webp",
+ "img": "cc-by"
+}

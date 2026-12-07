@@ -1,0 +1,48 @@
+{
+ "id": "PMC10477309",
+ "pmcid": "PMC10477309",
+ "doi": "10.1038/s41467-023-40907-5",
+ "pmid": 37666802,
+ "title": "Genome-resolved correlation mapping links microbial community structure to metabolic interactions driving methane production from wastewater",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Sep 4;14:5380. doi: 10.1038/s41467-023-40907-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-40907-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10477309/",
+ "caption": "A Wire diagram of the four process configurations across the two-year time series. SOI Standard Operation I, CEPT Chemically Enhanced Primary Treatment Operation, SOII Standard Operation II, SER Serial Operation, MS mixed sludge waste from primary and secondary treatment), CH4 (biogas), BS biosolids, Labels “1” and “2” indicate the two anaerobic digesters (all samples for this study were taken from AD1). B Temporal physicochemical sparklines of AD performance. Methane % volumetric percent of biogas as methane, HRT hydraulic retention time, OLR organic loading rate, Biogas (total volumetric biogas generated), VFAs volatile fatty acids. Box plots of configuration groups represent 75th, 50th (median), and 25th percentiles, with whiskers representing 90th percentiles and outlier position as filled points above whiskers (n = 16 for SOI, 10 for CEPT, 11 for SO II, and 6 for SER).",
+ "caption_title": "Summaries of the operating conditions and physicochemical conditions of the digester across the time series.",
+ "abstract": "Anaerobic digestion of municipal mixed sludge produces methane that can be converted into renewable natural gas. To improve economics of this microbial mediated process, metabolic interactions catalyzing biomass conversion to energy need to be identified. Here, we present a two-year time series associating microbial metabolism and physicochemistry in a full-scale wastewater treatment plant. By creating a co-occurrence network with thousands of time-resolved microbial populations from over 100 samples spanning four operating configurations, known and novel microbial consortia with potential to drive methane production were identified. Interactions between these populations were further resolved in relation to specific process configurations by mapping metagenome assembled genomes and cognate gene expression data onto the network. Prominent interactions included transcriptionally active Methanolinea methanogens and syntrophic benzoate oxidizing Syntrophorhabdus, as well as a Methanoregulaceae population and putative syntrophic acetate oxidizing bacteria affiliated with Bateroidetes (Tenuifilaceae) expressing the glycine cleavage bypass of the Wood–Ljungdahl pathway.",
+ "n_figs": 4,
+ "quote": "Wire diagram of the four process configurations across the two-year time series.",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "The system was run under four distinct operating configurations whose physicochemical time series differ, defining the groups later analyses compare.",
+ "layout": "2 panels: schematic row of four flow diagrams above stacked time-series sparklines with box plots",
+ "tags": [
+  "time-series-sampling",
+  "process-configuration",
+  "anaerobic-digestion",
+  "operating-conditions",
+  "study-provenance"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "data-dense",
+  "minimal"
+ ],
+ "description": "Panel A shows four small wire diagrams, one per process configuration (SOI, CEPT, SOII, SER). Each depicts two numbered digesters with arrows for sludge input, methane output and biosolids output. Each configuration has its own colour: purple, red, blue and green. Panel B stacks five time-series plots: methane, ammonia, organic loading rate, biogas and volatile fatty acids. Each plot has a black smoothed trend line with a grey band and coloured sample points. Coloured box plots mark each configuration's period. A month axis and a colour legend sit at the bottom. The colour coding links the diagrams to the plot segments. The eye goes first to the four coloured diagrams, then down the stacked plots, where the green serial-operation period stands out with lower biogas and loading.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10477309.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10477309.webp",
+ "img": "cc-by"
+}

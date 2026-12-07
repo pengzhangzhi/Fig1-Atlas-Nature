@@ -1,0 +1,49 @@
+{
+ "id": "PMC13458457",
+ "pmcid": "PMC13458457",
+ "doi": "10.1038/s41467-026-74983-0",
+ "pmid": 42380189,
+ "title": "Deep residual learning for molecular force fields",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Jun 30;17:8160. doi: 10.1038/s41467-026-74983-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-74983-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13458457/",
+ "caption": "a Schematic pipeline of ResFF. The model consists of two core modules: an MM module that predicts energies from analytical covalent functions, and a residual module that captures additional energy contributions. The total molecular energy is the sum of outputs from both modules. b Detailed architecture of the MM module and residual module. The MM module estimates force field parameters for bonds {\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${K}_{r}$$\\end{document}Kr,\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${r}_{0}$$\\end{document}r0}, angles {\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${K}_{\\theta }$$\\end{document}Kθ,\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\theta }_{0}$$\\end{document}θ0}, and proper/improper torsions {\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${K}_{\\varphi }$$\\end{document}Kφ,nn}, and calculates covalent energy using classical analytical functions based on atomic coordinates (R). The residual module employs an equivariant neural network to map atomic embeddings and molecular geometry to residual energies, primarily correcting for noncovalent interactions. c Schematic comparison of potential energy profiles predicted by different force fields. NNFFs achieve high accuracy within the training configurational space but may exhibit performance degradation when extrapolating to unseen regions. Classical MMFFs generalize better to untrained regions but lack accuracy. A hybrid approach, like ResFF, aims to combine these strengths: closely matching QM references across all configurational spaces while avoiding extrapolation failures. d Key downstream applications enabled by ResFF, including molecular dynamics simulations, conformational energy prediction, and modeling intermolecular interactions.",
+ "caption_title": "Architecture of ResFF: integrating physics-informed molecular mechanics (MM) terms and data-driven residual corrections.",
+ "abstract": "Accurate descriptions of interactions between atoms are essential for molecular simulations used to study biology and support drug discovery. Existing force fields often face a trade-off between physical reliability, computational efficiency, and accuracy across unfamiliar molecules. Here we show that Residual Learning Force Field, a hybrid machine learning force field, can reduce this trade-off by combining simple physics-based descriptions of bonded interactions with learned corrections for remaining energetic effects. The two components are trained together through a three-step strategy so that each contributes complementary information. In tests covering drug-like molecules, molecular dimers, torsional energy profiles, energy-minimum structures, and biomolecular simulations, Residual Learning Force Field gives accurate and stable predictions across diverse systems. These results suggest that combining physical constraints with data-driven corrections can provide a practical route toward more reliable and efficient molecular simulation for biological research and drug discovery.",
+ "n_figs": 6,
+ "quote": "an MM module that predicts energies from analytical covalent functions, and a residual module that captures additional energy contributions",
+ "role": "concept-schematic",
+ "role2": "gap-framing",
+ "role_confidence": 0.6,
+ "claim": "A hybrid design that adds learned corrections to a simple physics-based baseline should stay accurate on seen data and remain stable on unseen data, and it is tested on several downstream tasks.",
+ "layout": "4 panels: pipeline top, module detail middle, concept curve and task thumbnails bottom, left-to-right",
+ "tags": [
+  "hybrid-physics-ml-model",
+  "residual-correction",
+  "architecture-overview",
+  "generalization-to-unseen-data",
+  "force-field-design"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "molecular structure"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "minimal"
+ ],
+ "description": "Panel a is a left-to-right pipeline. Quantum chemistry datasets (a cloud of molecules) feed an embedding table. The embedding then splits into an MM module (bond, angle, proper torsion and improper torsion icons in teal) and a residual module (a dotted teal chain). Both modules feed an energy sum, E_MM plus E_Residual, and the gradient of that sum gives force. Panel b opens each module. The MM module takes a molecular topology through a 2D-GNN and three pooling blocks that output parameter sets. The residual module takes geometry through an equivariant GNN and an output module. Panel c is a schematic energy curve. It compares QM, hybrid, NNFF and MMFF across a yellow trained region and a cyan untrained region. Panel d has four small result thumbnails, each with a pink label: a parity plot, a torsion profile, a potential surface and a protein complex. Grey boxes and arrows guide the eye.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13458457.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13458457.webp",
+ "img": "cc-by"
+}

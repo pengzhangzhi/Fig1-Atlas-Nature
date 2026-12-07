@@ -1,0 +1,48 @@
+{
+ "id": "PMC11139983",
+ "pmcid": "PMC11139983",
+ "doi": "10.1038/s41467-024-49000-x",
+ "pmid": 38816420,
+ "title": "Structural basis for selectivity and antagonism in extracellular GPCR-nanobodies",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 May 30;15:4611. doi: 10.1038/s41467-024-49000-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-49000-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11139983/",
+ "caption": "a Plot of all non-redundant nanobody structures in the Protein Data Bank with the gray region indicating the small proportion that targets GPCRs. The inlaid plot separates the non-redundant GPCR-targeting nanobodies based on their epitope (intracellular vs extracellular surface). b Schematic of the nanobody-accessible surfaces of a GPCR. All intracellular targeting nanobodies are shown in red as surface representations. The five extracellular targeting nanobodies with solved structures (JN241, Sb51, Nb29, Nb2, and NbE) are shown in blue as surface representations. c BRET-based β-arrestin2 recruitment assay of ACKR3 with endogenous ligands CXCL11 and CXCL12 (dashed lines). VUN701 competition assay with increasing VUN701 in the presence of indicated chemokine concentrations (solid lines). N = 3 biologically independent experiments plotted as mean +/- SEM. d Dose-dependent ACKR3 activation in the presence of increasing VUN701 with inlaid Schild-plot of the dosage response curves. N = 3 biologically independent experiments plotted as mean +/- SEM. e CXCR4 (gray) and CXCR3A (black) BRET-based β-arrestin2 assay with increasing CXCL12 and CXCL11 (dashed lines) or competition assay of chemokine with increasing WT VUN701 (solid lines). N = 3 biologically independent experiments plotted as mean +/- SEM. Source data are provided as a Source Data file.",
+ "caption_title": "Pharmacological characterization of the nanobody VUN701.",
+ "abstract": "G protein-coupled receptors (GPCRs) are pivotal therapeutic targets, but their complex structure poses challenges for effective drug design. Nanobodies, or single-domain antibodies, have emerged as a promising therapeutic strategy to target GPCRs, offering advantages over traditional small molecules and antibodies. However, an incomplete understanding of the structural features enabling GPCR-nanobody interactions has limited their development. In this study, we investigate VUN701, a nanobody antagonist targeting the atypical chemokine receptor 3 (ACKR3). We determine that an extended CDR3 loop is required for ACKR3 binding. Uncommon in most nanobodies, an extended CDR3 is prevalent in GPCR-targeting nanobodies. Combining experimental and computational approaches, we map an inhibitory ACKR3-VUN701 interface and define a distinct conformational mechanism for GPCR inactivation. Our results provide insights into class A GPCR-nanobody selectivity and suggest a strategy for the development of these new therapeutic tools.",
+ "n_figs": 5,
+ "quote": "VUN701 competition assay with increasing VUN701 in the presence of indicated chemokine concentrations (solid lines).",
+ "role": "headline-result",
+ "role2": "gap-framing",
+ "role_confidence": 0.5,
+ "claim": "A candidate binder is potent, selective and competitive against natural ligands for its target, in a class of binders that is rarely characterized at this site.",
+ "layout": "5 panels: two schematics top-left, three dose-response plots; lettered a–e, left-to-right",
+ "tags": [
+  "nanobody-antagonist",
+  "gpcr-pharmacology",
+  "dose-response-selectivity",
+  "underexplored-binder-class",
+  "competitive-antagonism"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "schematic",
+  "molecular structure"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Panel a is a red donut chart of all unique nanobody structures (661), with a gray wedge and a zoomed inset donut for the 15 GPCR-targeting nanobodies. The inset's blue slice marks 5 extracellular binders and its red slice marks 10 intracellular binders. Panel b is a translucent surface rendering of a receptor in a membrane, with blue extracellular and red intracellular regions and arrows linking them to the blue and red labels. Panel c plots arrestin recruitment against drug concentration for the target receptor. Blue and red curves show the antagonist suppressing signaling by two chemokines at fixed agonist concentrations. Panel d shows a family of agonist curves shifting rightward as antagonist concentration rises, with a Schild-plot inset. Panel e shows two related receptors with flat antagonist traces, indicating selectivity. The eye goes first to the colorful donut and surface, then to the curves.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11139983.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11139983.webp",
+ "img": "cc-by"
+}

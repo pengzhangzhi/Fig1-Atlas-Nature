@@ -1,0 +1,48 @@
+{
+ "id": "PMC10497540",
+ "pmcid": "PMC10497540",
+ "doi": "10.1038/s41467-023-41273-y",
+ "pmid": 37699891,
+ "title": "Experimental and theoretical model for the origin of coiling of cellular protrusions around fibers",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Sep 12;14:5612. doi: 10.1038/s41467-023-41273-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-41273-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10497540/",
+ "caption": "A 3D render of a C2C12 cell captured with Dual-View Light Sheet microscopy. C2C12 cells were tagged with GFP actin (shown in magenta), and the polystyrene fiber was coated with Rhodamine Fibronectin (shown in cyan). The scale bar is 10 μm. B A zoomed-in section at the edge of the cellular protrusion, contained in the yellow oval frame in (A). A plane was selected from the fluorescent stack images corresponding to the indicated slice. Within this slice, a circular line was selected for a kymograph going from 0 to 2π, as shown in the left inset. Higher intensities in the kymographs (brighter magenta) represent regions richer in GFP actin as expressed by the cell. Tracing the regions of high actin intensity (white traces) in the circumferential kymograph illustrates the rotations of the cell membrane. The rotations can occur simultaneously in both the counter and clockwise directions. A dominant rotation can be observed, making a nearly complete counterclockwise rotation (2π–0) taking ~350 s to complete. Shorter clockwise rotations (0–π and 0–1.4π) occur at 5 and 140 s, respectively. Coiling events shown in green and yellow traces represent the angular position of the events shown in (D), obtained by tracking the tips of the ruffles. The coiling event in green coincides with the counterclockwise rotation of the membrane ruffle in (C). C Strip of fluorescent images tracking of the region denoted by the yellow oval frame in (A). We trace the trajectory of a selected ruffle exhibiting coiling dynamics (green line), corresponding to the green trace in the kymograph in B. The scale bar shown in the first frame is 5 μm, and time stamp format is hh:mm. D Maximum intensity projection with the fiber oriented normal to the image plane (white area in the center), shown with overlayed data corresponding to the coiling events occurring at the selected edge of the cell. Source data are provided as a Source Data file.",
+ "caption_title": "Coiling events occur at the leading edges of cellular protrusions, extended by a cell that is suspended on a single fiber of 200-nm diameter.",
+ "abstract": "Protrusions at the leading-edge of a cell play an important role in sensing the extracellular cues during cellular spreading and motility. Recent studies provided indications that these protrusions wrap (coil) around the extracellular fibers. However, the physics of this coiling process, and the mechanisms that drive it, are not well understood. We present a combined theoretical and experimental study of the coiling of cellular protrusions on fibers of different geometry. Our theoretical model describes membrane protrusions that are produced by curved membrane proteins that recruit the protrusive forces of actin polymerization, and identifies the role of bending and adhesion energies in orienting the leading-edges of the protrusions along the azimuthal (coiling) direction. Our model predicts that the cell’s leading-edge coils on fibers with circular cross-section (above some critical radius), but the coiling ceases for flattened fibers of highly elliptical cross-section. These predictions are verified by 3D visualization and quantitation of coiling on suspended fibers using Dual-View light-sheet microscopy (diSPIM). Overall, we provide a theoretical framework, supported by experiments, which explains the physical origin of the coiling phenomenon.",
+ "n_figs": 7,
+ "quote": "Tracing the regions of high actin intensity (white traces) in the circumferential kymograph illustrates the rotations of the cell membrane.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.6,
+ "claim": "High-resolution live 3D imaging and tracking show the phenomenon of interest occurring in real cells, so it is a real, measurable behavior.",
+ "layout": "4 panels: 3D render top-left, kymograph top-right, image strip bottom-left, trajectory plot bottom-right",
+ "tags": [
+  "light-sheet-microscopy",
+  "cell-protrusion-coiling",
+  "kymograph-tracking",
+  "live-cell-imaging",
+  "observed-phenomenon"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "3d-render"
+ ],
+ "description": "Four panels of microscopy and tracking data on a black background, with actin in magenta and the fiber in cyan. Panel A is a 3D render of a whole cell suspended on a thin diagonal fiber. A yellow dashed oval and arrow mark the leading edge that is examined in the other panels. Panel B has a small schematic of the slice plane and circular path, next to a circumferential kymograph with white, yellow and green traces plotted against time (s) and angle (0 to 2π). Panel C is a four-frame time-lapse strip with a green arrow tracing a ruffle as it moves around the fiber. Panel D is an end-on projection of the fiber with the ruffle tip trajectories overlaid as yellow and green points, colored by time. Yellow boxes and arrows link the panels.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10497540.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10497540.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "PMC11224362",
+ "pmcid": "PMC11224362",
+ "doi": "10.1038/s41467-024-50016-6",
+ "pmid": 38965276,
+ "title": "Shallow-level defect passivation by 6H perovskite polytype for highly efficient and stable perovskite solar cells",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jul 4;15:5632. doi: 10.1038/s41467-024-50016-6",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-50016-6",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11224362/",
+ "caption": "a X-ray diffraction (XRD) patterns of the perovskite films. b Magnified XRD patterns of the films in the low 2θ angle region. c, d 2D grazing-incidence wide-angle X-ray scattering (GIWAXS) pattern of the control film (c) and the 3 C/6H hetero-polytypic perovskite film (d). e Azimuthally integrated diffraction intensity of 6H polytype within the hetero-polytypic perovskite film. f A lattice map exhibiting the configuration of hetero-polytypic perovskite composed of 3 C and 6H phases with high interphase coherency. The visualization was accomplished using VESTA31.",
+ "caption_title": "Configuration of the hetero-polytypic perovskite compared to the control film.",
+ "abstract": "The power conversion efficiency of perovskite solar cells continues to increase. However, defects in perovskite materials are detrimental to their carrier dynamics and structural stability, ultimately limiting the photovoltaic characteristics and stability of perovskite solar cells. Herein, we report that 6H polytype perovskite effectively engineers defects at the interface with cubic polytype FAPbI3, which facilitates radiative recombination and improves the stability of the polycrystalline film. We particularly show the detrimental effects of shallow-level defect that originates from the formation of the most dominant iodide vacancy (VI+) in FAPbI3. Furthermore, additional surface passivation on top of the hetero-polytypic perovskite film results in an ultra-long carrier lifetime exceeding 18 μs, affords power conversion efficiencies of 24.13% for perovskite solar cells, 21.92% (certified power conversion efficiency: 21.44%) for a module, and long-term stability. The hetero-polytypic perovskite configuration may be considered as close to the ideal polycrystalline structure in terms of charge carrier dynamics and stability.",
+ "n_figs": 5,
+ "quote": "A lattice map exhibiting the configuration of hetero-polytypic perovskite composed of 3 C and 6H phases with high interphase coherency.",
+ "role": "system-qualification",
+ "role2": "headline-result",
+ "role_confidence": 0.6,
+ "claim": "Diffraction measurements show a second crystal phase coexists with the main phase and is coherently bonded to it, defining the film's hybrid structure.",
+ "layout": "6 panels: XRD and GIWAXS plots on top, large lattice map spanning bottom",
+ "tags": [
+  "x-ray-diffraction",
+  "hetero-polytype-perovskite",
+  "phase-identification",
+  "interface-coherency",
+  "structural-characterization"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "map",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Six panels. Top row: panels a and b are 3D-style XRD plots overlaying a control trace (black) and the treated film (red). Labelled peaks mark the main cubic phase, the two hexagonal polytypes (2H, 6H) and residual PbI2, with b zoomed on the low-angle region. Middle row: panels c and d are false-colour 2D GIWAXS images of the control and the treated film. Rainbow intensity bars and arrows with italic labels mark the hexagonal phase rings and the PbI2 spot. Panel e is a grey azimuthal intensity line plot with peaks near 16° and 54°. The bottom panel f is a large teal and pink octahedral lattice map. Coloured lines mark the crystal planes, a box marks the unit cell, and dots mark corner-sharing sites. Angle annotations (16°, 54°) connect it to panel e. The eye goes first to the colourful GIWAXS images, then to the large lattice drawing.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11224362.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11224362.webp",
+ "img": "cc-by"
+}

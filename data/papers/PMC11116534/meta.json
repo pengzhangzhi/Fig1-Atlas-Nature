@@ -1,0 +1,47 @@
+{
+ "id": "PMC11116534",
+ "pmcid": "PMC11116534",
+ "doi": "10.1038/s41467-024-48659-6",
+ "pmid": 38782957,
+ "title": "Stable pure-green organic light-emitting diodes toward Rec.2020 standard",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 May 23;15:4394. doi: 10.1038/s41467-024-48659-6",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-48659-6",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116534/",
+ "caption": "a Molecular structures of PIC-TRZ2, 4CzIPN, and h-BNCO. b Photophysical properties, including the ground-state absorption and PL of PIC-TRZ2, 4CzIPN, and h-BNCO in toluene. c PL of the PIC-TRZ2 neat film, 1 wt% h-BNCO: PIC-TRZ2, and 1 wt% h-BNCO: 8 wt% 4CzIPN: PIC-TRZ2 blend films.",
+ "caption_title": "Molecular selection and photophysical properties.",
+ "abstract": "Manipulating dynamic behaviours of charge carriers and excitons in organic light-emitting diodes (OLEDs) is essential to simultaneously achieve high colour purity and superior operational lifetime. In this work, a comprehensive transient electroluminescence investigation reveals that incorporating a thermally activated delayed fluorescence assistant molecule with a deep lowest unoccupied molecular orbital into a bipolar host matrix effectively traps the injected electrons. Meanwhile, the behaviours of hole injection and transport are still dominantly governed by host molecules. Thus, the recombination zone notably shifts toward the interface between the emissive layer (EML) and the electron-transporting layer (ETL). To mitigate the interfacial carrier accumulation and exciton quenching, this bipolar host matrix could serve as a non-barrier functional spacer between EML/ETL, enabling the distribution of recombination zone away from this interface. Consequently, the optimized OLED exhibits a low driving voltage, promising device stability (95% of the initial luminance of 1000 cd m−2, LT95 > 430 h), and a high Commission Internationale de L’Éclairage y coordinate of 0.69. This indicates that managing the excitons through rational energy level alignment holds the potential for simultaneously satisfying Rec.2020 standard and achieving commercial-level stability.",
+ "n_figs": 5,
+ "quote": "Photophysical properties, including the ground-state absorption and PL of PIC-TRZ2, 4CzIPN, and h-BNCO in toluene.",
+ "role": "system-qualification",
+ "role2": null,
+ "role_confidence": 0.55,
+ "claim": "The chosen host, assistant and emitter molecules have spectrally overlapping absorption and emission, so energy transfer funnels emission to the intended emitter in blended films.",
+ "layout": "3 panels left-to-right: stacked molecular structures, solution spectra overlay, film emission spectra overlay",
+ "tags": [
+  "material-selection",
+  "energy-transfer-overlap",
+  "host-guest-blend",
+  "photophysical-characterization",
+  "emitter-purity"
+ ],
+ "panel_mix": [
+  "molecular structure",
+  "quantitative plot"
+ ],
+ "style": [
+  "minimal",
+  "colorful"
+ ],
+ "description": "Three panels in a row. Panel a, at left, stacks the chemical structures of three molecules (a host, an assistant and an emitter) in blue, red and black line drawings, with name labels below each. Panel b is a spectra plot of wavelength (about 350 to 800 nm) against normalized absorption and photoluminescence. It shows shaded solid emission curves and dashed absorption curves for the three molecules, in blue, teal and green. The host and assistant emission bands visibly overlap the emitter's absorption. Panel c plots film photoluminescence. A broad, red-shifted blue curve for the neat host film contrasts with two narrow, overlapping teal and green curves for the doped blends. The eye goes first to the colored spectral overlaps in b and the narrow-versus-broad peak contrast in c.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11116534.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11116534.webp",
+ "img": "cc-by"
+}

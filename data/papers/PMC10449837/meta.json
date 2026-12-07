@@ -1,0 +1,48 @@
+{
+ "id": "PMC10449837",
+ "pmcid": "PMC10449837",
+ "doi": "10.1038/s41467-023-40571-9",
+ "pmid": 37620316,
+ "title": "Cancer-cell-secreted miR-204-5p induces leptin signalling pathway in white adipose tissue to promote cancer-associated cachexia",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Aug 24;14:5179. doi: 10.1038/s41467-023-40571-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-40571-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10449837/",
+ "caption": "a 4T1/Lck-GFP cells and 4T1 Rab27a KO/Lck-GFP cells were used to establish orthotopic tumours in the BALB/c mice mammary fat pad. The schematic model was created using Adobe Illustrator. b, c GFP signals (green) in inguinal white adipose tissue (iWAT) /epigonadal white adipose tissue (eWAT) of bearing Lck-GFP tumours. d, e MDA-MB-231 cells, 231/Rab27a KD cells were injected into female NOD/SCID/IL2Rγ-null (NSG) mice mammary fat pad to form tumours. Oxygen consumption (VO2) and heat production were monitored over a 48 h period in tumour group mice. Dot plots represent the average values for 48 h time window. n = 7 for BALB/c mice per group and n = 5 for NSG mice per group; One-way ANOVA followed by Dunnett multiple comparison test. f NSG mice were tail vein injected with ~10 μg sEVs per injection per mouse (MCF-10A/Lck-GFP sEVs, MDA-MB-231/Lck-GFP sEVs) twice a week. The schematic model was created was created using Adobe Illustrator. g, h GFP signals (green) in iWAT /eWAT of mice intravenously injected with Lck-GFP labelled sEVs. Repeated three times independently with similar results obtained. Scale bar, 200 μm. i Ex vivo iWAT/eWAT in mice receiving Lck-GFP labelled sEVs. Red fluorescence levels in the iWAT and eWAT were acquired after 6 h with an IVIS Spectrum system. j BALB/c mice were tail vein injected with ~10 μg sEVs per injection per mouse (4T1 sEVs) twice a week. eWAT (yellow) and iWAT (green) distribution in NSG mice and BALB/c mice receiving sEVs, as visualised by micro-CT. (n = 3 per group; one-way ANOVA followed by Dunnett multiple comparison test). k Oxygen consumption (VO2) and heat production l were monitored over a 48 h period in sEVs injected group mice. Dot plots represent the 48 h average values. For the body weight changes in NSG mice (n = 7 per group; one-way ANOVA followed by Dunnett multiple comparison test): 8.72 ± 4.37% (PBS group), 7.03 ± 0.63% (MCF-10A sEVs group) and −7.48 ± 6.95% (MDA-MB-231 sEVs group); For the body weight changes in BALB/c mice (n = 5 per group): 16.32 ± 4.52% (PBS group) and −2.35 ± 1.43% (4T1 sEVs group). Data are presented as mean±s.e.m; *P < 0.05, **P < 0.01,***P < 0.001, ****P < 0.0001. Source data and exact P value are provided as a Source data file.",
+ "caption_title": "Breast cancer-derived sEVs induces fat loss in white adipose tissue.",
+ "abstract": "Cancer-associated cachexia is a multi-organ weight loss syndrome, especially with a wasting disorder of adipose tissue and skeletal muscle. Small extracellular vesicles (sEVs) serve as emerging messengers to connect primary tumour and metabolic organs to exert systemic regulation. However, whether and how tumour-derived sEVs regulate white adipose tissue (WAT) browning and fat loss is poorly defined. Here, we report breast cancer cell-secreted exosomal miR-204-5p induces hypoxia-inducible factor 1A (HIF1A) in WAT by targeting von Hippel-Lindau (VHL) gene. Elevated HIF1A protein induces the leptin signalling pathway and thereby enhances lipolysis in WAT. Additionally, exogenous VHL expression blocks the effect of exosomal miR-204-5p on WAT browning. Reduced plasma phosphatidyl ethanolamine level is detected in mice lack of cancer-derived miR-204-5p secretion in vivo. Collectively, our study reveals circulating miR-204-5p induces hypoxia-mediated leptin signalling pathway to promote lipolysis and WAT browning, shedding light on both preventive screenings and early intervention for cancer-associated cachexia.",
+ "n_figs": 8,
+ "quote": "GFP signals (green) in inguinal white adipose tissue (iWAT) /epigonadal white adipose tissue (eWAT) of bearing Lck-GFP tumours.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "A tumour-derived vesicle factor is shown, via secretion-blocked versus intact sources and direct injection, to drive tissue loss and hypermetabolism.",
+ "layout": "12 panels (a–l), two schematics, then image and plot rows; dense multi-panel grid, top to bottom",
+ "tags": [
+  "extracellular-vesicles",
+  "cancer-cachexia",
+  "adipose-tissue-loss",
+  "secretion-knockout-control",
+  "vesicle-transfer-rescue"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense twelve-panel figure. Two small schematic timelines (a, f) show mice receiving tumour cells or tail-vein vesicle injections, with sampling days marked. Beneath them are rows of brightfield, GFP and merged micrographs of two fat depots, comparing tumour-free, secretion-impaired and control conditions (b, c), then PBS, normal-cell and tumour vesicle injections (g, h). Line traces of oxygen consumption and heat production over 48 hours, with light and dark bars, sit beside paired bar-and-dot plots with significance stars (d, e, k, l). Panel i is a dark-background IVIS fluorescence heat-map of dissected fat pads. Panel j shows micro-CT body slices with fat depots coloured yellow and green, plus a bar plot of fat deposition. Colour coding is consistent by group. The eye goes first to the schematics, then to the green fluorescence images.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10449837.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10449837.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PMC10684891",
+ "pmcid": "PMC10684891",
+ "doi": "10.1038/s41467-023-42819-w",
+ "pmid": 38016942,
+ "title": "INPP5D regulates inflammasome activation in human microglia",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Nov 29;14:7552. doi: 10.1038/s41467-023-42819-w",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-42819-w",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10684891/",
+ "caption": "Human brain sections (25 μm) (a) and cultured iMGs (b) were immunostained for IBA1 and INPP5D. Nuclei are visualized with DAPI and preparations were imaged using confocal microscopy. Images representative of 16 human brain samples and over three iMG differentiations analyzed. Scale bars = 50 μm. c–e UMAP plots of sNucRNAseq of iMGs combined with snRNAseq of dorsolateral prefrontal cortex (dlpfc) from 12 human postmortem brain samples29 using Harmony35 to integrate across datasets. Single nucleus data from human brain samples and iMGs are depicted separately in (c) and (d), respectively. Relative INPP5D expression (after applying the SCTransformation in the Seurat package) across the harmonized iMG and human brain single nucleus samples shown in (e). Data are from 7121 iMG nuclei, 55,671 nuclei from the postmortem human brain (39,239 glutamatergic neurons, 14,958 astrocytes, 1474 microglia). f–i Data from microglia subcluster from the snRNAseq in c and d were isolated and re-clustered to examine microglial subsets. UMAP plots are shown in (f–h). Relative INPP5D expression (z-score of log-transformed, normalized data) across the subclusters is shown in (h). INPP5D was significantly lower in cluster 13 (adj. p-val = 8.0 × 10−226, Wilcoxon rank-sum test, with FDR correction). A dot plot showing a subset of the genes that define cluster 13 are shown in (i). See also Supplementary Fig. 1 and Supplementary Data 1 showing enrichments in all microglial clusters.",
+ "caption_title": "INPP5D expression in the human brain is restricted to microglia in the human brain.",
+ "abstract": "Microglia and neuroinflammation play an important role in the development and progression of Alzheimer’s disease (AD). Inositol polyphosphate-5-phosphatase D (INPP5D/SHIP1) is a myeloid-expressed gene genetically-associated with AD. Through unbiased analyses of RNA and protein profiles in INPP5D-disrupted iPSC-derived human microglia, we find that reduction in INPP5D activity is associated with molecular profiles consistent with disrupted autophagy and inflammasome activation. These findings are validated through targeted pharmacological experiments which demonstrate that reduced INPP5D activity induces the formation of the NLRP3 inflammasome, cleavage of CASP1, and secretion of IL-1β and IL-18. Further, in-depth analyses of human brain tissue across hundreds of individuals using a multi-analytic approach provides evidence that a reduction in function of INPP5D in microglia results in inflammasome activation in AD. These findings provide insights into the molecular mechanisms underlying microglia-mediated processes in AD and highlight the inflammasome as a potential therapeutic target for modulating INPP5D-mediated vulnerability to AD.",
+ "n_figs": 8,
+ "quote": "INPP5D expression in the human brain is restricted to microglia in the human brain.",
+ "role": "system-qualification",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "The target gene is expressed specifically in the cell type of interest, in both tissue and the cultured model that stands in for it.",
+ "layout": "9 panels: micrograph quartets on top, UMAP rows in the middle, dot plot at bottom",
+ "tags": [
+  "target-gene-cell-type-specificity",
+  "model-system-fidelity",
+  "single-nucleus-rna-seq",
+  "immunostaining-colocalization",
+  "ipsc-derived-microglia"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Nine panels run top to bottom. Panels a and b are four-channel confocal micrograph grids (DAPI blue, INPP5D green, IBA1 red, merged) for human brain tissue and cultured iPSC-derived microglia. White arrows mark cells where the two proteins overlap. Panels c to e are UMAP scatter plots. Brain and cultured cells are integrated and coloured by cell type, and the third plot shades INPP5D expression in blue on grey. It is high only in the microglia and cultured-cell clusters. Panels f to h zoom into the microglia subclusters. They show numbered clusters, then source of origin (cultured cells vs brain), then INPP5D expression. Panel i is a dot plot of genes that define cluster 13, with dot size for percent expressed and colour for average expression. The eye goes first to the bright micrographs, then to the colourful UMAPs.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10684891.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10684891.webp",
+ "img": "cc-by"
+}

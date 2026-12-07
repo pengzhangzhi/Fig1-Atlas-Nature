@@ -1,0 +1,48 @@
+{
+ "id": "PMC13694696",
+ "pmcid": "PMC13694696",
+ "doi": "10.1038/s41467-026-78016-8",
+ "pmid": 42919846,
+ "title": "Giant orbital Zeeman effects in a magnetic topological van der Waals interphase",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Oct 23;17:11076. doi: 10.1038/s41467-026-78016-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-78016-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13694696/",
+ "caption": "a Top view of the monolayer Fe3GeTe2 unit cell, highlighting the two inequivalent Fe sites. b First Brillouin zone of Fe3GeTe2 with indicated symmetry points and lines. c Spin-resolved band structure of bulk Fe3GeTe2, calculated by density functional theory including spin-orbit coupling, with color-coded majority (red) and minority (blue) bands. Near Γ only dispersive bands cross the Fermi energy EF, while at K/K' several band extrema are located close to EF. d Zoom into the shaded region in panel c, calculated without (left) and with (right) spin-orbit coupling (SOC). The latter calculation shows out-of-plane orbital magnetic moments \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${m}_{z}^{{{\\rm{BO}}}}$$\\end{document}mzBO near the K/K' points. e Optical micrograph of a graphene/Fe3GeTe2 heterostructure. Outlines of the respective flakes are indicated. f Schematic side view of the heterostructure and the scanning tunneling microscopy setup. There are two parallel tunneling channels, from the tip to graphene (black arrow) and to Fe3GeTe2 (orange arrow). The tip-sample distance h and graphene-Fe3GeTe2 distance d are indicated. Vs is the sample bias and It the tunneling current. At the graphene/Fe3GeTe2 vdW interface, a charge transfer dipole gives rise to an internal electric field \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\vec{E}}_{{{\\rm{FGT}}}}$$\\end{document}E⃗FGT, which results in a canting of the Fe spins at the interface (indicated by the red arrows at the Fe-II sites), due to the Rashba effect and Dzyaloshinskii-Moriya interaction (see main text for details). g Schematic of non-collinear spin arrangement in the Fe-I sublattice, where a canting of localized spins \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\vec{S}}_{i}$$\\end{document}S⃗i results in a conical spin structure. The ensuing scalar spin chirality gives rise to a chiral orbital moment \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${m}_{z}^{{{\\rm{CO}}}} \\sim {\\vec{S}}_{1}\\cdot ({\\vec{S}}_{2}\\times {\\vec{S}}_{3})$$\\end{document}mzCO~S⃗1⋅(S⃗2×S⃗3)33–36. The crystal structures in panels a and f were created using VESTA75.",
+ "caption_title": "Orbital moments in Fe3GeTe2 and scanning tunneling microscopy experiment of the graphene/Fe3GeTe2 heterostructure.",
+ "abstract": "Van der Waals (vdW) heterostructures allow the engineering of magnetic and electronic properties via interfacial orbital hybridization and charge transfer. The resulting electric fields can give rise to Rashba spin-orbit coupling and Dzyaloshinskii-Moriya interactions, which may stabilize novel two-dimensional magnetic phases. While such emergent magnetic ‘interphases’ may offer a promising platform for spin-based electronics, direct spectroscopic evidence for them is still lacking. Here, we report electric-field tunable Zeeman effects with Landé g-factors up to ≈ 230 at the interface of graphene and the vdW ferromagnet Fe3GeTe2. They arise from an interplay of local-moment canting and the itinerant orbital moments of Fe3GeTe2, producing a giant asymmetric level splitting. Exploiting the inelastic phonon gap of graphene, scanning tunneling spectroscopy allows us to access the buried interface properties, and quantify Faraday-like screening. Our findings provide new insights and opportunities for electrically controlled interface magnetism, e.g. for spintronics and orbitronics devices.",
+ "n_figs": 4,
+ "quote": "Orbital moments in Fe3GeTe2 and scanning tunneling microscopy experiment of the graphene/Fe3GeTe2 heterostructure.",
+ "role": "system-qualification",
+ "role2": "background-primer",
+ "role_confidence": 0.5,
+ "claim": "The material system's electronic structure and orbital moments are computed, and the sample and measurement geometry are shown, so the later spectroscopic claims have a physical basis.",
+ "layout": "7 panels: calculated structure and bands left and center, device photo and measurement schematic right, left-to-right",
+ "tags": [
+  "van-der-waals-heterostructure",
+  "band-structure-calculation",
+  "orbital-magnetic-moment",
+  "scanning-tunneling-setup",
+  "system-characterization"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "micrograph/photo"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Seven panels read left to right. Panel a shows the top-view crystal structure of the unit cell, with atoms colour-coded and labelled. Panel b is a small Brillouin zone sketch with the symmetry path marked in red. Panel c is a large calculated band structure with red and blue spin-resolved bands and a shaded grey box around the region of interest near K/K'. Panel d zooms into that region, comparing no spin-orbit coupling with spin-orbit coupling, where bands are coloured by orbital moment. Panel e is an optical micrograph of the flake stack, with dashed outlines, an Au electrode and a scale bar. Panel f is a side-view schematic of the tip, graphene and layered crystal, with red spin arrows and a blue electric-field arrow. Panel g is a small diagram of canted spins on a triangle.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13694696.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13694696.webp",
+ "img": "cc-by"
+}

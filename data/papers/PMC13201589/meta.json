@@ -1,0 +1,46 @@
+{
+ "id": "PMC13201589",
+ "pmcid": "PMC13201589",
+ "doi": "10.1038/s41467-026-71318-x",
+ "pmid": 41917018,
+ "title": "Structures of ZYG11B-EloB-EloC-substrate complex reveal mechanisms of CRL2ZYG11B assembly and function",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Mar 31;17:4648. doi: 10.1038/s41467-026-71318-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-71318-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13201589/",
+ "caption": "Side (upper) and top (lower) views of cryo-EM maps (a, c) and models (b, d) for the ZYG11B-EloB-EloC-substrate monomer (a, b) and dimer (c, d).",
+ "caption_title": "Cryo-EM structures of monomeric and dimeric ZYG11B-EloB-EloC-substrate complexes.",
+ "abstract": "ZYG11B is a substrate receptor of the Cullin2-RING E3 ligase (CRL2), mediating the Gly/N-degron pathway and contributing to diverse processes including cell cycle control, protein homeostasis, apoptosis, and innate immunity. While previous studies resolved the structure of its truncated ARM domain, how full-length ZYG11B coordinates substrate engagement and CRL2ZYG11B assembly remains unclear. Here, we present cryo-EM structures of full-length human ZYG11B in complex with the EloB–EloC adaptor and a Gly/N-degron peptide, revealing a seahorse-like architecture with distinct interfaces for adaptor and substrate binding. Unexpectedly, ZYG11B adopts both monomeric and dimeric assemblies, with the dimer stabilizing two substrate-binding sites in opposite orientations. Functional assays demonstrate that interfaces mediating adaptor recruitment, substrate binding, and dimerization are essential for substrate degradation, suggesting a dynamic mechanism involving both assembly states. These findings provide a structural framework for understanding CRL2ZYG11B-mediated ubiquitination and offer mechanistic insights that may inform the rational design of ZYG11B-based applications.",
+ "n_figs": 5,
+ "quote": "Side (upper) and top (lower) views of cryo-EM maps (a, c) and models (b, d)",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "Near-atomic structures show the target assembles both as a single-unit complex and as a symmetric dimer, each bound to its substrate.",
+ "layout": "4 panels in 2x2 grid, maps left and models right, side views above top views",
+ "tags": [
+  "cryo-em-structure",
+  "monomer-dimer-assembly",
+  "e3-ligase-substrate-receptor",
+  "degron-recognition",
+  "structural-discovery"
+ ],
+ "panel_mix": [
+  "molecular structure"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "A 2x2 grid of molecular renderings. Left column (a, c) shows cryo-EM density maps and right column (b, d) shows the matching ribbon models. Panels a and b are the monomeric complex. Panels c and d are the dimer, in which two copies are arranged side by side. Each panel pair has a side view on top and a top view below, linked by a 90-degree rotation arrow. Each component has its own colour and label. The main protein is teal, and in the dimer its second copy is tan. The two adaptor proteins are orange and magenta, and in the dimer the second pair is red-orange and grey. The substrate peptide is a small yellow-green blob marked with leader lines. The eye goes first to the large teal bodies and then to the yellow-green peptide.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13201589.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13201589.webp",
+ "img": "cc-by"
+}

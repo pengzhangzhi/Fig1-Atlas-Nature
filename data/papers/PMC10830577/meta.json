@@ -1,0 +1,47 @@
+{
+ "id": "PMC10830577",
+ "pmcid": "PMC10830577",
+ "doi": "10.1038/s41467-024-45226-x",
+ "pmid": 38297005,
+ "title": "Floquet parity-time symmetry in integrated photonics",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jan 31;15:946. doi: 10.1038/s41467-024-45226-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-45226-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10830577/",
+ "caption": "a Definition of the PT-symmetric Hamiltonians \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${H}_{{pt}}^{\\uparrow }$$\\end{document}Hpt↑ and \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${H}_{{pt}}^{\\downarrow }$$\\end{document}Hpt↓. b Time-dependent Hamiltonian \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$H(t)$$\\end{document}H(t) consisting of periodically swapped up and down PT-symmetric Hamiltonians. c Schematic plot of the PT-symmetric system with periodic modulation. d Schematic plot of the waveguide arrays for the experimental realization of Floquet PT-symmetric systems. Here the straight waveguide forms the gain portion, and the curved waveguide realizes the lossy portion.",
+ "caption_title": "Schematic plot of a PT-symmetric model and its analog in integrated photonics.",
+ "abstract": "Parity-time (PT) symmetry has been unveiling new photonic regimes in non-Hermitian systems, with opportunities for lasing, sensing and enhanced light-matter interactions. The most exotic responses emerge at the exceptional point (EP) and in the broken PT-symmetry phase, yet in conventional PT-symmetric systems these regimes require large levels of gain and loss, posing remarkable challenges in practical settings. Floquet PT-symmetry, which may be realized by periodically flipping the effective gain/loss distribution in time, can relax these requirements and tailor the EP and PT-symmetry phases through the modulation period. Here, we explore Floquet PT-symmetry in an integrated photonic waveguide platform, in which the role of time is replaced by the propagation direction. We experimentally demonstrate spontaneous PT-symmetry breaking at small gain/loss levels and efficient control of amplification and suppression through the excitation ports. Our work introduces the advantages of Floquet PT-symmetry in a practical integrated photonic setting, enabling a powerful platform to observe PT-symmetric phenomena and leverage their extreme features, with applications in nanophotonics, coherent control of nanoscale light amplification and routing.",
+ "n_figs": 4,
+ "quote": "Schematic plot of the PT-symmetric system with periodic modulation.",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.93,
+ "claim": "A system with fixed loss and gain can be made to behave differently by periodically swapping their positions, and a spatially modulated physical structure can implement this swap.",
+ "layout": "4 panels in 2x2 grid: definitions and timing top, physical realizations bottom",
+ "tags": [
+  "floquet-modulation",
+  "non-hermitian-physics",
+  "periodic-swapping",
+  "analog-mapping",
+  "integrated-photonics"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "minimal"
+ ],
+ "description": "A four-panel schematic. Panel a, top left, shows two translucent 3D blocks. Each is shaded orange for gain and green for loss, and the two are flipped relative to each other. Below each block is its 2x2 matrix, and below that a small blue sinusoid whose sign is mirrored between the two. Panel b, top right, gives a piecewise equation for a time-dependent operator that alternates between the two states. Beneath it, two blue square-wave traces labelled Position 1 and Position 2 are in antiphase. Panel c, bottom left, shows a long block cut into many alternating gain and loss slabs, with arrows marking input and output along the time axis. Panel d, bottom right, shows a gray chip with white waveguides that are straight in some segments and wavy in others, with a propagation-axis arrow. Orange and green arrows mark gain and loss. The eye goes first to the colored blocks.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10830577.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10830577.webp",
+ "img": "cc-by"
+}

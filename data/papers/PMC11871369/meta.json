@@ -1,0 +1,46 @@
+{
+ "id": "PMC11871369",
+ "pmcid": "PMC11871369",
+ "doi": "10.1038/s41467-025-57267-x",
+ "pmid": 40021627,
+ "title": "Respiratory long COVID in aged hamsters features impaired lung function post-exercise with bronchiolization and fibrosis",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Feb 28;16:2080. doi: 10.1038/s41467-025-57267-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-57267-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871369/",
+ "caption": "a Left panel: relative body weight (% starting body weight) of SARS-CoV-2 and mock-infected hamsters over time. Right panel: total clinical score (including weight loss, respiratory, and behavioral signs) of SARS-CoV-2 and mock-infected hamsters over time. Data was collected daily until 21 days post infection (dpi) and weekly from 21 to 112 dpi. b Results of whole-body plethysmography (WBP) measurements from 0 to 14 dpi without exercise prior to the measurement. First row: frequency (f) expressed in breaths per minute (BPM), tidal volume (TV), mid-tidal expiratory flow (EF50), expiration time (Te), and inspiration time (Ti). Second row: volume of O2 uptake (vO2), CO2 production (vCO2), metabolic rate (MR), and respiratory quotient (RQ). c Results of WBP measurements from 21 to 112 dpi. Upper two rows: measurements taken before exercise. Lower two rows: measurements taken immediately after exercise on a rodent treadmill (10 minutes with accelerating speed starting at 10 m/min and ending at 15 m/min at a 5° upward slope). Graphs show mean and standard error of the mean (SEM). Data from WBP measurements were tested by a Wilcoxon test. A p value of ≤0.05 was chosen as the cutoff for statistical significance. a, b N = 56 (0–1 dpi), 48 (2–3 dpi), 40 (4–6 dpi), 32 (7–14 dpi), 24 (15–28 dpi), 16 (29–56 dpi), or 8 (57–112 dpi) animals/group. c N = 18 (0–28 dpi), 12 (29–56 dpi) or 6 (57–112 dpi) animals/group. Source data are provided as a Source Data file.",
+ "caption_title": "SARS-CoV-2 infection causes lung function and metabolic changes that are exacerbated by exercise in aged hamsters.",
+ "abstract": "Long-term consequences of SARS-CoV-2 infection affect millions of people and strain public health systems. The underlying pathomechanisms remain unclear, necessitating further research in appropriate animal models. This study aimed to characterize the trajectory of lung regeneration over 112 days in the male hamster model by combining morphological, transcriptomic and functional readouts. We demonstrate that in the acute phase, SARS-CoV-2 Delta-infected, male, aged hamsters show a severe impairment of lung function at rest. In the chronic phase, similar impairments persisted up to 7 weeks post-infection but were only evident after exercise on a rodent treadmill. The male hamster model recapitulates chronic pulmonary fibrotic changes observed in many patients with respiratory long COVID, but lacks extra-pulmonary long-term lesions. We show that sub-pleural and interstitial pulmonary fibrosis as well as alveolar bronchiolization persist until 112 dpi. Interestingly, CK8+ alveolar differentiation intermediate (ADI) cells are becoming less prominent in the alveolar proliferation areas from 28 dpi on. Instead, CK14+ airway basal cells and SCGB1A1+ club cells, expressing cell proliferation markers, mainly populate alveolar bronchiolization areas at later time-points. We postulate that pulmonary fibrosis and SCGB1A1+ club cell-rich areas of alveolar bronchiolization represent potential risk factors for other diseases in long-COVID survivors.",
+ "n_figs": 7,
+ "quote": "Results of whole-body plethysmography (WBP) measurements from 0 to 14 dpi without exercise prior to the measurement.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.85,
+ "claim": "Infection produces a transient resting impairment in breathing and metabolism, while a later deficit emerges only when the system is stressed by exercise.",
+ "layout": "3 stacked panels (a-c) of line-plot grids, time on x-axis, before/after-exercise rows",
+ "tags": [
+  "longitudinal-phenotyping",
+  "infection-vs-mock-control",
+  "stress-unmasks-deficit",
+  "lung-function-readouts",
+  "acute-vs-chronic-phases"
+ ],
+ "panel_mix": [
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "minimal"
+ ],
+ "description": "A tall figure made only of line-plot grids, with no schematic or photograph. Panel a has two wide plots: relative body weight on the left and total clinical score on the right, both showing infected (blue squares) against mock control (black circles) with error bars across days 0 to 112. Panel b is two rows of small plots, five respiratory mechanics measures over the first 14 days and four metabolic measures below them, with p values printed above the points that differ. Panel c repeats these measures from day 21 to day 112 in two blocks, one before exercise and one after treadmill exercise. Blue and black traces diverge at a few early or mid time points, and the p values cluster there. The eye goes first to the blue clinical-score peak in panel a.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11871369.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11871369.webp",
+ "img": "cc-by"
+}

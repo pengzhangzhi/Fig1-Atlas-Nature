@@ -1,0 +1,48 @@
+{
+ "id": "PMC12675509",
+ "pmcid": "PMC12675509",
+ "doi": "10.1038/s41467-025-66282-x",
+ "pmid": 41339438,
+ "title": "The E2F1-HMGCR axis promotes ferroptosis resistance in immune refractory tumor cells",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Dec 3;16:10849. doi: 10.1038/s41467-025-66282-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-66282-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12675509/",
+ "caption": "B16 P0, P3 cells and TC-1 P0, P3 cells were treated with indicated concentrations of RSL3 (a) or Erastin (b) for 24 h. Cell viability was measured by Trypan blue exclusion assay. The concentrations causing 50% inhibition of cell viability (IC50 values) were determined. c, d B16 P0, P3 cells and TC-1 P0, P3 cells were treated with RSL3 (1 or 2 μM) in the absence or presence of zVAD (10 μM) or Lip-1 (1 μM) for an additional 20 h. The percentage of 7-AAD+ cells c and relative lipid ROS d were measured by flow cytometry. The data are representative of those from 3 independent experiments with triplicate. e The real time PCR array analysis for ferroptosis negative regulator genes in B16 P0, P3 and TC-1 P0, P3. f Venn diagram showing the overlap of ferroptosis negative regulator genes between upregulated in B16 P3 versus P0 (red) and those upregulated in TC-1 P3 versus P0 (green). g HMGCR protein levels in B16 P0, B16 P3, TC-1 P0, and TC-1 P3 was determined by Western blot. β-actin was included as an internal loading control. h The HMG-CoA reductase activity in B16 P0, B16 P3, TC-1 P0, and TC-1 P3 (n = 3; in duplicate). Flow cytometry analysis of the 7AAD+ cells (i) and relative lipid ROS (j) in indicated cells treated with RSL3 with or without Lip-1 (1 μM) for 20 h. All data are representative of those from 3 independent experiments with triplicate. The error bars represent mean ± SD. All p value are presented exactly in figure. The p values by two-way ANOVA (c, d, i, j), and unpaired, two-tailed Student’s t test (e, g, h) are indicated. Source data are provided as a Source data file.",
+ "caption_title": "HMGCR upregulation following ICB-mediated immune selection promotes ferroptosis resistance.",
+ "abstract": "During cancer immunoediting, cancer cells deregulate cell death executioner mechanisms to escape immunotherapy-induced antitumor immunity. Ferroptosis, a type of regulated necrosis triggered by lipid peroxidation, plays a pivotal role in the anti-tumor activity of T cell-based immunotherapies; however, mechanisms for the modulation of ferroptosis in immune-refractory tumor cells are unclear. In this study, using preclinical models of immune refractory tumors obtained following the course of immunoediting by PD-1 blockade and adoptive T cell therapy (ACT), we find that T cell-based immunotherapy drives the development of ferroptosis resistance of tumor cells. In this process, E2F1 is upregulated by immunotherapy and it in turn binds to the promoter of the HMGCR gene to upregulate HMGCR, thereby contributing to the resistance to ferroptosis. Notably, HMGCR inhibition renders immune-refractory tumor cells susceptible to ACT and PD-1 blockade. Thus, our results reveal a mechanism by which cancer cells modulate ferroptosis to acquire resistance to immunotherapy and implicate the E2F1-HMGCR axis as a central molecular target for controlling ferroptosis resistance of immune-refractory cancer.",
+ "n_figs": 8,
+ "quote": "HMGCR upregulation following ICB-mediated immune selection promotes ferroptosis resistance.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "Cells that survived selective pressure from a treatment become resistant to a specific death pathway, and an upregulated candidate gene is shown to drive that resistance.",
+ "layout": "10 data panels (a–j), dense grid; sensitivity curves, then mechanism, then knockdown rescue",
+ "tags": [
+  "ferroptosis-resistance",
+  "immunotherapy-selection",
+  "paired-parental-vs-selected-cells",
+  "candidate-gene-knockdown",
+  "dose-response-shift"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "gel/blot",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense grid of data panels labelled a–j, using blue for parental cells and red for treatment-selected cells throughout. The top row (a, b) shows dose-response survival curves for two cell-line pairs. The red curves are shifted right, and IC50 values appear in the legends. Panels c and d are bar charts of cell death and lipid ROS under inducer with or without inhibitors, with p-value brackets above the bars. Panel e is a gene-by-gene mRNA bar array for two cell lines, and f is a small two-circle Venn diagram that names the one overlapping gene. Panel g is a Western blot with a quantification bar chart below it, and h is an enzyme activity bar chart. Panels i and j are grouped bar charts that compare control and two knockdown constructs, with individual data points drawn on the bars. The eye goes first to the shifted curves at top left.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12675509.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12675509.webp",
+ "img": "cc-by"
+}

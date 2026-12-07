@@ -1,0 +1,50 @@
+{
+ "id": "PMC12586552",
+ "pmcid": "PMC12586552",
+ "doi": "10.1038/s41467-025-64982-y",
+ "pmid": 41188228,
+ "title": "Biomimetic supramolecular protein matrix restores structure and properties of human dental enamel",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Nov 4;16:9434. doi: 10.1038/s41467-025-64982-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-64982-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586552/",
+ "caption": "a SEM micrograph of ELR fibrils formed after drying a drop of 1% w/v ELR solution (in DMF/DMSO at 9/1 ratio) containing 1.5 mM Ca2+ ions. Representative micrograph from n = 5 independent experiments. b WAXS data of ELR fibrils show reflections at Q = 1.34 and 0.6 Å−1 which correspond to 4.7 and 10 Å, respectively. The inset shows a 1030 pixel wide WAXS detector image with the beam position slightly off-centred due to its setup. The inset shows a WAXS detector image of dried ELR fibrils. c Deconvoluted FTIR spectra (1600 to 1700 cm−1) showing the antiparallel arrangement of the β-sheet. d (i) Computational model depicting self-assembly of ELR molecules in the presence of Ca2+ ions, 30 equilibrated ELR molecules (β-sheet secondary structure with coiled secondary structure for the statherin motif) were inserted into a 16 x 16 x 30 nm aqueous rectangular cuboid box and equilibrated with a 0.2 M concentration of Ca2+ ions. (ii) RDF plot of statherin – Ca2+ and VPGKG – Cl1- interactions with statherin shown in red, Ca+2 ions shown in green within and at the surface of the protein aggregate, other protein residues are shown in transparent yellow. (iii) Aggregation of 6 individually coloured protofilaments, each containing 30 ELR proteins. The system starts at an evenly distributed collection of filaments that, over time, aggregate along a line. e Schematic illustration of the proposed model showing the supramolecular organisation of the ELR molecules within ELR fibrils. Each ELR fibril (blue layer) is ~300 Å in thickness and comprises of 6 individual filaments (grey sticks) measuring 48.7 Å thick each. f Schematic illustration and their corresponding TEM images showing the formation and mineralisation of the ELR matrix. (i) a 2 μL drop of 5% w/v ELR solution containing 1.5 mM Ca2+ ions and hexamethylene diisocyanate (HDI, 0.56% v/v) crosslinker was casted on a TEM grid and dried to form a crosslinked matrix of ELR fibrils. (ii) Formation of amorphous calcium phosphate (ACP, blue arrows) phase at 2 h of incubation in mineralisation solution containing 10 mM Ca2+, 6 mM PO43-, and 2 mM F- ions. (iii) Transformation of ACP into apatite nanocrystals (white arrows) after 24 h of mineralisation. Schematic illustrations in (e, f) were prepared by scientific illustrator Leonora Martínez Nuñez.",
+ "caption_title": "ELR fibril formation and mineralisation capacity.",
+ "abstract": "Tooth enamel is characterised by an intricate hierarchical organization of apatite nanocrystals that bestows high stiffness, hardness, and fracture toughness. However, enamel does not possess the ability to regenerate, and achieving the artificial restoration of its microstructure and mechanical properties in clinical settings has proven challenging. To tackle this issue, we engineer a tuneable and resilient supramolecular matrix based on elastin-like recombinamers (ELRs) that imitates the structure and function of the enamel-developing matrix. When applied as a coating on the surface of teeth exhibiting different levels of erosion, the matrix is stable and can trigger epitaxial growth of apatite nanocrystals, recreating the microarchitecture of the different anatomical regions of enamel and restoring the mechanical properties. The study demonstrates the translational potential of our mineralising technology for treating loss of enamel in clinical settings such as the treatment of enamel erosion and dental hypersensitivity.",
+ "n_figs": 6,
+ "quote": "Schematic illustration of the proposed model showing the supramolecular organisation of the ELR molecules within ELR fibrils.",
+ "role": "headline-result",
+ "role2": "concept-schematic",
+ "role_confidence": 0.55,
+ "claim": "A designed building block self-assembles into an ordered fibrillar matrix, shown by spectroscopy, simulation and a packing model, and then templates mineral growth.",
+ "layout": "6 panels; characterization row, simulation row, then model and staged mineralization with TEM beneath",
+ "tags": [
+  "self-assembling-matrix",
+  "biomimetic-templating",
+  "multiscale-characterization",
+  "simulation-plus-experiment",
+  "mineralization-pathway"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "quantitative plot",
+  "molecular structure",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "A dense multi-panel figure. The top row has a grayscale SEM image of a fibre network, a WAXS intensity-versus-Q curve with a detector image inset and the 4.7 Å and ~10 Å peaks marked in red, and an FTIR plot. The FTIR plot shows a red envelope fit by blue, cyan and magenta Gaussian components. The middle row is a coarse-grained simulation. It shows colour-coded residues (red, blue, yellow) and green ions in a box, then top and side views of the assembled aggregate. Next to these are an RDF line plot and four small images of six coloured filaments merging into one bundle. The bottom left is a cartoon packing model: grey β-strand arrows, red linkers, green ions, a blue fibril block and dimension labels. The bottom right is a three-stage schematic of fibril formation, amorphous mineral growth and crystalline growth. Under it are three matching TEM images with electron-diffraction insets and arrows marking mineral.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12586552.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12586552.webp",
+ "img": "cc-by"
+}

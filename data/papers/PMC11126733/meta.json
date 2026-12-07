@@ -1,0 +1,47 @@
+{
+ "id": "PMC11126733",
+ "pmcid": "PMC11126733",
+ "doi": "10.1038/s41467-024-48745-9",
+ "pmid": 38789409,
+ "title": "Spider-silk-inspired strong and tough hydrogel fibers with anti-freezing and water retention properties",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 May 24;15:4441. doi: 10.1038/s41467-024-48745-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-48745-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11126733/",
+ "caption": "a Multilevel crosslinking structure of natural spider silk. b Schematic preparation of the S-PAZr hydrogel fiber. c Optical images of collected S-PAZr hydrogel fibers (scale bar = 1.5 cm). d, e The S-PAZr hydrogel fiber lifted 2.5 kg weight and withstood the impact of a 100 g weight (scale bar = 1.5 cm).",
+ "caption_title": "Inspired by spider silks, a hydrogel fiber with ionic and crystalline domain crosslinking was designed by utilizing the ionic coordination and Hoffmeister effects of inorganic salts.",
+ "abstract": "Ideal hydrogel fibers with high toughness and environmental tolerance are indispensable for their long-term application in flexible electronics as actuating and sensing elements. However, current hydrogel fibers exhibit poor mechanical properties and environmental instability due to their intrinsically weak molecular (chain) interactions. Inspired by the multilevel adjustment of spider silk network structure by ions, bionic hydrogel fibers with elaborated ionic crosslinking and crystalline domains are constructed. Bionic hydrogel fibers show a toughness of 162.25 ± 21.99 megajoules per cubic meter, comparable to that of spider silks. The demonstrated bionic structural engineering strategy can be generalized to other polymers and inorganic salts for fabricating hydrogel fibers with broadly tunable mechanical properties. In addition, the introduction of inorganic salt/glycerol/water ternary solvent during constructing bionic structures endows hydrogel fibers with anti-freezing, water retention, and self-regeneration properties. This work provides ideas to fabricate hydrogel fibers with high mechanical properties and stability for flexible electronics.",
+ "n_figs": 6,
+ "quote": "a hydrogel fiber with ionic and crystalline domain crosslinking was designed by utilizing the ionic coordination and Hoffmeister effects of inorganic salts",
+ "role": "concept-schematic",
+ "role2": "headline-result",
+ "role_confidence": 0.62,
+ "claim": "A natural material's salt-regulated multilevel structure is mimicked by a staged fabrication route, and photos of the resulting fiber show it is strong and tough.",
+ "layout": "5 panels: nature schematic left, process flow top right, three photo panels below",
+ "tags": [
+  "bioinspired-design",
+  "hydrogel-fiber",
+  "multilevel-crosslinking",
+  "fabrication-workflow",
+  "mechanical-demonstration"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Top left, a dashed panel shows a spider hanging from a branch. A magnifier reveals a polymer network with ionic coordination sites and beta-sheet nanocrystals, labelled 'Salt-regulated multilevel structure' in red. To its right, a three-step process runs left to right: (i) self-lubricating spinning, where UV light cures a precursor inside an FEP tube; (ii) water washing in a tank; (iii) salting-out in a Na2SO4/glycerol/water bath, with a fiber winding onto a spool. Circular insets contrast the network before and after salting-out, and a legend decodes monomers, polymer chains, crystalline domains and Zr4+ ions. The bottom row has three green-dashed photo panels. They show fibers collected in a beaker, a fiber holding a 2.5 kg weight, and a fiber woven into a tennis racket and subjected to a 100 g impact test. The eye goes first to the spider and then to the green fiber path.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11126733.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11126733.webp",
+ "img": "cc-by"
+}

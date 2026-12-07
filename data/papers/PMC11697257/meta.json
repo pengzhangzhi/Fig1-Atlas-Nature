@@ -1,0 +1,46 @@
+{
+ "id": "PMC11697257",
+ "pmcid": "PMC11697257",
+ "doi": "10.1038/s41467-024-55588-x",
+ "pmid": 39747212,
+ "title": "Dissipative Landau-Zener tunneling in the crossover regime from weak to strong environment coupling",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Jan 2;16:329. doi: 10.1038/s41467-024-55588-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-55588-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11697257/",
+ "caption": "a Schematic of the tunable capacitively-shunted flux qubit and the control and readout circuitry. The flux biases Φx, Φz are each supplied by a DC voltage source and the Φz is further controlled by a fast arbitrary waveform generator, joined to the DC control through a diplexer. Readout is done by measuring the transmission through an rf-SQUID terminated waveguide resonator coupled inductively to the qubit. b Schematic representation of the LZ sequence. The blue and red dashed lines indicate the energies of the diabatic states, which are separated by \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\epsilon ({\\Phi }_{z})=2{I}_{p}({\\Phi }_{z}-{\\Phi }_{z}^{{{\\rm{sym}}}})$$\\end{document}ϵ(Φz)=2Ip(Φz−Φzsym). The grey lines indicate the eigenenergies of the qubit, which has a minimum gap of Δ at the symmetry point \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\Phi }_{z}^{{{\\rm{sym}}}}$$\\end{document}Φzsym. The curly arrows indicate the dominant open-system effects in the LZ measurements in the weak-coupling limit, which are excitations around the symmetry point and relaxation after the symmetry point. The double-well plots on either side of the energy level diagram are a representation of the qubit potential at the beginning and end of the LZ sweep.",
+ "caption_title": "The flux qubit and the dissipative LZ transition.",
+ "abstract": "Landau-Zener tunneling, which describes the transition in a two-level system during a sweep through an anti-crossing, is a model applicable to a wide range of physical phenomena. Realistic quantum systems are affected by dissipation due to coupling to their environments. An important aspect of understanding such open quantum systems is the relative energy scales of the system itself and the system-environment coupling, which distinguishes the weak- and strong-coupling regimes. Using a tunable superconducting flux qubit, we observe the crossover from weak to strong coupling to the environment in Landau-Zener tunneling. Our results confirm previous theoretical studies of dissipative Landau-Zener tunneling in the weak and strong coupling limits. We devise a spin bath model that effectively captures the crossover regime. This work is relevant for understanding the role of dissipation in quantum annealing, where the system is expected to go through a cascade of Landau-Zener transitions before reaching the target state.",
+ "n_figs": 4,
+ "quote": "The curly arrows indicate the dominant open-system effects in the LZ measurements in the weak-coupling limit",
+ "role": "tool-validation",
+ "role2": "concept-schematic",
+ "role_confidence": 0.5,
+ "claim": "A tunable device with its control and readout circuitry is paired with a diagram of the sweep protocol and the dominant loss processes the experiment will probe.",
+ "layout": "2 stacked panels: circuit schematic on top, energy-level diagram below, left-to-right",
+ "tags": [
+  "superconducting-qubit",
+  "experimental-setup",
+  "landau-zener-sweep",
+  "open-quantum-system",
+  "device-schematic"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "minimal",
+  "colorful"
+ ],
+ "description": "Two stacked schematic panels with no data plots. Panel a is a circuit diagram. A black qubit loop (shunt capacitor, Josephson junctions, flux biases Φx and Φz) sits in the centre. On the left, purple control lines go to DC sources and a fast waveform generator joined through a diplexer, coupled by inductors. On the right, a blue readout chain has an rf-SQUID and a resonator ending in a waveguide. Panel b is an energy-level diagram. Crossing red and blue dashed diabatic lines are overlaid with grey avoided-crossing curves that have a gap Δ. Wavy arrows mark excitation (Γge) and relaxation (Γeg) rates. Small double-well potentials flank the diagram, and a time axis runs from t=0 to T_LZ. The eye goes first to the colour-coded circuit.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11697257.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11697257.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PMC10902396",
+ "pmcid": "PMC10902396",
+ "doi": "10.1038/s41467-024-45630-3",
+ "pmid": 38418512,
+ "title": "Understanding activity-stability tradeoffs in biocatalysts by enzyme proximity sequencing",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Feb 28;15:1807. doi: 10.1038/s41467-024-45630-3",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-45630-3",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902396/",
+ "caption": "(Top) A pooled library of enzyme variants is displayed on yeast. (Left) The cell population is sorted into bins based on the expression level of the displayed enzyme. (Right) The pooled variant library is assayed for DAOx activity using a cascade peroxidase-mediated proximity labeling reaction with single cell fidelity and sorted into bins. The genetic composition of cells in the sorted bins is quantified via high-throughput sequencing and the distribution of each variant along the expression and activity axes is converted into a fitness score. Joint analysis of the two independent datasets provides insights into the effects of mutations on folding stability and activity of the enzyme.",
+ "caption_title": "Schematic depicting the EP-Seq workflow.",
+ "abstract": "Understanding the complex relationships between enzyme sequence, folding stability and catalytic activity is crucial for applications in industry and biomedicine. However, current enzyme assay technologies are limited by an inability to simultaneously resolve both stability and activity phenotypes and to couple these to gene sequences at large scale. Here we present the development of enzyme proximity sequencing, a deep mutational scanning method that leverages peroxidase-mediated radical labeling with single cell fidelity to dissect the effects of thousands of mutations on stability and catalytic activity of oxidoreductase enzymes in a single experiment. We use enzyme proximity sequencing to analyze how 6399 missense mutations influence folding stability and catalytic activity in a D-amino acid oxidase from Rhodotorula gracilis. The resulting datasets demonstrate activity-based constraints that limit folding stability during natural evolution, and identify hotspots distant from the active site as candidates for mutations that improve catalytic activity without sacrificing stability. Enzyme proximity sequencing can be extended to other enzyme classes and provides valuable insights into biophysical principles governing enzyme structure and function.",
+ "n_figs": 5,
+ "quote": "Joint analysis of the two independent datasets provides insights into the effects of mutations on folding stability and activity of the enzyme.",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.85,
+ "claim": "A two-branch pooled assay measures two independent phenotypes per variant by sorting and sequencing, then combines them to expose a tradeoff between them.",
+ "layout": "Two parallel columns split by a dashed line, top-to-bottom, converging on a bottom box",
+ "tags": [
+  "deep-mutational-scanning",
+  "pooled-library-sorting",
+  "dual-phenotype-readout",
+  "workflow-overview",
+  "activity-stability-tradeoff"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "A workflow schematic with a yeast cell icon at the top. The cell carries variants shown as coloured enzyme shapes. Arrows run left and right from it into two columns divided by a vertical dashed line. The left column, 'Expression screen', shows antibody detection of the displayed enzyme on the yeast surface. Beside it is a red-to-blue flow cytometry histogram split into four numbered sorting bins. The right column, 'Activity screen', shows a peroxidase cascade in which fluorescent tyramide labels the yeast. Its green-shaded histogram is also split into four bins. Below each histogram is a sequencer icon with aligned DNA reads, then a heatmap of scores by position (rows) and amino-acid variant (columns). Arrows from both heatmaps converge on a boxed bottom line reading 'Catalytic properties', 'Folding stability' and 'Activity-stability tradeoff'. The eye goes first to the top cell and the bold column headings.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10902396.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10902396.webp",
+ "img": "cc-by"
+}

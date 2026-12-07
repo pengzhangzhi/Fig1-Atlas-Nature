@@ -1,0 +1,48 @@
+{
+ "id": "PMC11219787",
+ "pmcid": "PMC11219787",
+ "doi": "10.1038/s41467-024-49707-x",
+ "pmid": 38956065,
+ "title": "Experimental demonstration of tunable hybrid improper ferroelectricity in double-perovskite superlattice films",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jul 2;15:5549. doi: 10.1038/s41467-024-49707-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-49707-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11219787/",
+ "caption": "a Reflection high-energy electron diffraction (RHEED) patterns and intensity oscillations during the film growth. The twofold superstructure peaks are marked by the yellow arrows. b Cross-sectional TEM image of SL90 at low magnification, and HRTEM image at the interface between the films and substrates. The additional diffraction spots numbered by white arrows in the FFT image correspond to three growth modes of double perovskites. c X-ray diffraction θ-2θ scan of the superlattice films with different thicknesses grown on Nb:STO substrates. The inset is a magnification of the epitaxial peaks along (002)Nb:STO peaks. d XRD reciprocal space maps around Nb:STO (103) peaks of the superlattice films with different epitaxial strains. e Statistical results of OP epitaxial strains and full-width half maximum (FWHM) with different film thicknesses.",
+ "caption_title": "Epitaxial growth and strain of La2NiMnO6/La2CoMnO6 superlattice films.",
+ "abstract": "Hybrid improper ferroelectricity can effectively avoid the intrinsic chemical incompatibility of electronic mechanism for multiferroics. Perovskite superlattices, as theoretically proposed hybrid improper ferroelectrics with simple structure and high technological compatibility, are conducive to device integration and miniaturization, but the experimental realization remains elusive. Here, we report a strain-driven oxygen octahedral distortion strategy for hybrid improper ferroelectricity in La2NiMnO6/La2CoMnO6 double-perovskite superlattices. The epitaxial growth mode with mixed crystalline orientations maintains a large strain transfer distance more than 90 nm in the superlattice films with lattice mismatch less than 1%. Such epitaxial strain permits sustainable long-range modulation of oxygen octahedral rotation and tilting, thereby inducing and regulating hybrid improper ferroelectricity. A robust room-temperature ferroelectricity with remnant polarization of ~ 0.16 μC cm−2 and piezoelectric coefficient of 2.0 pm V−1 is obtained, and the density functional theory calculations and Landau-Ginsburg-Devonshire theory reveal the constitutive correlations between ferroelectricity, octahedral distortions, and strain. This work addresses the gap in experimental studies of hybrid improper ferroelectricity for perovskite superlattices and provides a promising research platform and idea for designing and exploring hybrid improper ferroelectricity.",
+ "n_figs": 4,
+ "quote": "Statistical results of OP epitaxial strains and full-width half maximum (FWHM) with different film thicknesses.",
+ "role": "tool-validation",
+ "role2": "system-qualification",
+ "role_confidence": 0.55,
+ "claim": "The films grow epitaxially with a layered structure and measurable, thickness-dependent strain relaxation, establishing the material platform that later property measurements depend on.",
+ "layout": "5 panels, 2 rows; growth monitoring and TEM left, diffraction and strain statistics right",
+ "tags": [
+  "epitaxial-growth-characterization",
+  "strain-transfer-thickness",
+  "diffraction-and-microscopy-validation",
+  "thin-film-platform",
+  "crystal-quality-vs-thickness"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "quantitative plot",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Five panels of structural characterization of thin films. Panel a is an intensity-vs-growth-time trace from electron diffraction. Teal, orange and navy segments mark alternating deposition and annealing stages, and inset diffraction patterns for three thicknesses carry yellow arrows at superstructure streaks. Panel b stacks a low-magnification cross-section image, a high-resolution lattice image of the film/substrate interface, and a Fourier transform with numbered spots. Three small cartoons of tilted crystal units sit below it. Panel c is a 3D waterfall of X-ray scans for five thicknesses, with a zoomed side plot. Panel d is a row of five reciprocal-space maps, with yellow thickness labels. Panel e overlays a red strain line on blue FWHM bars. The eye goes first to the colorful waterfall and the maps.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11219787.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11219787.webp",
+ "img": "cc-by"
+}

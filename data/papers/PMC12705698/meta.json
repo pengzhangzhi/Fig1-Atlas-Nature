@@ -1,0 +1,46 @@
+{
+ "id": "PMC12705698",
+ "pmcid": "PMC12705698",
+ "doi": "10.1038/s41467-025-66049-4",
+ "pmid": 41276529,
+ "title": "Protein Set Transformer: a protein-based genome language model to power high-diversity viromics",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Nov 23;16:11123. doi: 10.1038/s41467-025-66049-4",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-66049-4",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12705698/",
+ "caption": "a General overview of the graph-based PST for learning genome representations from contextualized protein embeddings. Each protein is represented by an ESM2 protein embedding. PST internally represents each genome as a graph, consisting of multiple subgraphs of fully connected, locally adjacent proteins. The size of each subgraph is a tuned hyperparameter. PST uses multi-head attention both to contextualize protein embeddings within each genome and to learn per-protein weights for a weighted averaged over each genome. See Supplementary Fig. 1 for a modeling-centric view of PST. Both protein and genome representations can be used for an appropriate downstream task. b Triplet mining workflow that includes the data augmentation technique c PointSwap sampling. For each training genome, a positive genome is identified from the ESM2 embedding space defined as the minimum Chamfer distance. Then, a negative, less related, genome is chosen from the PST embedding space that is the next farther genome after the positive. We augment our training data by creating hybrid genomes that swap similar protein vectors between each genome and its positive genome. d Pictorial representation of the triplet loss objective function used to train PST on viral genomes. The operational objective of triplet loss is to embed each genome and its positive genome closer in embedding space than each genome and its negative genome, within a tunable distance margin.",
+ "caption_title": "The Protein Set Transformer (PST) architecture and training regime.",
+ "abstract": "Exponential increases in microbial and viral genomic data demand transformational advances in scalable, generalizable frameworks for their interpretation. Standard homology-based functional analyses are hindered by the rapid divergence of microbial and especially viral genomes and proteins that significantly decreases the volume of usable data. Here, we present Protein Set Transformer (PST), a protein-based genome language model that models genomes as sets of proteins without considering sparsely available functional labels. Trained on >100k viruses, PST outperforms other homology- and language model-based approaches for relating viral genomes based on shared protein content. Further, PST demonstrates protein structural and functional awareness by clustering capsid-fold-containing proteins with known capsid proteins and uniquely clustering late gene proteins within related viruses. Our data establish PST as a valuable method for diverse viral genomics, ecology, and evolutionary applications. We posit that the PST framework can be a foundation model for microbial genomics when trained on suitable data.",
+ "n_figs": 6,
+ "quote": "The operational objective of triplet loss is to embed each genome and its positive genome closer in embedding space",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.93,
+ "claim": "A new model design and its training objective are laid out step by step, from input representation through learned outputs and the loss that shapes them.",
+ "layout": "4 panels, architecture left column, training pipeline right, top-to-bottom arrows",
+ "tags": [
+  "genome-language-model",
+  "triplet-loss-training",
+  "data-augmentation",
+  "architecture-schematic",
+  "set-based-representation"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "icon-heavy",
+  "colorful"
+ ],
+ "description": "A single all-schematic figure in two colour-coded columns. The left blue panel (a) traces the model top to bottom. A genome with numbered, colour-coded protein boxes becomes a graph, passes through message passing along edges, and ends in weighted average pooling. The outputs are contextualized protein embeddings and one genome embedding, each shown beside a small numeric vector. The right column is headed 'Training objective'. A green panel (b) shows positive and negative mining in embedding space, with real and augmented paths. A nested inset (c) shows a point-swap sampling step between genomes. A beige panel (d) compares before and after learning with anchor, positive and negative distances (d_ap, d_an, margin alpha) for real and augmented triplets. Thick black arrows link the panels, and the eye starts at the top-left genome icon.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12705698.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12705698.webp",
+ "img": "cc-by"
+}

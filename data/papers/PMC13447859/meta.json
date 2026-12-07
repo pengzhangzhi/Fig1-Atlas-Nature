@@ -1,0 +1,48 @@
+{
+ "id": "PMC13447859",
+ "pmcid": "PMC13447859",
+ "doi": "10.1038/s41467-026-74729-y",
+ "pmid": 42362537,
+ "title": "PlanarFold: a coarse-grained molecular dynamics model of RNA in two-dimensional space",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Jun 26;17:7998. doi: 10.1038/s41467-026-74729-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-74729-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13447859/",
+ "caption": "a The MD pipeline of PlanarFold. By incorporating dynamic programming (DP), three potential terms (base-pairing, base-stacking, and stem-angle) are selectively applied to residues in the stem region. The instantaneous coordinates from MD is utilized by DP to determine the secondary structure at each integration step. The trajectory of secondary structures, along with their corresponding energies and base pairs, are recorded over the course of the simulation. b The 3D structure of an RNA hairpin (PDB ID: 1ZIH [10.2210/pdb1ZIH/pdb]) and its corresponding 2D planar representation, with nucleotides A, U, C, and G colored red, green, blue, and yellow, respectively. The arrows labeled 1, 2, and 3 indicate stem angle, base stacking, and base pairing terms, respectively. The variables θ, ψ, and d denote the angle of stem angle term, the angle of base stacking term, and the distance of base pairing term, respectively. c The instantaneous 2D coordinates (left) are used to calculate the contact map matrix Cmap(i,j) (right) between res[i] and res[j] (for |i - j| > 4). On the lower-left triangle of the map, all inter-residue contacts are displayed; on the upper-right triangle, only close contacts (with a cutoff of 14.0 Å) are shown. The color bar represents the values of Cmap(i,j) in Å−2. The contact map is partitioned into isolated helix regions (R1–R4), which are subjected to dynamic programming to determine the optimal base pairs and thus the secondary structure of the current MD frame (see Methods and Supplementary Methods).",
+ "caption_title": "The sampling pipeline and coarse-grained representation of PlanarFold.",
+ "abstract": "RNAs serve versatile functional roles by virtue of their structures and dynamics. RNA computational models are typically tailored to either perform structural modeling or solve a specific class of folding problems. Here, we present PlanarFold, a coarse-grained RNA model that integrates molecular dynamics simulation in two-dimensional space with dynamic programming to explore the diverse dynamic behaviours of RNAs, achieving a speedup of more than four orders of magnitude compared with all-atom molecular dynamics models. We demonstrate that, at the secondary structure level, PlanarFold quantitatively reproduces experimental results across diverse scenarios, including the native secondary structures, thermodynamics and kinetics, mechanical properties, and co-transcriptional and de novo folding pathways. The conformational dynamics revealed by PlanarFold can provide mechanistic insight into how RNAs perform or lose functions, and offer potential targets for mutagenesis and therapeutics design, as well as guide the development of RNA-based devices.",
+ "n_figs": 6,
+ "quote": "The instantaneous coordinates from MD is utilized by DP to determine the secondary structure at each integration step.",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "A new simulation method works by coupling continuous dynamics with a combinatorial optimizer, and reduces each component to a simplified representation.",
+ "layout": "3 panels: flowchart on top, two linked schematics below, left-to-right flow",
+ "tags": [
+  "coarse-grained-simulation",
+  "method-pipeline",
+  "dynamic-programming",
+  "dimensional-reduction",
+  "rna-secondary-structure"
+ ],
+ "panel_mix": [
+  "schematic",
+  "molecular structure",
+  "map"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Three panels. Panel a is a flowchart. Input files in a pink box on the left feed a grey rounded box labelled Molecular Dynamics Simulation. Inside it, a time-increment step leads to a contact map, then an orange dynamic-programming box, then a secondary structure, then a force-term box. A parallel box for standard forces joins them at an update-coordinates step and a Continue? diamond. A loop arrow returns to the start, and the No branch leads to a pink output box. Panel b shows a 3D hairpin structure next to a flat 2D bead diagram. Coloured circles mark nucleotides, and numbered arrows mark angle, stacking and pairing terms. Panel c shows a branched 2D structure with helix regions R1-R4. Arrows link it to a grayscale contact-map heatmap with a triangle for each region. The orange box draws the eye first.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13447859.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13447859.webp",
+ "img": "cc-by"
+}

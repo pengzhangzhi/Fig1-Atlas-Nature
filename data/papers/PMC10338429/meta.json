@@ -1,0 +1,47 @@
+{
+ "id": "PMC10338429",
+ "pmcid": "PMC10338429",
+ "doi": "10.1038/s41467-023-39880-w",
+ "pmid": 37438395,
+ "title": "A protein kinase coordinates cycles of autophagy and glutaminolysis in invasive hyphae of the fungus Magnaporthe oryzae within rice cells",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jul 12;14:4146. doi: 10.1038/s41467-023-39880-w",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-39880-w",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10338429/",
+ "caption": "a Rice blast disease symptoms of leaves infected with the indicated strains. Spores were applied to 3-week-old rice seedlings of the susceptible cultivar CO-39 at a rate of 1 × 105 spores ml−1. Images were taken at 120 h post inoculation (hpi). b Live-cell imaging at 38 hpi of detached rice leaf sheath epidermal cells infected with the indicated strains showing how Δrim15 strains are impaired for biotrophic growth. c–e Live-cell imaging at 36 hpi (c), 39 hpi (d) and 44 hpi (e) of detached rice leaf sheath epidermal cells infected with the indicated strains expressing Pwl2-mCherry:NLS and Bas4-GFP as membrane integrity markers. White arrowheads indicate appressorial penetration sites. Red arrows indicate BICs in the merged channel for ease of viewing. Stars indicate movement of IH into neighboring cells. BF is brightfield. Scale bars are 10 µm. Representative images and values are derived from observing 50 infected rice cells per leaf sheath per strain. n = 3 biological replicates. Values are means ± SD. c–e Source data are provided as a Source Data file.",
+ "caption_title": "M. oryzae RIM15 is required for biotrophic growth and interfacial membrane integrity.",
+ "abstract": "The blast fungus Magnaporthe oryzae produces invasive hyphae in living rice cells during early infection, separated from the host cytoplasm by plant-derived interfacial membranes. However, the mechanisms underpinning this intracellular biotrophic growth phase are poorly understood. Here, we show that the M. oryzae serine/threonine protein kinase Rim15 promotes biotrophic growth by coordinating cycles of autophagy and glutaminolysis in invasive hyphae. Alongside inducing autophagy, Rim15 phosphorylates NAD-dependent glutamate dehydrogenase, resulting in increased levels of α-ketoglutarate that reactivate target-of-rapamycin (TOR) kinase signaling, which inhibits autophagy. Deleting RIM15 attenuates invasive hyphal growth and triggers plant immunity; exogenous addition of α-ketoglutarate prevents these effects, while glucose addition only suppresses host defenses. Our results indicate that Rim15-dependent cycles of autophagic flux liberate α-ketoglutarate – via glutaminolysis – to reactivate TOR signaling and fuel biotrophic growth while conserving glucose for antioxidation-mediated host innate immunity suppression.",
+ "n_figs": 9,
+ "quote": "M. oryzae RIM15 is required for biotrophic growth and interfacial membrane integrity.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "Deleting a single gene abolishes disease and breaks the host-pathogen interface, shown by whole-organism symptoms and cell-level imaging.",
+ "layout": "5 panels: leaf photos, then stacked micrograph series by time point, top to bottom",
+ "tags": [
+  "gene-deletion-phenotype",
+  "pathogen-virulence",
+  "host-membrane-integrity",
+  "live-cell-imaging",
+  "loss-of-function-rescue"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Panel a shows rows of infected leaves for wild type, two independent deletion mutants and a complemented strain. Wild type and the complemented strain are covered in lesions, while the mutant leaves look mostly green. Panel b has brightfield micrographs of host cells at 38 hours. In wild type, the fungus has spread into neighbouring cells, marked with yellow stars. In the mutants, it stays confined to the first cell, and white arrowheads mark where it entered. Panels c to e are fluorescence image grids at 36, 39 and 44 hours. Red marks a fungal effector and green marks a membrane-integrity marker. Columns separate genotypes. Each column has a percentage of cells showing that phenotype, with ± SD. Diffuse green fill in a whole cell signals a loss of membrane integrity. Red arrows, white arrowheads and scale bars guide the eye.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10338429.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10338429.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "PMC11910522",
+ "pmcid": "PMC11910522",
+ "doi": "10.1038/s41467-025-57880-w",
+ "pmid": 40089486,
+ "title": "Midbrain ghrelin receptor signalling regulates binge drinking in a sex specific manner",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Mar 15;16:2568. doi: 10.1038/s41467-025-57880-w",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-57880-w",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11910522/",
+ "caption": "A Schematic of experimental timeline. B Female mice consumed more alcohol than males (p = 0.0217; n’s=8 F, 7 M). C Representative image of CART+Fos labelling in the EWcp. D Female and male mice showed increased %CART+Fos expression in the EWcp after alcohol consumption compared to naïve controls (female p < 0.001, male p = 0.0152), with female alcohol mice showing greater %CART+Fos than male counterparts (p = 0.0132; n’s=11 F naïve, 8 F alcohol, 6 M naïve, 7 M alcohol). E Alcohol consumption showed a positive correlation with %CART+Fos expression in the EWcp (R2 = 0.3877, p = 0.0132; n = 15 [8 F, 7 M pooled]). F Female, but not male, mice showed increased %Fos+CART-positive expression in the EWcp (naïve vs. alcohol female p = 0.0187 [n = 11 naïve, 8 alcohol]; male p = 0.4232 [n = 6 naïve, 6 alcohol]), but neither sex showed differences in (G) %Fos+CART-negative (female p = 0.2222; male p = 0.2215) nor differences between sexes in alcohol groups (p = 0.6353; n’s=10 F naïve, 8 F alcohol, 6 M naïve, 6 M alcohol). H Schematic of experimental timeline for chemogenetic targeting, I viral approach and J representative image of viral transduction of EWCART cells. Female mice injected with control virus showed no changes in alcohol consumption following CNO administration in K cumulative intake (p = 0.1891; n = 8) or L total alcohol consumption (p = 0.3727; n = 8). However, female mice injected with hM4Di virus showed a reduction in alcohol consumption following CNO administration in M cumulative intake across time (p = 0.0020; n = 9) and N total alcohol consumption (p = 0.0097; n = 9). Male mice that were injected with control virus showed no changes in alcohol consumption following CNO administration in O cumulative intake (p = 0.4723; n = 7) or P total alcohol consumption (p = 0.8496; n = 7). Male mice injected with hM4Di virus showed no change in Q cumulative (p = 0.9517; n = 8) or R total alcohol intake (p = 0.7385; n = 8). Data expressed as mean ± SEM. Panel B, L, N, P, R analysed by two-sided unpaired t-test, Panel D, F, G, K, M, O, Q analysed by two-way ANOVA with Bonferroni post-hoc, Panel E analysed by linear regression. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001. Scale bar= 100 μm (C overview), 40 μm (C overlay), 200 μm J. Full statistics in Table S3 and source data are provided as a Source Data File. Created in BioRender. Walker, L. (2025) https://BioRender.com/u78n049 & https://BioRender.com/l95j352 [Agreement #AI27UEQ6WA & UC27UEQHWA].",
+ "caption_title": "Edinger Wesphal (EW)CART cells mediate alcohol binge drinking in female, but not male mice.",
+ "abstract": "Risky drinking rates are rising, particularly in women, yet sex as a biological variable has only recently gained traction. The centrally projecting Edinger-Westphal (EWcp) nucleus has emerged as a key regulator of alcohol consumption. Here we found that EWcppeptidergic cells reduce binge drinking specifically in female mice. We show this effect is mediated by the ghrelin receptor (GHSR), with EWcppeptidergic inhibition blocking ghrelin-induced drinking and Ghsr knockdown in EWcppeptidergic, but not EWcpglutamatergic or ventral tegmental area cells, reducing binge drinking in females, independent of circulating sex hormones. Female mice showed higher EWcp Ghsr expression, and EWcppeptidergic neurons were more sensitive to ghrelin. Moreover, intra-EWcp delivery of GHSR inverse agonist and antagonist reduced binge drinking, suggesting direct actions of ghrelin. These findings highlight the EWcp as a critical mediator of excessive alcohol consumption via GHSR in female mice, offering insights into the ghrelin system’s role in alcohol consumption.",
+ "n_figs": 6,
+ "quote": "Female mice injected with hM4Di virus showed a reduction in alcohol consumption following CNO administration",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.85,
+ "claim": "A neural cell population is recruited by a behavior in one sex only, and silencing it selectively reduces that behavior in that sex.",
+ "layout": "18 panels: timeline and observational plots on top, chemogenetic design, then 2x4 grid of line/bar plots",
+ "tags": [
+  "sex-specific-behavior",
+  "neuronal-activation-mapping",
+  "chemogenetic-silencing",
+  "binge-drinking",
+  "correlation-then-causation"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "micrograph/photo",
+  "schematic",
+  "cartoon organism"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense multi-panel figure. The top row has an experimental timeline with a cage cartoon, a bar plot of intake by sex, and two red/green micrographs of CART and Fos labelling in naive versus alcohol mice. Below are bar plots and a scatter plot of the percentage of activated cells. Female data are green and male data are blue. The middle row shows a second timeline, a brain-injection schematic and a red viral-expression micrograph. The lower half is a 2x4 grid of line and bar plots with grey headers (female/male, control/inhibitory virus), comparing saline with CNO. Significance asterisks mark the female inhibitory-virus panels, and the other three groups show no change.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11910522.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11910522.webp",
+ "img": "cc-by"
+}

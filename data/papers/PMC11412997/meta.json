@@ -1,0 +1,48 @@
+{
+ "id": "PMC11412997",
+ "pmcid": "PMC11412997",
+ "doi": "10.1038/s41467-024-52541-w",
+ "pmid": 39300141,
+ "title": "Maintenance and transformation of representational formats during working memory prioritization",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Sep 19;15:8234. doi: 10.1038/s41467-024-52541-w",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-52541-w",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11412997/",
+ "caption": "A Participants encoded a sequence of 3 images of natural objects and were asked to remember this content during two subsequent maintenance periods that were separated by a retro-cue (M1 – retro-cue – M2). The cue prompted participants to either selectively maintain items at particular list positions (single-item trials, “1, 2, 3” in the figure) or to maintain all items in their order of presentation (multi-item trials, “All” in the figure). During the probe, six items were presented, which included all encoded items and three exemplars from previously presented or novel categories (Methods). The figure displays representative images very similar to those shown during the experiment, in compliance with a CC BY license (https://creativecommons.org/licenses/by/4.0/). B Electrode implantation included 438 electrodes in the ventral visual stream (VVS, N = 28 participants; top) and 146 electrodes in the prefrontal cortex (PFC, N = 16 participants; bottom). Cortical areas included in each region are highlighted in pink. C Behavioral performance was significantly higher for single as compared to multi-item trials in our patient group (paired t-test, two-sided, n = 32). D Left: Representational patterns in the RSA analyses included neural activity across electrodes, time points (5 time points in each 500 ms window), and frequencies. Spearman correlations were computed in windows of 500 ms, incrementing in 100 ms steps (middle). Analyses were performed in individual frequencies in the 3-150 Hz range in the model-based RSA analyses, and within different frequency bands (theta, alpha, beta, low-gamma, high-gamma) in the contrast-based analyses. Source data are provided as a Source Data file. Image sources (A): Tree 1: https://www.istockphoto.com/en/portfolio/YutthasartYanakornsiri; Tree 2: https://www.istockphoto.com/en/portfolio/Coldimages; Robot 1 and 2: https://www.istockphoto.com/en/portfolio/Ociacia; Hand: https://www.istockphoto.com/en/portfolio/Hanis; Planet: https://www.istockphoto.com/en/portfolio/GeorgeManga. **p < 0.01.",
+ "caption_title": "Experimental procedure, electrode coverage, and behavioral results.",
+ "abstract": "Visual working memory depends on both material-specific brain areas in the ventral visual stream (VVS) that support the maintenance of stimulus representations and on regions in the prefrontal cortex (PFC) that control these representations. How executive control prioritizes working memory contents and whether this affects their representational formats remains an open question, however. Here, we analyzed intracranial EEG (iEEG) recordings in epilepsy patients with electrodes in VVS and PFC who performed a multi-item working memory task involving a retro-cue. We employed Representational Similarity Analysis (RSA) with various Deep Neural Network (DNN) architectures to investigate the representational format of prioritized VWM content. While recurrent DNN representations matched PFC representations in the beta band (15–29 Hz) following the retro-cue, they corresponded to VVS representations in a lower frequency range (3–14 Hz) towards the end of the maintenance period. Our findings highlight the distinct coding schemes and representational formats of prioritized content in VVS and PFC.",
+ "n_figs": 5,
+ "quote": "Electrode implantation included 438 electrodes in the ventral visual stream (VVS, N = 28 participants; top) and 146 electrodes in the prefrontal cortex",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.85,
+ "claim": "The task procedure, sampling coverage of the recorded brain regions, and a basic behavioral effect are laid out so the later representational analyses can be trusted.",
+ "layout": "4 panels: task timeline on top, brain maps and bar plot in the middle, analysis schematic below",
+ "tags": [
+  "working-memory",
+  "intracranial-recording",
+  "task-timeline",
+  "electrode-coverage",
+  "analysis-pipeline"
+ ],
+ "panel_mix": [
+  "schematic",
+  "map",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Panel A is a horizontal task timeline on black and white. Three object images (a tree, a robot, a hand) are each followed by a fixation cross. A first maintenance period of 1.5–2 s comes next, then a cue box reading either 'ALL' or '1, 2, 3' and a second maintenance period of 3.5–4 s. A six-image probe array ends the sequence. Panel B shows pink-highlighted brain surfaces seen from the side and from above. Navy dots mark electrodes in the ventral visual stream (top) and the prefrontal cortex (bottom). Panel C is a paired bar and line plot of proportion correct. Single-item trials are higher than multi-item trials, and a significance asterisk sits above the bars. Panel D is a schematic of the analysis. It shows stacked time-frequency maps, colored windowed pattern vectors across time, and frequency-band stacks from 3–8 Hz to 75–150 Hz. The eye goes first to the timeline across the top.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11412997.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11412997.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PMC13369169",
+ "pmcid": "PMC13369169",
+ "doi": "10.1038/s41467-026-72659-3",
+ "pmid": 42103721,
+ "title": "Maternal RSV vaccination generates high-affinity antibodies that efficiently transfer to infants, providing enhanced passive immunity",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 May 8;17:6223. doi: 10.1038/s41467-026-72659-3",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-72659-3",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13369169/",
+ "caption": "A Schematic design of the maternal RSV vaccine immunization is shown. Samples were collected at delivery from 58 mother-infant pairs in the unvaccinated (No Vx) group and 49 mother-infant pairs in the Abrysvo vaccinated (RSV Vx) group vaccinated with Pfizer RSV vaccine (Abrysvo) given at 32- and 36-weeks’ gestation. Comprehensive antibody profiling of mother and cord blood samples from both cohorts was performed via RSV-A2 and RSV-B1 neutralizing antibodies in the RSV-LINT assay, RSV-A2 prefusion F and G attachment glycoprotein binding antibody kinetics and isotyping using surface plasmon resonance, and IgG interactions with RSV-A2 and RSV-B1 prefusion F and G glycoproteins in a multiplex bead-based assay. B, C Neutralizing antibody titer (RSV-LINT50; serum titer to reduce 50% RSV infectious units) against RSV-A2 (B) and RSV-B1 (C) strains are shown for mother (M) and cord blood (C) samples from the unvaccinated group (No Vx; n = 58) and in the Abrysvo vaccinated group (RSV Vx; n = 49). Geometric means are shown as the central line, with the whiskers indicate 95% confidence interval. GMT values are shown above for each of the groups. The fold change between cord blood vs. mother pairs within each group, as well as between vaccinated vs unvaccinated samples, is shown. Differences between mother-cord blood pairs within each group or corresponding samples between vaccinated and unvaccinated groups were examined for statistical significance by two-sided, paired or unpaired t tests, respectively, and statistically significant values (p-values < 0.05) are shown.",
+ "caption_title": "Study design and neutralizing antibodies in mother-infant pairs generated following of maternal RSV vaccination.",
+ "abstract": "Respiratory syncytial virus (RSV) remains the leading cause of hospitalization in young children. A bivalent pre-fusion (preF) protein RSV vaccine was licensed for pregnant persons in 2023 (Abrysvo, Pfizer), but the impact of RSV maternal immunization on maternal-fetal immunity has not been well characterized. We analyze neutralizing antibody responses, binding antibodies, and antibody affinity maturation in 58 unvaccinated and 49 vaccinated pregnant individuals and their infants. Maternal RSV vaccination induces robust neutralizing antibodies against both RSV-A2 and RSV-B1 strains, with geometric mean titers 8-fold and 13.4-fold higher, respectively, in vaccinated versus unvaccinated participants. Vaccination significantly enhances binding antibodies to RSV-preF protein (5.2-fold higher) and antibody affinity maturation (3.7-fold higher). High-quality RSV-specific antibodies are efficiently transferred across the placenta. However, early preterm infants showed reduced antibody transfer efficiency compared with full-term infants. These findings demonstrate that maternal RSV vaccination generates high-quality, affinity-matured transferable antibodies that provide passive immunity to infants.",
+ "n_figs": 6,
+ "quote": "Comprehensive antibody profiling of mother and cord blood samples from both cohorts was performed via RSV-A2 and RSV-B1 neutralizing antibodies",
+ "role": "study-design",
+ "role2": "headline-result",
+ "role_confidence": 0.6,
+ "claim": "Samples from intervention and control cohorts are profiled by several assays, and the first readout shows the intervention sharply raises the primary functional response in both paired compartments.",
+ "layout": "3 panels: cohort timeline and assay schematic on top, two matched dot plots below",
+ "tags": [
+  "cohort-design",
+  "paired-samples",
+  "vaccination-response",
+  "functional-readout",
+  "intervention-vs-control"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "The top panel (A) is a cohort schematic. Two pregnant-figure icons, a black unvaccinated one and a red vaccinated one, sit beside timeline bars that end in a delivery blood drop. A syringe marks the vaccine at the third trimester. Arrows lead from the maternal and cord blood label to three assay boxes on the right: neutralization with virus icons, a binding-response sensorgram in black and blue, and a magnetic-bead multiplex assay with its antigen list. Below, panels B and C are matching log-scale dot plots for two virus strains. Each shows four groups, coloured black, blue, red and pink, with mean and confidence-interval bars. Geometric mean titers sit above the plots, and fold-change brackets with p-values link the groups. The eye goes first to the large red and black figures, then to the red clusters, which sit much higher than the others.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13369169.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13369169.webp",
+ "img": "cc-by"
+}

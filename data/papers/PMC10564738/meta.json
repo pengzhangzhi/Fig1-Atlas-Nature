@@ -1,0 +1,46 @@
+{
+ "id": "PMC10564738",
+ "pmcid": "PMC10564738",
+ "doi": "10.1038/s41467-023-41996-y",
+ "pmid": 37816721,
+ "title": "PdCu nanoalloy decorated photocatalysts for efficient and selective oxidative coupling of methane in flow reactors",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Oct 10;14:6343. doi: 10.1038/s41467-023-41996-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-41996-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10564738/",
+ "caption": "a C2 yield rate over different noble co-catalysts decorated TiO2 with the equal molar amount to Pd. b Influence of second transition metal cocatalysts with the equal molar amount to Pd on C2 production at 1.5-hour run. c CH4 total conversion rate and C2 selectivity over PdCu/TiO2 with different CH4: O2 ratios (the ratios were 53: 1, 114: 1, 176: 1, and 373: 1, respectively). Error bars (standard deviation) in the figure were obtained from three sampling runs. d C2 synthesis over PdCu/TiO2 during an intermittent 112-hour reaction with the CH4: O2 ratio of 373: 1, these data were collected every 30 min. e Summary of turnover frequency (TOF) and turnover number (TON) achieved on PdCu/TiO2 and other reported representative photocatalysts (λ > 300 nm) at room temperature (1: AuPd/ZnO79; 2: Au/ZnO80; 3: Ga2O3-K81; 4: MgO-SiO282; 5: Ce-Al2O383; 6: Au/WO323; 7: Ag-H3PW12O40/TiO233; 8: Pt-CuOx/TiO212; 9: Pt/Ga-TiO2-SiO284; 10: Au/TiO214; 11: TiO2/SiO285; 12: SiO2-Al2O3-TiO286; 13: H-MOR87; 14: FSM-1688; 15: GaN: ZnO89; 16: Zn5(OH)8Cl2·H2O90, 17: this work.). The insert figure is the zoomed rectangle region indicated with the dash line in the main panel, showing the range of TON between 0–10 and TOF between 0–0.9. Among them, the values of photocatalyst 3, 4, 13 and 14 are still too small to see even in the enlarged insert. The calculation method is shown in the Method section. Reaction condition in (a, b): gas hourly space velocity (GHSV = 342,000 mL gcat−1 hour−1), CH4: O2 = 114: 1, 10% of CH4, Ar as balance gas, 365 nm LED 40 W, 30 °C; the reaction condition in (c) was similar to the above except the ratio of CH4: O2 and the reaction condition in (d) was also similar except the ratio of CH4: O2 was changed to 373: 1. Source data are provided as a Source Data file.",
+ "caption_title": "Photocatalytic OCM activity over PdCu nanoalloy decorated TiO2.",
+ "abstract": "Methane activation by photocatalysis is one of the promising sustainable technologies for chemical synthesis. However, the current efficiency and stability of the process are moderate. Herein, a PdCu nanoalloy (~2.3 nm) was decorated on TiO2, which works for the efficient, stable, and selective photocatalytic oxidative coupling of methane at room temperature. A high methane conversion rate of 2480 μmol g−1 h−1 to C2 with an apparent quantum efficiency of ~8.4% has been achieved. More importantly, the photocatalyst exhibits the turnover frequency and turnover number of 116 h−1 and 12,642 with respect to PdCu, representing a record among all the photocatalytic processes (λ > 300 nm) operated at room temperature, together with a long stability of over 112 hours. The nanoalloy works as a hole acceptor, in which Pd softens and weakens C-H bond in methane and Cu decreases the adsorption energy of C2 products, leading to the high efficiency and long-time stability.",
+ "n_figs": 4,
+ "quote": "Summary of turnover frequency (TOF) and turnover number (TON) achieved on PdCu/TiO2 and other reported representative photocatalysts",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.88,
+ "claim": "A co-catalyst selected through stepwise screening delivers high, selective, stable conversion that outperforms reported benchmarks on efficiency and turnover.",
+ "layout": "5 panels: three stacked bar charts left, long stability trace top right, benchmark bars below",
+ "tags": [
+  "photocatalytic-methane-coupling",
+  "cocatalyst-optimization",
+  "long-term-stability",
+  "benchmark-comparison",
+  "headline-performance"
+ ],
+ "panel_mix": [
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Five all-data panels with no schematic. On the left, three stacked bar charts form a funnel. Panel a compares noble-metal co-catalysts on titania by C2 yield rate, with green ethane and blue ethylene stacks. Panel b compares second-metal additions and singles out one alloy as tallest. Panel c shows conversion by product at four methane-to-oxygen ratios, with a purple selectivity line on a second axis. Top right, panel d is a flat green line on a peach background, showing yield held steady over roughly 110 hours. Bottom right, panel e is a wide bar chart of turnover frequency (blue) and turnover number (orange) for 17 catalysts. The last bar, labelled 'this work', towers over the rest, and a dashed-box zoom inset shows the small values. The eye goes first to the tall final bars and the flat stability line.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10564738.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10564738.webp",
+ "img": "cc-by"
+}

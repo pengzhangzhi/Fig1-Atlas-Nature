@@ -1,0 +1,70 @@
+{
+ "a": "/work/zp70/fig1-nature-cache/ann",
+ "b": "/work/zp70/fig1-nature-cache/ann_haiku",
+ "n_figures": 184,
+ "n_only_a": 0,
+ "n_only_b": 0,
+ "models": {
+  "ann": {
+   "sonnet": 184
+  },
+  "ann_haiku": {
+   "haiku": 184
+  }
+ },
+ "axes": {
+  "role": {
+   "n": 184,
+   "jaccard": 0.705,
+   "primary_agree": 0.761
+  },
+  "panel_mix": {
+   "n": 184,
+   "jaccard": 0.863,
+   "primary_agree": 0.875
+  },
+  "style": {
+   "n": 184,
+   "jaccard": 0.646,
+   "primary_agree": 0.652
+  },
+  "evidence_in_figure": {
+   "n": 184,
+   "jaccard": 0.94,
+   "primary_agree": 0.94
+  },
+  "self_contained": {
+   "n": 184,
+   "jaccard": 0.75,
+   "primary_agree": 0.75
+  }
+ },
+ "role_confusion": {
+  "system-qualification -> headline-result": 5,
+  "study-design -> headline-result": 4,
+  "tool-validation -> concept-schematic": 3,
+  "background-primer -> concept-schematic": 3,
+  "tool-validation -> headline-result": 3,
+  "concept-schematic -> gap-framing": 2,
+  "headline-result -> study-design": 2,
+  "gap-framing -> concept-schematic": 2,
+  "clinical-motivation -> headline-result": 2,
+  "tool-validation -> system-qualification": 2,
+  "system-qualification -> gap-framing": 1,
+  "headline-result -> clinical-motivation": 1,
+  "system-qualification -> discovery-screen": 1,
+  "concept-schematic -> headline-result": 1,
+  "system-qualification -> study-design": 1,
+  "tool-validation -> study-design": 1,
+  "study-design -> discovery-screen": 1,
+  "headline-result -> discovery-screen": 1,
+  "background-primer -> headline-result": 1,
+  "study-design -> system-qualification": 1,
+  "tool-validation -> gap-framing": 1,
+  "headline-result -> concept-schematic": 1,
+  "system-qualification -> background-primer": 1,
+  "system-qualification -> concept-schematic": 1,
+  "headline-result -> gap-framing": 1,
+  "concept-schematic -> system-qualification": 1
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "PMC11167014",
+ "pmcid": "PMC11167014",
+ "doi": "10.1038/s41467-024-48868-z",
+ "pmid": 38862466,
+ "title": "DOT: a flexible multi-objective optimization framework for transferring features across single-cell and spatial omics",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jun 11;15:4994. doi: 10.1038/s41467-024-48868-z",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-48868-z",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11167014/",
+ "caption": "a From left to right: DOT takes two inputs: (i) spatially resolved transcriptomics data, which contains spatial measurements of genes at either high or low-resolution spots and their spatial coordinates, and (ii) reference singe-cell RNA-seq data, which contains single cells with categorical (e.g., cell type) or continuous (e.g., expression of genes that are missing in the spatial data) annotations. DOT employs several alignment objectives to locate the cell populations and the annotations therein in the spatial data. The alignment objectives ensure a high-quality transfer from different perspectives: b the expression profile of each spot in the spatial data (left) must be similar to the expression profile transferred to that spot from the reference scRNA-seq data (right), c the expression profile of each cell population in the reference data (left) must be similar to the expression profile of that cell population inferred in the spatial data (right), d expression map of each gene in the spatial data (left) must be similar to expression map of that gene as transferred from the reference data (right), e spots that are both adjacent and have similar expression profiles are likely to have similar compositions, and (f) if prior knowledge about the expected relative abundance of cell populations is available, the transfer should retain the given abundances.",
+ "caption_title": "Overview of inputs and outputs of DOT and its optimization framework.",
+ "abstract": "Single-cell transcriptomics and spatially-resolved imaging/sequencing technologies have revolutionized biomedical research. However, they suffer from lack of spatial information and a trade-off of resolution and gene coverage, respectively. We propose DOT, a multi-objective optimization framework for transferring cellular features across these data modalities, thus integrating their complementary information. DOT uses genes beyond those common to the data modalities, exploits the local spatial context, transfers spatial features beyond cell-type information, and infers absolute/relative abundance of cell populations at tissue locations. Thus, DOT bridges single-cell transcriptomics data with both high- and low-resolution spatially-resolved data. Moreover, DOT combines practical aspects related to cell composition, heterogeneity, technical effects, and integration of prior knowledge. Our fast implementation based on the Frank-Wolfe algorithm achieves state-of-the-art or improved performance in localizing cell features in high- and low-resolution spatial data and estimating the expression of unmeasured genes in low-coverage spatial data.",
+ "n_figs": 7,
+ "quote": "DOT employs several alignment objectives to locate the cell populations and the annotations therein in the spatial data.",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "A new framework takes two data types as input and outputs transferred features, guided by several complementary alignment objectives, each defined as a distance to minimize.",
+ "layout": "6 panels: large input-output flow on top, five objective schematics below",
+ "tags": [
+  "multi-objective-optimization",
+  "data-integration",
+  "input-output-overview",
+  "alignment-objectives",
+  "feature-transfer"
+ ],
+ "panel_mix": [
+  "schematic",
+  "map",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Panel a spans the top. It is a green flow diagram that runs left to right. Two inputs enter a central circle labelled DOT: grey spatial spots with x/y axes, and a coloured UMAP of reference single cells. A small convergence curve (objective value vs iteration) sits under the circle. Arrows lead to three outputs: a map of coloured spots showing cell-population locations, heatmaps of each population's abundance, and heatmaps of imputed missing genes. Below, five smaller panels (b–f) each illustrate one alignment objective. Panels b and c show observed and transferred colour-banded matrices with a highlighted row and a double-headed distance arrow. Panel d shows paired gene expression maps. Panel e shows a spot graph with neighbour arrows. Panel f shows expected and transferred pie charts. Colours match across panels and identify the four cell populations.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11167014.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11167014.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "PMC10721886",
+ "pmcid": "PMC10721886",
+ "doi": "10.1038/s41467-023-43873-0",
+ "pmid": 38097601,
+ "title": "Profiling ubiquitin signalling with UBIMAX reveals DNA damage- and SCFβ-Trcp1-dependent ubiquitylation of the actin-organizing protein Dbn1",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Dec 14;14:8293. doi: 10.1038/s41467-023-43873-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-43873-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10721886/",
+ "caption": "a Schematic representation of UBIMAX experimental system and workflow. LC-MS/MS; liquid chromatography-tandem mass spectrometry. b His6-ubiquitin was added to extracts at indicated concentrations and analysed by western blot. Arrow indicates concentration of His6-ubiquitin, 0.1 µg/µL, used in subsequent experiments. c, d Extracts were supplemented with DMSO or ubiquitin E1 inhibitor (“E1i”) prior to addition of untagged ubiquitin (“Ub”) or His6-Ubiquitin (“His6-Ub”). Reactions were initiated by addition of buffer (“no DNA”), undamaged plasmid DNA (“DNA”) or linearized plasmid DNA (“DSB”). Samples were analysed by western blot (c) 1 or 30 min after reaction initiation. UBIMAX (experimental outline in d) was performed in independent reaction quadruplicates. Samples were harvested at 30 min and subjected to the UBIMAX workflow outlined in a. no His Ub, untagged ubiquitin; Ub E1i, ubiquitin E1 inhibitor. e Pearson correlation matrix of the experiment outlined in d. Within-replicate mean and ±standard deviation is indicated. no His, untagged ubiquitin. f Mean percent contribution of ubiquitin peptides to summed peptide abundance for UBIMAX samples (“U”), derived from quadruplicate independent reactions, and three biologically independent replicates of a total extract proteome (“TP”). Error bars represent standard deviations. Significance was determined by one-way ANOVA with Tukey’s multiple comparisons test for all pairwise comparisons, with those indicated of p-values ˂ 0.0001. no, no DNA; un., undamaged plasmid DNA. g Depth of sequencing illustrated as distribution of log10(iBAQ)-values of ubiquitylated proteins detected by UBIMAX compared to proteins detected in a total extract proteome. Frequency distribution medians (“M”) are shown at the top left corner. iBAQ, intensity-based absolute quantification; a.u., arbitrary units. h Hierarchical clustering analysis of Z-scored ubiquitylated protein abundances robustly changing with DNA treatment. Gene names are provided on the left (or UniProtID if unannotated). Rep., replicate. i Volcano plot analysis comparing ubiquitylated proteins enriched from DSB- versus undamaged DNA-treated samples. Purple and blue dots indicate significantly enriched and -depleted ubiquitylated proteins. Significance was determined by two-tailed Student’s t-test, with permutation-based FDR-control with s0 = 0.1 and 2500 rounds of randomization, to ensure FDR ≤ 0.05. Source data are provided as a Source Data file.",
+ "caption_title": "UBIMAX efficiently and specifically detects ubiquitin-conjugated proteins in response to DSBs.",
+ "abstract": "Ubiquitin widely modifies proteins, thereby regulating most cellular functions. The complexity of ubiquitin signalling necessitates unbiased methods enabling global detection of dynamic protein ubiquitylation. Here, we describe UBIMAX (UBiquitin target Identification by Mass spectrometry in Xenopus egg extracts), which enriches ubiquitin-conjugated proteins and quantifies regulation of protein ubiquitylation under precise and adaptable conditions. We benchmark UBIMAX by investigating DNA double-strand break-responsive ubiquitylation events, identifying previously known targets and revealing the actin-organizing protein Dbn1 as a major target of DNA damage-induced ubiquitylation. We find that Dbn1 is targeted for proteasomal degradation by the SCFβ-Trcp1 ubiquitin ligase, in a conserved mechanism driven by ATM-mediated phosphorylation of a previously uncharacterized β-Trcp1 degron containing an SQ motif. We further show that this degron is sufficient to induce DNA damage-dependent protein degradation of a model substrate. Collectively, we demonstrate UBIMAX’s ability to identify targets of stimulus-regulated ubiquitylation and reveal an SCFβ-Trcp1-mediated ubiquitylation mechanism controlled directly by the apical DNA damage response kinases.",
+ "n_figs": 4,
+ "quote": "UBIMAX efficiently and specifically detects ubiquitin-conjugated proteins in response to DSBs.",
+ "role": "tool-validation",
+ "role2": "headline-result",
+ "role_confidence": 0.6,
+ "claim": "A new enrichment-and-mass-spectrometry workflow is shown to be efficient, specific and reproducible, and it flags a novel stimulus-responsive target against known ones.",
+ "layout": "9 panels: workflow schematic on top, blots and design in the middle, plots below, left-to-right",
+ "tags": [
+  "proteomics-method",
+  "ubiquitin-enrichment",
+  "benchmarking",
+  "dna-damage-response",
+  "target-discovery"
+ ],
+ "panel_mix": [
+  "schematic",
+  "gel/blot",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Nine panels, a to i. Panel a is a horizontal cartoon workflow. A frog and egg extract lead to a tube with tagged ubiquitin added, then bead pulldown, on-bead digestion, a C18 tip, a mass spectrometer with spectra, and a volcano-style output. Below it are a titration western blot (b) and a large multi-lane blot (c) with labelled conditions. Panel d is a branching experimental-design tree. Panel e is a red Pearson correlation heatmap with boxed replicate values. Panel f is a coloured-dot bar chart with significance stars. Panel g is a histogram of protein abundance, comparing the enriched set with the total proteome. Panel h is a red-blue clustered heatmap with gene names. Panel i is a volcano plot that labels dbn1 and other hits in purple. The eye goes first to the top workflow, then to the dense blot.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10721886.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10721886.webp",
+ "img": "cc-by"
+}

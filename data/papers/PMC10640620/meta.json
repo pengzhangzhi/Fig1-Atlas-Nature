@@ -1,0 +1,47 @@
+{
+ "id": "PMC10640620",
+ "pmcid": "PMC10640620",
+ "doi": "10.1038/s41467-023-42972-2",
+ "pmid": 37951973,
+ "title": "Nanomedicine-based co-delivery of a calcium channel inhibitor and a small molecule targeting CD47 for lung cancer immunotherapy",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Nov 11;14:7306. doi: 10.1038/s41467-023-42972-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-42972-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10640620/",
+ "caption": "a Schematic diagram of LDH nanosheet synthesis and the subsequent drug loading. b Mechanism of antitumor immune responses against orthotopic lung tumors by TTA-Q6/RRX-001 co-delivery. (1) T-type calcium influx channel blockage by TTA-Q6, (2) calcium homeostatic deficiency in parallel with the CD47 downregulation by RRX-001, (3) ER stress induction due to the calcium deficiency, (4) calreticulin translocation towards the cell membrane. MΦ represents macrophages.",
+ "caption_title": "Schematic illustration of synthetic procedures and therapeutic mechanisms of LRT nanomedicine.",
+ "abstract": "Pro-tumoral macrophages in lung tumors present a significant challenge in immunotherapy. Here, we introduce a pH-responsive nanomedicine approach for activating anti-tumoral macrophages and dendritic cells. Using a layered double hydroxide nanosheet carrier, we co-deliver a T-type calcium channel inhibitor (TTA-Q6) and a CD47 inhibitor (RRX-001) into lung tumors. In the tumor acidic environment, TTA-Q6 is released, disrupting cancer cell calcium uptake, causing endoplasmic reticulum stress and inducing calreticulin transfer to the cell surface. Surface calreticulin activates macrophages and triggers dendritic cell maturation, promoting effective antigen presentation and therefore activating antitumor T cells. Simultaneously, RRX-001 reduces CD47 protein levels, aiding in preventing immune escape by calreticulin-rich cancer cells. In lung tumor models in male mice, this combined approach shows anti-tumor effects and immunity against tumor re-exposure, highlighting its potential for lung cancer immunotherapy.",
+ "n_figs": 8,
+ "quote": "Mechanism of antitumor immune responses against orthotopic lung tumors by TTA-Q6/RRX-001 co-delivery.",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.95,
+ "claim": "A two-drug carrier is built and, once in tumor tissue, triggers a stepwise cascade that turns immune cells against the tumor.",
+ "layout": "2 panels: synthesis strip on top, large circular mechanism cycle below, clockwise numbered steps",
+ "tags": [
+  "nanocarrier-co-delivery",
+  "immune-activation-cascade",
+  "proposed-mechanism-schematic",
+  "tumor-immunotherapy",
+  "stepwise-synthesis-to-mechanism"
+ ],
+ "panel_mix": [
+  "schematic",
+  "cartoon organism"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Panel a is a horizontal strip with three drawings joined by blue arrows. A bare layered nanosheet is coated with PEG, then loaded with two small-molecule drugs shown as coloured beads between the layers. Panel b is the main part. A cartoon mouse with a syringe and highlighted lungs sits at top left. A large central circle shows a cancer cell in the tumor stroma. The released drugs block a calcium channel, and the circle then runs through four numbered steps: calcium imbalance, ER stress, calreticulin moving to the cell surface. A balance icon shows CD47 outweighed by calreticulin. Blue arrows round the outside lead to macrophage polarization, dendritic cell maturation, antigen presentation and T cell activation. These end in an inset of tumor killing. Teal boxes label the outcomes.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10640620.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10640620.webp",
+ "img": "cc-by"
+}

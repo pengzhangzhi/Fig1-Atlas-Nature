@@ -1,0 +1,48 @@
+{
+ "id": "PMC10980692",
+ "pmcid": "PMC10980692",
+ "doi": "10.1038/s41467-024-47080-3",
+ "pmid": 38553451,
+ "title": "Nanoparticles targeting mutant p53 overcome chemoresistance and tumor recurrence in non-small cell lung cancer",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Mar 29;15:2759. doi: 10.1038/s41467-024-47080-3",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-47080-3",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10980692/",
+ "caption": "a Kaplan-Meier plot of the correlation between the mutation of p53 and the survival of patients with NSCLC (Log-rank Mantel–Cox test). Cisplatin (Cis), fluvastatin (Flu). b Outline of the assays of cisplatin treatment (low dose, 10 μM; moderate (mod) dose, 25 μM; high dose, 50 μM). Cholesterol (Cho). Heatmap of the number of mutations and RNA-seq analysis (c), ROS levels (d), Cho levels (e), and DNA damage (f) for wtp53-expressing cells treated with cisplatin for 30 days. g High-throughput sequencing before and after fluvastatin sodium (4 μM) treatment in A549 cells. h Genome-wide analysis. The volcano plot depicts the significance and magnitude of difference (Fold Change). The dashed line indicates the threshold of the Fold Change > 2 and adjusted p < 0.05. Some of the cancer related genes are labeled by dark colors. i GO enrichment analysis of differentially expressed genes (DEGs). The advanced bubble chart shows GO enrichment of DEGs in signaling pathways. The x-axis label represents the gene ratio, and the y-axis label represents GO terms. j GSEA analysis. The normalized enrichment scores (NES) and p values are indicated in each plot. k Heatmap analysis of mevalonate pathway genes from RNA-seq data. The color scale indicates the fold change in genes expression. l Schematic illustration of treatment with cisplatin. b, g created with BioRender.com. Data are shown as the mean ± SD; n.s. = no significance. Source data are provided as a Source Data file.",
+ "caption_title": "Mechanistic validation of a vicious accumulation between cisplatin and p53.",
+ "abstract": "Non-small cell lung cancer (NSCLC) shows high drug resistance and leads to low survival due to the high level of mutated Tumor Protein p53 (TP53). Cisplatin is a first-line treatment option for NSCLC, and the p53 mutation is a major factor in chemoresistance. We demonstrate that cisplatin chemotherapy increases the risk of TP53 mutations, further contributing to cisplatin resistance. Encouragingly, we find that the combination of cisplatin and fluvastatin can alleviate this problem. Therefore, we synthesize Fluplatin, a prodrug consisting of cisplatin and fluvastatin. Then, Fluplatin self-assembles and is further encapsulated with poly-(ethylene glycol)–phosphoethanolamine (PEG–PE), we obtain Fluplatin@PEG–PE nanoparticles (FP NPs). FP NPs can degrade mutant p53 (mutp53) and efficiently trigger endoplasmic reticulum stress (ERS). In this study, we show that FP NPs relieve the inhibition of cisplatin chemotherapy caused by mutp53, exhibiting highly effective tumor suppression and improving the poor NSCLC prognosis.",
+ "n_figs": 9,
+ "quote": "Kaplan-Meier plot of the correlation between the mutation of p53 and the survival of patients with NSCLC",
+ "role": "clinical-motivation",
+ "role2": "headline-result",
+ "role_confidence": 0.5,
+ "claim": "A factor's mutation status tracks poor patient outcome, and the treatment itself drives that mutation and resistance; a second compound reverses the effect.",
+ "layout": "12 panels, a–l, survival plot then assay outline, heatmaps, omics plots, closing schematic",
+ "tags": [
+  "chemoresistance-mechanism",
+  "survival-association",
+  "treatment-induced-mutation",
+  "transcriptomic-profiling",
+  "combination-therapy-rationale"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "schematic",
+  "table"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense multi-panel figure. It opens with a Kaplan-Meier survival curve for mutant versus wild-type patients, then a cartoon outline of a 30-day dose-escalation cell experiment feeding four assays: sequencing, ROS, DNA damage and cholesterol. Below are heatmaps of mutation counts and gene expression, plus time-course heatmaps of ROS, cholesterol and DNA damage across low, moderate and high doses in two cell lines. A second experiment, with and without a drug, leads to paired volcano plots, GO bubble charts, GSEA enrichment curves and a pathway-gene heatmap. A small lock-and-key schematic at the bottom right summarises the vicious cycle. Orange, blue and red heatmap palettes dominate, and the eye goes first to the survival curve at top left.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10980692.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10980692.webp",
+ "img": "cc-by"
+}

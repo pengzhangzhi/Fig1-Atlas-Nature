@@ -1,0 +1,47 @@
+{
+ "id": "PMC11399446",
+ "pmcid": "PMC11399446",
+ "doi": "10.1038/s41467-024-52306-5",
+ "pmid": 39271683,
+ "title": "Podocyte-specific KLF6 primes proximal tubule CaMK1D signaling to attenuate diabetic kidney disease",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Sep 13;15:8038. doi: 10.1038/s41467-024-52306-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-52306-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11399446/",
+ "caption": "a Experimental timeline for DOX treatment, UNx or SHAM procedures, STZ or VEH treatment and experimental endpoint. b Twenty-four hour urine albumin concentration (mg/24hrs); p = 0.0025 for NPHS2-rtTA (SHAM + VEH vs UNx + STZ) group, p = 0.0006 for UNx + STZ group. c Serum urea nitrogen (mg/dl); p = 0.0025 for NPHS2-rtTA (SHAM + VEH vs UNx+STZ), p = 0.0006 for UNx + STZ group. d Serum creatinine concentration (mg/dl) at 20 weeks of age; p = 0.016 for NPHS2-rtTA (SHAM + VEH vs UNx + STZ), p = 0.054 for UNx+STZ group. For SHAM + VEH groups, n = 5 (NPHS2-rtTA), n = 3 (KLF6PODTA) mice; for UNx + STZ groups, n = 7 (NPHS2-rtTA), n = 6 (KLF6PODTA) mice; *p < 0.05, **p < 0.01, ***p < 0.001; Mann–Whitney test, two-sided; data presented as mean ± SEM. e Survival curve for all 4 groups until 20 weeks of age (for SHAM + VEH group, n = 5 (NPHS2-rtTA); n = 3 (KLF6PODTA) mice, n = 14 for UNx+STZ groups; p = 0.0094 vs all other groups; Mantel-Cox test). Source data are provided as a Source Data file.",
+ "caption_title": "KLF6PODTA mice demonstrate a reduction in albuminuria and improved kidney function and overall survival compared to NPHS2-rtTA mice under diabetic conditions.",
+ "abstract": "Diabetic kidney disease (DKD) is the main cause of chronic kidney disease worldwide. While injury to the podocytes, visceral epithelial cells that comprise the glomerular filtration barrier, drives albuminuria, proximal tubule (PT) dysfunction is the critical mediator of DKD progression. Here, we report that the podocyte-specific induction of human KLF6, a zinc-finger binding transcription factor, attenuates podocyte loss, PT dysfunction, and eventual interstitial fibrosis in a male murine model of DKD. Utilizing combination of snRNA-seq, snATAC-seq, and tandem mass spectrometry, we demonstrate that podocyte-specific KLF6 triggers the release of secretory ApoJ to activate calcium/calmodulin dependent protein kinase 1D (CaMK1D) signaling in neighboring PT cells. CaMK1D is enriched in the first segment of the PT, proximal to the podocytes, and is critical to attenuating mitochondrial fission and restoring mitochondrial function under diabetic conditions. Targeting podocyte-PT signaling by enhancing ApoJ-CaMK1D might be a key therapeutic strategy in attenuating the progression of DKD.",
+ "n_figs": 7,
+ "quote": "KLF6PODTA mice demonstrate a reduction in albuminuria and improved kidney function and overall survival compared to NPHS2-rtTA mice under diabetic conditions.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "Inducing a protective factor in one cell type reduces functional damage and mortality under combined disease-inducing stress compared with control animals.",
+ "layout": "5 panels: timeline top-left, three bar plots, survival curve bottom-right, left-to-right",
+ "tags": [
+  "disease-mouse-model",
+  "cell-specific-induction",
+  "albuminuria-kidney-function",
+  "survival-benefit",
+  "genotype-vs-control"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "minimal",
+  "data-dense"
+ ],
+ "description": "Five-panel figure on a white background in black and white. Panel a is a small timeline from week 8 to week 20. It marks the surgery or sham at week 10, the STZ or vehicle injections at about week 12, and euthanasia at week 20. A thick bar below it marks the doxycycline diet. Panels b, c and d are bar charts with individual data points and SEM error bars. They show urine albumin, serum urea nitrogen and serum creatinine for control and transgenic mice, each under sham/vehicle or surgery/STZ. Significance brackets with asterisks, and one P=0.054, compare the groups. The control mice with surgery and STZ have much higher values than the transgenic mice. Panel e is a Kaplan-Meier survival curve over 22 weeks. It shows the control mice with surgery and STZ dying earlier than the other groups. The eye goes first to the tall bars in panel b.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11399446.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11399446.webp",
+ "img": "cc-by"
+}

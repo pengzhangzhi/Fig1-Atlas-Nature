@@ -1,0 +1,49 @@
+{
+ "id": "PMC12592401",
+ "pmcid": "PMC12592401",
+ "doi": "10.1038/s41467-025-65660-9",
+ "pmid": 41198695,
+ "title": "Lottery before peer review is associated with increased female representation and reduced estimated economic cost in a German funding line",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Nov 6;16:9824. doi: 10.1038/s41467-025-65660-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-65660-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12592401/",
+ "caption": "A Gender proportions at different stages for the Freiraum funding line over the past 3 years, since its establishment in 2022. This funding line was specifically designed to process applications in a cost-efficient manner. In 2022, funding allocation was based on a first-come, first-served procedure with subsequent peer review, where 40.8% of applicants were female, and 38% of the funded recipients were female. In 2023 and 2024, the allocation was conducted via a lottery-first approach with subsequent peer review. Under this approach, female researchers accounted for 45% of applicants and ~47% of funding recipients. See Methods for procedural details. B Timeline of the application and evaluation process for the 2024 lottery-first approach. The process began with the submission of expressions of interest (maximum 1500 characters) on 12 February 2024, and concluded with notifications of funded proposals on 1 October 2024. A total of 6033 expressions of interest were submitted, of which 5792 (96.0%) met eligibility criteria. From these, 939 (15.6%) applicants participated in an initial survey. Following the lottery, 500 applicants were invited to submit full proposals (maximum 9000 characters), and 461 full proposals were ultimately received. After the full proposal submissions, 82 applicants participated in a second survey. Following peer review, 152 projects were selected for funding (success rate of 30.4% based on 500 winning lots). Among the 229 peer reviewers involved in the evaluation, 128 participated in a survey assessing the peer review process.",
+ "caption_title": "Female representation across two different cost-efficient approaches to third-party funding and an overview of the surveys of this study during the lottery-first approach in 2024.",
+ "abstract": "Research funding is a key determinant of scientific progress. However, current allocation procedures for third-party funding are criticized due to high costs and biases in the selection. Here, we present data from a large German funding organization on an implementation of a lottery-first approach followed by peer review to allocate funding. We examine the changes in submissions and funded projects of female applicants after implementation, estimate the costs of the overall allocation process, and report on the attitudes and satisfaction of researchers and reviewers. The data show an increase of 10% in submissions and a 23% increase in funded projects from female applicants with the lottery-first approach compared to a previously used procedure. Additionally, the lottery-first approach was estimated to have 68% lower economic costs compared to a conventional single-stage peer review approach. Satisfaction with this funding approach was high and around half of applicants preferred an initial lottery followed by peer review over a conventional approach. Thus, the lottery-first approach is a promising addition to allocation procedures.",
+ "n_figs": 3,
+ "quote": "In 2023 and 2024, the allocation was conducted via a lottery-first approach with subsequent peer review.",
+ "role": "study-design",
+ "role2": "headline-result",
+ "role_confidence": 0.6,
+ "claim": "A new allocation procedure is shown to shift group representation among applicants and awardees, alongside a timeline of its stages and the surveys collecting evidence on it.",
+ "layout": "2 panels stacked: stacked-bar comparison on top, annotated process timeline below",
+ "tags": [
+  "funding-allocation",
+  "lottery-before-review",
+  "gender-representation",
+  "process-timeline",
+  "survey-design"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "flow/consort diagram",
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "data-dense",
+  "text-heavy"
+ ],
+ "description": "Two stacked panels. Panel A is a set of horizontal 100% stacked bars grouped under three procedure-year headings (2022 first-come-first-served, 2023 and 2024 lottery-first, the last shaded beige). Each group has rows for submitted, lottery-passed and accepted stages, with sample sizes. Bars are teal for female, a thin yellow-green sliver for diverse/not specified, and purple for male. Percentages for the female share are printed in the bars, and a vertical reference line marks the 2022 accepted share so later bars can be compared against it. Panel B is a horizontal timeline from 12 February to 1 October 2024. Coloured blocks (red applicants, blue foundation, yellow reviewers) mark stages such as expression of interest, lottery, full proposal, review and selection. Red and yellow bracket lines below mark three surveys and list what each measured.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12592401.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12592401.webp",
+ "img": "cc-by"
+}

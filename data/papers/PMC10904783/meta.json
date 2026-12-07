@@ -1,0 +1,47 @@
+{
+ "id": "PMC10904783",
+ "pmcid": "PMC10904783",
+ "doi": "10.1038/s41467-024-46209-8",
+ "pmid": 38424147,
+ "title": "Coherent control of enhanced second-harmonic generation in a plasmonic nanocircuit using a transition metal dichalcogenide monolayer",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Feb 29;15:1855. doi: 10.1038/s41467-024-46209-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-46209-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904783/",
+ "caption": "A Schematics of second-harmonic generation (SHG) from the MoSe2 monolayer. The MoSe2 lattice is artistically presented: blue/yellow spheres represent molybdenum/selenium atoms, respectively. The MoSe2 monolayer lies in the x–y plane, excited by a fundamental frequency (Eω) laser (red field arrow) propagating towards the z-direction. The SHG signal (E2ω) from MoSe2 is expressed by the green field arrow, where φω is the angle between the polarization angle of the input laser and the x-direction (defined parallel to one of the MoSe2 armchair edges). B Polar plots for the MoSe2-induced SHG when a polarization analyzer is orientated in ±45°. C Schematic illustration of the polarization-selective modal properties of a plasmonic two-wire transmission-line (TWTL) router. When the input signal is parallel/perpendicular to the nanowire direction, the symmetric/antisymmetric mode is excited. When the input laser field is 45°/−45° linearly polarized, only the top/bottom nanowire carries surface plasmon polariton (SPP) field, respectively, where the charge densities of each excited mode are represented by black circles with + and − symbols. D Polar plots of the router for second-harmonic signals. E Schematics of the functionality of the MoSe2-plasmonic hybridized integrated nonlinear router. MoSe2 is placed on top of the plasmonic router. Different routing directions of SPP fields are depicted with purple and black arrows corresponding to different linear polarization states of the input signal. F Polar plot for the routing period comparison of MoSe2 (solid lines) and plasmonic (dotted lines) indicates the MoSe2-plasmonic hybrid circuit routing could be achieved when φω = ±11.25°.",
+ "caption_title": "Working principle.",
+ "abstract": "Nonlinear nanophotonic circuits, renowned for their compact form and integration capabilities, hold potential for advancing high-capacity optical signal processing. However, limited practicality arises from low nonlinear conversion efficiency. Transition metal dichalcogenides (TMDs) could present a promising avenue to address this challenge, given their superior optical nonlinear characteristics and compatibility with diverse device platforms. Nevertheless, this potential remains largely unexplored, with current endeavors predominantly focusing on the demonstration of TMDs’ coherent nonlinear signals via free-space excitation and collection. In this work, we perform direct integration of TMDs onto a plasmonic nanocircuitry. By controlling the polarization angle of the input laser, we show selective routing of second-harmonic generation (SHG) signals from a MoSe2 monolayer within the plasmonic circuit. Routing extinction ratios of 14.86 dB are achieved, demonstrating good coherence preservation in this hybrid nanocircuit. Additionally, our characterization indicates that the integration of TMDs leads to a 13.8-fold SHG enhancement, compared with the pristine nonlinear plasmonic nanocircuitry. These distinct features—efficient SHG generation, coupling, and controllable routing—suggest that our hybrid TMD-plasmonic nanocircuitry could find immediate applications including on-chip optical frequency conversion, selective routing, switching, logic operations, as well as quantum operations.",
+ "n_figs": 4,
+ "quote": "Polar plot for the routing period comparison of MoSe2 (solid lines) and plasmonic (dotted lines) indicates the MoSe2-plasmonic hybrid circuit routing could be achieved",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "A proposed hybrid design combines two polarization-dependent components so that routing switches at a predicted, finer angular period than either component alone.",
+ "layout": "6 panels in two rows, schematics on top with polar plots beneath, left-to-right",
+ "tags": [
+  "hybrid-nonlinear-router",
+  "polarization-selective-routing",
+  "working-principle",
+  "component-combination",
+  "angular-periodicity"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Six panels in two rows. The top row holds three schematics. Panel A shows a blue-and-yellow atomic lattice with a thick red incident field arrow and a green emitted field arrow, plus x and y axes. Panel C shows four gold two-wire waveguide drawings with green polarization arrows and circled plus and minus charge symbols for the symmetric, antisymmetric, 45° and −45° modes. Panel E shows the lattice laid over a branching gold waveguide, with black and purple input arrows and matching output arrows. The bottom row shows three polar plots, B, D and F, with solid and dotted petal curves in black and purple. The B plot has many narrow petals, D has four broad petals, and F is a half-plane plot with marked ±11.25° angles. Colour codes the polarization channels. The eye goes first to the red and green arrows in A, then to the gold branching waveguide in E.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10904783.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10904783.webp",
+ "img": "cc-by"
+}

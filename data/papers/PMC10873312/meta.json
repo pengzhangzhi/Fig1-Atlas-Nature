@@ -1,0 +1,48 @@
+{
+ "id": "PMC10873312",
+ "pmcid": "PMC10873312",
+ "doi": "10.1038/s41467-024-45852-5",
+ "pmid": 38365882,
+ "title": "Hijacking of nucleotide biosynthesis and deamidation-mediated glycolysis by an oncogenic herpesvirus",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Feb 16;15:1442. doi: 10.1038/s41467-024-45852-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-45852-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10873312/",
+ "caption": "A A diagram depicting CAD in pyrimidine synthesis and in RelA deamidation to drive aerobic glycolysis via upregulating glycolysis-associating enzymes and regulators. B A heatmap of intracellular metabolites with z-score normalization for Human Oral Keratinocytes-16B (HOKs) infected with KSHV (MOI = 30, 48 h). Full names of the metabolites are provided in the methods. C HOKs and Lymphatic Endothelial Cells (LECs) were infected with KSHV (MOI = 30 and 10, respectively). Whole cell lysates (WCLs) were prepared at 24 h and analyzed by two-dimensional gel electrophoresis (2DGE) and immunoblotting. HOKs (D) and Tert-immortalized Microvascular Endothelial (TIME) cells (E) were infected with KSHV (MOI = 30 and 3, respectively). Real-time quantitative PCR (RT-qPCR) analyses of the indicated mRNAs were then performed. HOKs (F) and TIME cells (G) were infected with KSHV (MOI = 30 and 3, respectively) for 72 h. WCLs were processed in parallel and analyzed by immunoblotting with the indicated antibodies. H HOKs and LECs were infected with KSHV (MOI = 30 and 10, respectively) for the indicated hours. The culturing medium was collected to determine lactate concentration. I TIME cells were infected with KSHV (MOI = 3) for 72 h. The culturing medium was collected to determine lactate concentration at 16 h post medium replacement. J HOKs were infected with KSHV (MOI = 30) for 24 h. Cells were then analyzed by Seahorse assay and oxygen consumption rate (OCR) was plotted against the extracellular acidification rate (ECAR). K 293 T cells were transfected with plasmids expressing flag-tagged wild-type (WT) CAD or CAD phospho-mimetic mutant S1859E, and then infected with KSHV (MOI = 5) for 24 h. WCLs were analyzed by 2DGE and immunoblotting. Data are presented as mean ± SD of n = 3 biological replicates (1D, 1E, 1H, and 1I) and mean ± SEM of n = 3 biological replicates (1 J). Blots were representative of at least two independent experiments (1 C, 1 F, 1 G, and 1 K). Significance was calculated using two-tailed, unpaired Student’s t-test. Source data are provided as a source data file. See also Fig. S1.",
+ "caption_title": "KSHV infection promotes CAD activity and induces RelA deamidation.",
+ "abstract": "Kaposi’s sarcoma-associated herpesvirus (KSHV) is the causative agent of Kaposi’s sarcoma (KS) and multiple types of B cell malignancies. Emerging evidence demonstrates that KSHV reprograms host-cell central carbon metabolic pathways, which contributes to viral persistence and tumorigenesis. However, the mechanisms underlying KSHV-mediated metabolic reprogramming remain poorly understood. Carbamoyl-phosphate synthetase 2, aspartate transcarbamoylase, and dihydroorotase (CAD) is a key enzyme of the de novo pyrimidine synthesis, and was recently identified to deamidate the NF-κB subunit RelA to promote aerobic glycolysis and cell proliferation. Here we report that KSHV infection exploits CAD for nucleotide synthesis and glycolysis. Mechanistically, KSHV vCyclin binds to and hijacks cyclin-dependent kinase CDK6 to phosphorylate Ser-1900 on CAD, thereby activating CAD-mediated pyrimidine synthesis and RelA-deamidation-mediated glycolytic reprogramming. Correspondingly, genetic depletion or pharmacological inhibition of CDK6 and CAD potently impeded KSHV lytic replication and thwarted tumorigenesis of primary effusion lymphoma (PEL) cells in vitro and in vivo. Altogether, our work defines a viral metabolic reprogramming mechanism underpinning KSHV oncogenesis, which may spur the development of new strategies to treat KSHV-associated malignancies and other diseases.",
+ "n_figs": 7,
+ "quote": "A diagram depicting CAD in pyrimidine synthesis and in RelA deamidation to drive aerobic glycolysis via upregulating glycolysis-associating enzymes and regulators.",
+ "role": "headline-result",
+ "role2": "background-primer",
+ "role_confidence": 0.6,
+ "claim": "Infection by the pathogen rewires host metabolism, boosting nucleotide-linked enzyme activity and a modification of a signaling factor that drives glycolysis, as shown across several cell types.",
+ "layout": "11 panels (A–K): pathway schematic and heatmap on top, then gels, bar plots, scatter, left-to-right",
+ "tags": [
+  "viral-metabolic-reprogramming",
+  "pathway-schematic-plus-data",
+  "infected-vs-mock-comparison",
+  "glycolysis-readout",
+  "post-translational-modification"
+ ],
+ "panel_mix": [
+  "schematic",
+  "gel/blot",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Panel A is a two-column pathway diagram. A green box shows de novo pyrimidine synthesis, with the enzyme CAD in blue at each step. A yellow box shows glycolysis, with HK4, PC and PDK2/3 in red. A blue banner above shows CAD deamidating RelA, and dashed blue arrows link that step to the glycolytic enzymes. Panel B is a blue heatmap of metabolites, with three mock rows and three infected rows. Panel C shows 2D gel immunoblots of RelA migration in two cell types. Panels D and E are grouped bar plots of mRNA over time in two cell types. Panels F and G are immunoblots with band quantification. Panels H and I are lactate bar plots. Panel J is a scatter of oxygen consumption versus acidification. Panel K shows 2D gels of CAD with wild-type and mutant forms. Mock samples are grey and infected samples are blue.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10873312.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10873312.webp",
+ "img": "cc-by"
+}

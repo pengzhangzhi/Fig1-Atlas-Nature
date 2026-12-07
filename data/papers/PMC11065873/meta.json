@@ -1,0 +1,49 @@
+{
+ "id": "PMC11065873",
+ "pmcid": "PMC11065873",
+ "doi": "10.1038/s41467-024-47453-8",
+ "pmid": 38697969,
+ "title": "Multiplexed representation of others in the hippocampal CA1 subfield of female mice",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 May 2;15:3702. doi: 10.1038/s41467-024-47453-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-47453-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11065873/",
+ "caption": "a Schematic of AAV2/1-EF1a-GCaMP6s virus injection, GRIN lens implantation and miniscope imaging. b A representative example of histological slice showing GCaMP6s expression (green), DAPI staining of nuclei (blue) and the trace of a GRIN lens (dashed lines). Scale bar: 500 μm. c Diagram of the experimental paradigm. An imaged mouse (blue) and a social partner (orange) interacted freely in an open field arena (18 imaged mice, 2162 imaged cells). Scale bar: 10 cm. d Diagram of the different reference frames leading to four cell categories. Place cells and social-place cells respectively represent the imaged (blue) or the other (orange) mouse relative to the environment. Allocentric and egocentric social-vector cells represent the position of the other mouse relative to that of the imaged mouse, with coordinates centered at the head of the imaged mouse, rotating with it (egoSVC) or fixed to the arena (alloSVC). e Representative examples of the four cell types (columns). Each subpanel shows spatial maps (left) and calcium event plots (right) for one cell. Peak event rate (P) and spatial information (I) in the corresponding reference frame is indicated. Scale bars: 20 cm. f Representative example of the spatial distribution of cells of each type in the field of view (color coded). g Left: Venn diagram representing the distribution of cells across categories. Right: Similar information in terms of percentage of cells in different combinations of categories. h–i Density of field peaks (left axis; bars) and coverage (right axis; line, mean ± s.e.m.) inside rings of increasing radii around the imaged mouse normalized by the area of the ring for alloSVCs (h) and egoSVCs (i). Note that around 70 cm, the maximum possible distance between mice, field density and coverage decay because conditions for animals to be at exactly 70 cm from each other are rarely met. j Cross-validated decoding error in each reference frame compared with shuffling (one dot per session; mean ± s.e.m., two-tailed Mann–Whitney test p-value indicated. From left to right, session number: 321, 182, 295, 338; Mann–Whitney U: 1779716, 1137944, 2432712, 3255215; Cliff’s Delta: −0.65, −0.31, −0.44, −0.43). Source data are provided as a Source Data file.",
+ "caption_title": "Multiplexed social coding in CA1 favors social-vector representations.",
+ "abstract": "Hippocampal place cells represent the position of a rodent within an environment. In addition, recent experiments show that the CA1 subfield of a passive observer also represents the position of a conspecific performing a spatial task. However, whether this representation is allocentric, egocentric or mixed is less clear. In this study we investigated the representation of others during free behavior and in a task where female mice learned to follow a conspecific for a reward. We found that most cells represent the position of others relative to self-position (social-vector cells) rather than to the environment, with a prevalence of purely egocentric coding modulated by context and mouse identity. Learning of a pursuit task improved the tuning of social-vector cells, but their number remained invariant. Collectively, our results suggest that the hippocampus flexibly codes the position of others in multiple coordinate systems, albeit favoring the self as a reference point.",
+ "n_figs": 6,
+ "quote": "Diagram of the different reference frames leading to four cell categories.",
+ "role": "headline-result",
+ "role2": "system-qualification",
+ "role_confidence": 0.55,
+ "claim": "Cells encode a partner's position in several reference frames at once, and the self-centered frame is the most common, as shown by classifying single cells and decoding.",
+ "layout": "10 panels: schematics top-left, example maps right, population stats and decoding plots bottom, left-to-right",
+ "tags": [
+  "multiplexed-coding",
+  "reference-frame-classification",
+  "calcium-imaging",
+  "social-vector-cells",
+  "decoding-versus-shuffle"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot",
+  "map"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "The top row is a set of schematics. Panel a shows the virus injection, GRIN lens and miniscope on a coronal brain section. Panel b is a histology image with green GCaMP expression, a blue DAPI stain and a dashed lens outline. Panel c shows two mice in a circular arena. Panel d is a four-column cartoon of the reference frames, with magenta coordinate arrows in each. The largest block, panel e, is a 5×4 grid of example cells. Each cell has a rainbow heat map beside a grey trajectory with black event dots. The columns are colour-coded: red, yellow, green and purple. Below are a field-of-view cell map (f), a Venn diagram with an UpSet-style bar chart (g), two histograms with coverage lines (h–i), and four violin and dot plots comparing decoding error with shuffles (j).",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11065873.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11065873.webp",
+ "img": "cc-by"
+}

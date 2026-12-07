@@ -1,0 +1,48 @@
+{
+ "id": "PMC11452664",
+ "pmcid": "PMC11452664",
+ "doi": "10.1038/s41467-024-52905-2",
+ "pmid": 39366977,
+ "title": "Viral-bacterial co-infections screen in vitro reveals molecular processes affecting pathogen proliferation and host cell viability",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Oct 4;15:8595. doi: 10.1038/s41467-024-52905-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-52905-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11452664/",
+ "caption": "A Workflow to screen interactions during co-infection: I) 6 bacterial enteric pathogens (all Gram-negative, controlled by LPS treatment) and 7 viral strains were employed in pairwise combinatorial co-infections of IFNγ-primed iBMDMs. Both simultaneous co-infection, as well as subsequent co-infection were assessed. II) Using plate-reader-based dynamic fluorescence measurement, host cell death (propidium iodide uptake) and pathogen proliferation or clearance (fluorescently tagged pathogens) were quantified over time for co-infection pairs and individual infections. III) Assuming Bliss neutrality, an expectation for host cell death or pathogen growth (purple curve in the scheme) was calculated and compared to the observed readout (blue curve). To do so, various dynamic parameters were quantified and assessed. IV) Subsequently to the unbiased screen, replicate reproducibility was evaluated, and a subset of interactions was subjected to validation by orthogonal biochemical assays. B Heatmap of z-scores for each pathogen combination (rows) and dynamic metric (columns) for each of the three readouts: host cell death, bacterial growth, viral growth (not measurable for murine norovirus strains due to the lack of a GFP-tag). Synergistic interactions are shown in blue, antagonisms in orange, z-scores larger than 2 and smaller than −2 are indicated by value.",
+ "caption_title": "Pipeline for unbiased co-infection screen enables dynamic capture of host-pathogen interactions.",
+ "abstract": "The broadening of accessible methodologies has enabled mechanistic insights into single-pathogen infections, yet the molecular mechanisms underlying co-infections remain largely elusive, despite their clinical frequency and relevance, generally exacerbating symptom severity and fatality. Here, we describe an unbiased in vitro screening of pairwise co-infections in a murine macrophage model, quantifying pathogen proliferation and host cell death in parallel over time. The screen revealed that the majority of interactions are antagonistic for both metrics, highlighting general patterns depending on the pathogen virulence strategy. We subsequently decipher two distinct molecular interaction points: Firstly, murine Adenovirus 3 modifies ASC-dependent inflammasome responses in murine macrophages, altering host cell death and cytokine production, thereby impacting secondary Salmonella infection. Secondly, murine Adenovirus 2 infection triggers upregulation of Mprip, a crucial mediator of phagocytosis, which in turn causes increased Yersinia uptake, specifically in virus pre-infected bone-marrow-derived macrophages. This work therefore encompasses both a first-of-its-kind systematic assessment of host-pathogen-pathogen interactions, and mechanistic insight into molecular mediators during co-infection.",
+ "n_figs": 5,
+ "quote": "Assuming Bliss neutrality, an expectation for host cell death or pathogen growth (purple curve in the scheme) was calculated and compared to the observed readout",
+ "role": "study-design",
+ "role2": "discovery-screen",
+ "role_confidence": 0.6,
+ "claim": "A systematic pairwise screening pipeline, scored against an independence-based neutral expectation, captures dynamic interaction effects between two agents across many combinations.",
+ "layout": "2 panels: left stacked four-step workflow schematic; right large multi-block heatmap, top-to-bottom",
+ "tags": [
+  "pairwise-combinatorial-screen",
+  "co-infection",
+  "dynamic-readouts",
+  "interaction-scoring",
+  "synergy-antagonism-heatmap"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "The figure has two panels. Panel A, on the left, is a vertical four-step workflow with Roman numeral headings. Step I shows cartoon bacteria and a virus-dose series crossed with a host cell. Step II shows a plate reader feeding two readouts, host cell death and fluorescent pathogen growth, with stacked growth curves below. Step III overlays observed and expected curves, marking onset, t50, gradient, maximum and area under the curve, and adds a small scoring grid. Step IV shows a replicate scatter plot and cartoon cells for validation. Panel B, on the right, is a tall heatmap. Rows are grouped by virus, then by subsequent or simultaneous infection, then by bacterium. Columns are metrics under Cell Death, Bacterial Growth and Viral Growth. A colour bar runs from orange antagonism to blue synergy, and some cells carry numeric z-scores.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11452664.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11452664.webp",
+ "img": "cc-by"
+}

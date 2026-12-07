@@ -1,0 +1,49 @@
+{
+ "id": "PMC12334674",
+ "pmcid": "PMC12334674",
+ "doi": "10.1038/s41467-025-62500-8",
+ "pmid": 40781079,
+ "title": "Early Locus Coeruleus noradrenergic axon loss drives olfactory dysfunction in Alzheimer’s disease",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Aug 8;16:7338. doi: 10.1038/s41467-025-62500-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-62500-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12334674/",
+ "caption": "a LC-NA neurons project to the olfactory bulb (OB). The OB is composed of five different layers. The dashed box highlights the analysed region in the OB. Graphic modified from Claudi, F. (2020). Mouse Top Detailed. Zenodo. 10.5281/zenodo.3925997. b Immunostaining of LC axons (NET, magenta) in the OB of C57BL/6 J and AppNL-G-F mice at 1, 2, 3 and 6 months of age. Scale bar: 50 µm. c Relative NET fibre density. (C57BL/6 J at 1,2,3,6 months: n = 4,5,6,7 and AppNL-G-F at 1,2,3,6 months: n = 5,4,6,8). d Absolute NET fibre density in different OB layers at 3 months of age. (Per layer: n = 5 C57BL/6 J vs. n = 6 AppNL-G-F). e Immunostaining of microglia (Iba1, green) and Aβ-plaques (Aβ, red). Scale bar: 50 µm. f Quantification of relative microglia density and (C57BL/6 J at 1,2,3,6 months: n = 5,5,6,7 and AppNL-G-F at 1,2,3,6 months: n = 5,4,6,8) (g) total Aβ-plaque load in AppNL-G-F mice. (1 vs. 2 months n = 4 vs. 4; 2 vs. 3 months n = 4 vs. 6; 3 vs .6 months n = 6 vs. 8). h Representative confocal images of TH-positive LC neurons (magenta) and Aβ-plaques (red). Scale bar: 50 µm. i Relative LC neuron number in 12-month-old C57BL/6 J and AppNL-G-F mice. (n = 3 vs. 3). j Olfactory tests used in study. k Time to find food in the buried food task at 1,3, and 6 months of age. (C57BL/6 J at 1,3,6 months: n = 9,14,14 and AppNL-G-F at 1,3,6 months: n = 10,18,24). l Exemplary traces of distance versus time animals spend interacting with a low (1:1000) and a high (1:1) vanilla odour concentration at 3 months of age. m Time mice spend in the investigation zone (<2 cm to cotton tip). (low/high vanilla for C57BL/6 J: n = 10/9 and low/high vanilla for AppNL-G-F: n = 11/10. n Number of entries in investigation zone (C57BL/6 J vs. AppNL-G-F: n = 9 vs. 9); Data expressed as mean ± s.e.m.; ns, not significant; *p < 0.05, **p < 0.01, ****p < 0.0001; unpaired, two-tailed t-test; 4 slices per animal in (c, d, f, i (8 slices) and k); One-way ANOVA with Sidak’s post-hoc test, 4 slices per animal in (g), Two-way ANOVA with Tukey’s post-hoc test in (m); Two-way ANOVA with Sidak’s post-hoc test in (n); Statistics shown in Supplementary Data 1. Source data are provided as a Source Data file.",
+ "caption_title": "Early LC axon degeneration in the OB coincides with olfactory deficits.",
+ "abstract": "Alzheimer’s disease (AD) often begins with non-cognitive symptoms such as olfactory deficits, which can predict later cognitive decline, though the mechanisms remain unclear. Pathologically, the brainstem locus coeruleus (LC), the main source of the neurotransmitter noradrenalin (NA) modulating olfactory information processing is affected early. Here we show early and distinct loss of noradrenergic input to the olfactory bulb (OB) coinciding with impaired olfaction in an AD mouse model, before appearance of amyloid plaques. Mechanistically, OB microglia recognize and phagocytose LC axons. Reducing phagocytosis genetically preserves LC axons and olfaction. Prodromal AD patients display elevated TSPO-PET signals in the OB, similarly to AppNL-G-F mice. We further confirm early LC axon degeneration in post-mortem OBs in patients with early AD. Our findings reveal a mechanism linking early LC damage to hyposmia in AD, suggesting olfactory testing and neurocircuit imaging for early diagnosis and enable timely therapeutic intervention for Alzheimer’s disease.",
+ "n_figs": 6,
+ "quote": "Early LC axon degeneration in the OB coincides with olfactory deficits.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "A specific input pathway degrades early and selectively in one region of a disease model, before classic pathology appears, and coincides with a matching functional behavioural deficit.",
+ "layout": "14 panels (a–n), anatomy schematic top-left, imaging and bar plots in the middle, behaviour assays bottom-right",
+ "tags": [
+  "early-axon-degeneration",
+  "region-specific-loss",
+  "time-course-disease-model",
+  "structure-function-coincidence",
+  "pre-pathology-deficit"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "quantitative plot",
+  "schematic",
+  "cartoon organism"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense multi-panel figure. Panel a, top left, is a sagittal mouse-brain cartoon with magenta projection lines running from a brainstem nucleus to the olfactory bulb. Beside it is a layered bulb diagram with a dashed box marking the analysed region. Panel b is a grid of magenta fibre micrographs, control above and disease model below, across four ages. Bar plots with dots and p-values follow: relative fibre density over time (c), density by layer (d), microglia density (f) and plaque load (g). Panel e shows green and red microglia and plaque images. Panels h and i show neuron staining and neuron counts. Panel j shows mouse cartoons for two smell tests. Panels k–n show time-to-find-food, movement traces and investigation measures. Grey marks control and blue marks model throughout.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12334674.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12334674.webp",
+ "img": "cc-by"
+}

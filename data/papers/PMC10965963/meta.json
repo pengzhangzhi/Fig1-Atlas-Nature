@@ -1,0 +1,46 @@
+{
+ "id": "PMC10965963",
+ "pmcid": "PMC10965963",
+ "doi": "10.1038/s41467-024-46812-9",
+ "pmid": 38531855,
+ "title": "Synthetically-primed adaptation of Pseudomonas putida to a non-native substrate D-xylose",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Mar 26;15:2666. doi: 10.1038/s41467-024-46812-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-46812-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10965963/",
+ "caption": "Schematic illustration of (a) upper sugar metabolism of P. putida EM42 PD310 and (b) pSEVA2213_xylABE plasmid construct. The PD310 strain18 capable of growth on D-xylose and its co-utilization with D-glucose bears low-copy-number plasmid pSEVA2213 with constitutive PEM7 promoter and a synthetic operon that encodes exogenous xylose isomerase pathway (XylA xylose isomerase and XylB xylulokinase) and xylose/H+ symporter XylE from Escherichia coli BL21(DE3). The xylA and xylE genes are preceded by synthetic ribosome binding sites (RBS), while xylB was left with its native RBS. Note that the elements in the plasmid scheme are not drawn to scale. The PD310 strain was also deprived of the gcd gene, which encodes periplasmic glucose dehydrogenase (PP_1444) to prevent the transformation of xylose to the dead-end product xylonate (XLN). The exogenous pathway converts xylose to xylulose 5-phosphate (X5P), which enters the EDEMP cycle formed by the reactions of the pentose phosphate pathway (brown arrows), the Embden-Meyerhof-Parnas pathway (orange arrows), and the Entner-Doudoroff pathway (blue arrows). Abbreviations: GLN, gluconate; G6P, glucose 6-phosphate; G3P, glyceraldehyde 3-phosphate; Km, kanamycin; 2KG, 2-ketogluconate; 6PG, 6-phosphogluconate; RK2, a broad-host-range origin of replication; T0, transcriptional terminator.",
+ "caption_title": "Pseudomonas putida EM42 PD310 used as a template strain in this study.",
+ "abstract": "To broaden the substrate scope of microbial cell factories towards renewable substrates, rational genetic interventions are often combined with adaptive laboratory evolution (ALE). However, comprehensive studies enabling a holistic understanding of adaptation processes primed by rational metabolic engineering remain scarce. The industrial workhorse Pseudomonas putida was engineered to utilize the non-native sugar D-xylose, but its assimilation into the bacterial biochemical network via the exogenous xylose isomerase pathway remained unresolved. Here, we elucidate the xylose metabolism and establish a foundation for further engineering followed by ALE. First, native glycolysis is derepressed by deleting the local transcriptional regulator gene hexR. We then enhance the pentose phosphate pathway by implanting exogenous transketolase and transaldolase into two lag-shortened strains and allow ALE to finetune the rewired metabolism. Subsequent multilevel analysis and reverse engineering provide detailed insights into the parallel paths of bacterial adaptation to the non-native carbon source, highlighting the enhanced expression of transaldolase and xylose isomerase along with derepressed glycolysis as key events during the process.",
+ "n_figs": 8,
+ "quote": "The exogenous pathway converts xylose to xylulose 5-phosphate (X5P), which enters the EDEMP cycle formed by the reactions of the pentose phosphate pathway",
+ "role": "background-primer",
+ "role2": null,
+ "role_confidence": 0.6,
+ "claim": "A host organism's established metabolic network is redrawn with the introduced pathway, deleted steps and plasmid construct that the study will build on.",
+ "layout": "2 panels: large circular pathway map left, inset plasmid map lower right; top-to-bottom flow",
+ "tags": [
+  "metabolic-engineering",
+  "pathway-schematic",
+  "non-native-substrate",
+  "template-strain",
+  "adaptive-evolution"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Panel a is a pathway diagram. Xylose enters from the medium on the upper left and crosses the periplasm and cytoplasm layers through XylE. It is then converted by XylA and XylB into X5P, shown in black arrows. X5P feeds a large looping cycle of coloured arrows: orange for Embden-Meyerhof-Parnas, brown for pentose phosphate and blue for Entner-Doudoroff. Nodes G6P, 6PG, X5P and G3P sit on the cycle, and pyruvate leads to the TCA cycle at the bottom. Glucose-derived side routes shown in grey dotted lines are blocked by red crosses at Gcd. Panel b, a grey inset at lower right, is a linear plasmid map. It shows the EM7 promoter, xylA, xylB and xylE genes, the T0 terminator, RK2 origin and KmR marker. The eye goes first to the colourful cycle.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10965963.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10965963.webp",
+ "img": "cc-by"
+}

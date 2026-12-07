@@ -1,0 +1,46 @@
+{
+ "id": "PMC10241881",
+ "pmcid": "PMC10241881",
+ "doi": "10.1038/s41467-023-39029-9",
+ "pmid": 37277351,
+ "title": "Bacteriophage therapy against pathological Klebsiella pneumoniae ameliorates the course of primary sclerosing cholangitis",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jun 5;14:3261. doi: 10.1038/s41467-023-39029-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-39029-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10241881/",
+ "caption": "a, b The prevalence of Kp, Pm, and Eg in fecal samples of patients with PSC was classified according to the presence of IBD complications (a) and the locations affected by colitis (b). Fisher’s exact test (a) or Chi-square test (b) were applied to compare the differences; ns not significant. c, d Characteristics of patients with PSC carrying both Kp and Eg compared with those of non-carriers. c Serum ALP levels. The data shown represent the mean ± standard error of the mean (SEM) (non-carriers: n = 17 patients, Kp+Eg carriers: n = 28 patients). The two-sided Mann–Whitney test was applied. d Transplant-free survival (non-carriers: n = 17 patients, Kp+Eg carriers: n = 28 patients). Kaplan–Meier analysis was applied to determine the cumulative survival percentages, and differences between groups were compared using the two-sided log-rank test.",
+ "caption_title": "The gut microbiota is associated with the clinical course of PSC.",
+ "abstract": "Primary sclerosing cholangitis (PSC) is characterized by progressive biliary inflammation and fibrosis. Although gut commensals are associated with PSC, their causative roles and therapeutic strategies remain elusive. Here we detect abundant Klebsiella pneumoniae (Kp) and Enterococcus gallinarum in fecal samples from 45 PSC patients, regardless of intestinal complications. Carriers of both pathogens exhibit high disease activity and poor clinical outcomes. Colonization of PSC-derived Kp in specific pathogen-free (SPF) hepatobiliary injury-prone mice enhances hepatic Th17 cell responses and exacerbates liver injury through bacterial translocation to mesenteric lymph nodes. We developed a lytic phage cocktail that targets PSC-derived Kp with a sustained suppressive effect in vitro. Oral administration of the phage cocktail lowers Kp levels in Kp-colonized germ-free mice and SPF mice, without off-target dysbiosis. Furthermore, we demonstrate that oral and intravenous phage administration successfully suppresses Kp levels and attenuates liver inflammation and disease severity in hepatobiliary injury-prone SPF mice. These results collectively suggest that using a lytic phage cocktail shows promise for targeting Kp in PSC.",
+ "n_figs": 6,
+ "quote": "Characteristics of patients with PSC carrying both Kp and Eg compared with those of non-carriers.",
+ "role": "clinical-motivation",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "In a patient population, carrying particular gut microbes is common regardless of a comorbidity and associates with worse biomarkers and survival.",
+ "layout": "4 panels in 2x2 grid: two bar charts on top, dot plot and survival curve below",
+ "tags": [
+  "patient-cohort",
+  "gut-microbiome-association",
+  "survival-analysis",
+  "clinical-motivation",
+  "biomarker-comparison"
+ ],
+ "panel_mix": [
+  "quantitative plot"
+ ],
+ "style": [
+  "minimal",
+  "data-dense"
+ ],
+ "description": "Four black-and-white quantitative panels in a two-by-two grid. Panels a and b are bar charts of microbe abundance (prevalence, 0 to 1). Bars are grouped by microbe and shaded black, light grey or dark grey. Fractions sit above the bars (e.g. 9/11, 28/34) and 'ns' brackets mark non-significant comparisons. Panel a splits patients by presence or absence of a comorbidity. Panel b splits them by colitis location. Panel c is a dot plot of serum ALP in non-carriers versus dual carriers, with mean ± SEM bars and p=0.0075. Panel d is a Kaplan–Meier transplant-free survival plot over 40 years. The non-carrier line stays flat at 100%, the dual-carrier dashed line drops steeply, and a numbers-at-risk table and p=0.0271 appear below. The eye goes first to the tall bars, then to the diverging survival curves.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10241881.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10241881.webp",
+ "img": "cc-by"
+}

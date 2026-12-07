@@ -1,0 +1,47 @@
+{
+ "id": "PMC9968713",
+ "pmcid": "PMC9968713",
+ "doi": "10.1038/s41467-023-36679-7",
+ "pmid": 36843133,
+ "title": "Red light-driven electron sacrificial agents-free photoreduction of inert aryl halides via triplet-triplet annihilation",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Feb 27;14:1102. doi: 10.1038/s41467-023-36679-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-36679-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9968713/",
+ "caption": "a The proposed mechanism of red light-driven sacrificial agent-free photoactivation of aryl halides via our TTA strategy; b Jablonski diagram showing the mechanism of restricting aryl rotation of Py annihilator to enhance TTA efficiency. c Molecular structures of photosensitizer PdTPBP and annihilators of Py0-Py4. Sen sensitizer, Py perylene derivative, hv light irradiation, TET triplet energy transfer, Phos phosphorescence emission, ISC intersystem crossing, TTA triplet-triplet annihilation, τT low-lying triplet state lifetime, ηTTA normalized TTA efficiency, ΦUC upconversion quantum yield.",
+ "caption_title": "Realization of red light-driven sacrificial agent-free photoactivation of aryl halides.",
+ "abstract": "Selective photoactivation of inert aryl halides is a fundamental challenge in organic synthesis. Specially, the long-wavelength red light is more desirable than the widely-applied blue light as the excitation source for photoredox catalysis, due to its superior penetration depth. However, the long-wavelength red light-driven photoactivation of inert aryl halides remains a challenge, mainly because of the low energy of the single long-wavelength red photon. Herein, we report the photoreduction of aryl bromides/chlorides with 656 nm LED via triplet-triplet annihilation (TTA) strategy. This method is based on our discovery that the commonly used chromophore of perylene can serve as an efficient and metal-free photocatalyst to enable the photoreduction of inert aryl halides without the conventional need for electronic sacrificial agents. By introducing a red light-absorbing photosensitizer to this perylene system, we accomplish the long-wavelength red light-driven photoreduction of aryl halides via sensitized TTA mechanism. Moreover, the performance of such a TTA-mediated photoreduction can be significantly enhanced when restricting the rotation freedom of phenyl moiety for perylene derivatives to suppress their triplet nonradiative transition, in both small and large-scale reaction settings.",
+ "n_figs": 4,
+ "quote": "The proposed mechanism of red light-driven sacrificial agent-free photoactivation of aryl halides via our TTA strategy",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "A proposed two-photon energy-pooling mechanism lets a low-energy light-driven catalyst cycle activate inert substrates without sacrificial reagents, and a structural tweak should boost its efficiency.",
+ "layout": "3 panels: cycle diagram left, energy-level diagram right, structures along the bottom",
+ "tags": [
+  "triplet-triplet-annihilation",
+  "photoredox-catalysis",
+  "red-light-activation",
+  "proposed-mechanism",
+  "sacrificial-agent-free"
+ ],
+ "panel_mix": [
+  "schematic",
+  "molecular structure"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Panel a is a large circular catalytic-cycle diagram. On the left, a red sensitizer cycle (red-light photons, intersystem crossing, phosphorescence, energy transfer) feeds a blue annihilator cycle labelled TTA-UC. This connects to a right-hand photoredox cycle in which an aryl halide is reduced and couples with a pyrrole to give the product. Red arrows and labels mark the sensitizer steps and blue marks the annihilator species. Panel b, on a peach background, is a Jablonski energy-level diagram. Coloured arrows show excitation, intersystem crossing, energy transfer and annihilation. Dashed inset boxes compare free and restricted aryl rotation, with up and down arrows for triplet lifetime and efficiency. Panel c shows line drawings of the annihilator series Py0 to Py4 and the red palladium porphyrin sensitizer. The eye goes first to the cycle in panel a.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC9968713.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC9968713.webp",
+ "img": "cc-by"
+}

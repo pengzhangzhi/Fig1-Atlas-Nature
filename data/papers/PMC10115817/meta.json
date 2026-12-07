@@ -1,0 +1,46 @@
+{
+ "id": "PMC10115817",
+ "pmcid": "PMC10115817",
+ "doi": "10.1038/s41467-023-38014-6",
+ "pmid": 37076492,
+ "title": "Temperature sensitive liposome based cancer nanomedicine enables tumour lymph node immune microenvironment remodelling",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Apr 19;14:2248. doi: 10.1038/s41467-023-38014-6",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-38014-6",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10115817/",
+ "caption": "a Screening the size and cholesterol mass ratio for LNs accumulation. The pH/MMP2/temperature-sensitive nanoinducers (NGR/IL-15-IR780/1-MT-Lip, NIL-IM-Lip) were prepared with DPPC (temperature sensitive), IR780, 1-MT, DSPE-PEG2000-MMP2-sensitive pep-IL-15 (MMP2 sensitive) and DSPE-Hyd-PEG5000-NGR (pH sensitive). b After accumulation in tumour tissues, the nanoinducers release IL−15 and NGR, which are then taken up by tumour cells. IR780 induces tumour cell apoptosis via hyperpyrexia and enhances the higher expression of IDO1. 1-MT inhibits kynurenine accumulation under photothermal therapy. c Nanoinducers can be targeted to tumour tissues and directed to LNs. (i) Photothermal therapy reduces tumour burden and elicits ICD to enhance the immune response. (ii) The NIL-IM-Lip accumulated in the tumours comobilized CTLs and NK cells by combining the ICD effect, IL-15 and a PD-1 mAb. (iii) 1-MT was further used to inhibit Treg infiltration in tumours to remodel the tumour microenvironment. (iv) Nanoinducers directed to the LNs comobilized CTLs and NK cells. (v) Nanoinducers directed to the LNs remodelled the LNs microenvironment via the inhibition of Tregs. HyD-PEG5000-NGR: Acylhydrazone bond-PEG5000-NGR; PEG2000-MMP2-IL-15: PEG2000-MMP2 sensitive peptide-IL-15; IM-Lip IR780/1-MT-Liposome, Trp tryptophan, Kyn kynurenine.",
+ "caption_title": "Schematic illustration of nanoinducers that remodel the immunosuppressive tumour-lymph node microenvironment to mobilize T and NK cells.",
+ "abstract": "Targeting tumour immunosuppressive microenvironment is a crucial strategy in immunotherapy. However, the critical role of the tumour lymph node (LN) immune microenvironment (TLIME) in the tumour immune homoeostasis is often ignored. Here, we present a nanoinducer, NIL-IM-Lip, that remodels the suppressed TLIME via simultaneously mobilizing T and NK cells. The temperature-sensitive NIL-IM-Lip is firstly delivered to tumours, then directed to the LNs following pH-sensitive shedding of NGR motif and MMP2-responsive release of IL-15. IR780 and 1-MT induces immunogenic cell death and suppress regulatory T cells simultaneously during photo-thermal stimulation. We demonstrate that combining NIL-IM-Lip with anti-PD-1 significantly enhances the effectiveness of T and NK cells, leading to greatly suppressed tumour growth in both hot and cold tumour models, with complete response in some instances. Our work thus highlights the critical role of TLIME in immunotherapy and provides proof of principle to combine LN targeting with immune checkpoint blockade in cancer immunotherapy.",
+ "n_figs": 8,
+ "quote": "Nanoinducers can be targeted to tumour tissues and directed to LNs.",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.93,
+ "claim": "A multi-responsive carrier is designed so each stage of delivery and release remodels two immune compartments, turning suppression into active immunity.",
+ "layout": "3 panels: design-and-screening flow top-left, mechanism top-right, large whole-body pathway below, arrows throughout",
+ "tags": [
+  "nanomedicine-design",
+  "stimulus-responsive-delivery",
+  "lymph-node-targeting",
+  "immune-microenvironment-remodelling",
+  "mechanism-schematic"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "A three-panel cartoon with no plotted data. Panel a, top left, is a vertical flow. A plain carrier passes through a boxed screening step into size and composition variants, then into a final multi-component particle. A dashed zoom shows its long and short surface chains in colour-coded labels. Panel b, top right, shows the particle shedding surface groups after an enzyme and acidic-pH trigger. Below it, a cell cross-section has boxed pathways: heat leading to apoptosis, and a metabolic enzyme blocked by an inhibitor. Panel c, across the bottom, follows the particle from a tumour mass through lymphatic vessels to a lymph node. Red numbered labels mark five effects. Blue dashed boxes with up and down arrows show immune cell shifts, ending at an immune-active tumour. Pink and blue arrows carry the eye.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10115817.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10115817.webp",
+ "img": "cc-by"
+}

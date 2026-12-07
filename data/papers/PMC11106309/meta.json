@@ -1,0 +1,48 @@
+{
+ "id": "PMC11106309",
+ "pmcid": "PMC11106309",
+ "doi": "10.1038/s41467-024-48198-0",
+ "pmid": 38769289,
+ "title": "Designing meaningful continuous representations of T cell receptor sequences with deep generative models",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 May 20;15:4271. doi: 10.1038/s41467-024-48198-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-48198-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11106309/",
+ "caption": "TCRs interact with peptide:MHC antigens on Antigen Presenting Cells (APC) primarily via the CDR loops of their variable region a, since the V gene usage can be encoded almost uniquely via its CDR2 and remaining diversity is in the CDR3, we use these sequence regions to encode a single TCR chain, and subsequently use physicochemical features of the amino acids to represent the sequence. b TCR-VALID architecture diagram: physicochemically encoded TCR sequences are used as input to train a \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${{{{{{{\\mathcal{C}}}}}}}}\\beta$$\\end{document}CβVAE to learn a continuous 16D latent representation of TCR sequences. c Diagram illustrating the tradeoffs between representation learning approaches for TCR sequences. TCR-VALID aims to balance those tradeoffs in order to provide learned landscape smoothness, interpretability without compromising TCR sequence reconstruction quality.",
+ "caption_title": "TCR-VALID: Learning a physicochemically informed latent landscape for TCR sequences.",
+ "abstract": "T Cell Receptor (TCR) antigen binding underlies a key mechanism of the adaptive immune response yet the vast diversity of TCRs and the complexity of protein interactions limits our ability to build useful low dimensional representations of TCRs. To address the current limitations in TCR analysis we develop a capacity-controlled disentangling variational autoencoder trained using a dataset of approximately 100 million TCR sequences, that we name TCR-VALID. We design TCR-VALID such that the model representations are low-dimensional, continuous, disentangled, and sufficiently informative to provide high-quality TCR sequence de novo generation. We thoroughly quantify these properties of the representations, providing a framework for future protein representation learning in low dimensions. The continuity of TCR-VALID representations allows fast and accurate TCR clustering and is benchmarked against other state-of-the-art TCR clustering tools and pre-trained language models.",
+ "n_figs": 6,
+ "quote": "TCR-VALID aims to balance those tradeoffs in order to provide learned landscape smoothness, interpretability without compromising TCR sequence reconstruction quality.",
+ "role": "concept-schematic",
+ "role2": "gap-framing",
+ "role_confidence": 0.8,
+ "claim": "A proposed model design encodes raw biological sequences as physicochemical features, compresses them into a continuous low-dimensional space, and balances smoothness against reconstruction fidelity better than alternatives.",
+ "layout": "3 stacked panels (a-c), left-to-right flow, ending in a tradeoff quadrant diagram",
+ "tags": [
+  "variational-autoencoder",
+  "latent-representation",
+  "sequence-encoding",
+  "representation-tradeoff",
+  "tcr-sequences"
+ ],
+ "panel_mix": [
+  "schematic",
+  "sequence/alignment",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Three stacked panels. Panel a runs left to right: a cartoon of a T cell and an antigen-presenting cell with peptide:MHC and a receptor, then a receptor schematic with variable and constant regions highlighted. Next comes a sequence logo labelled CDR2, CDR3 and padding, and finally a heatmap of physicochemical property weights (red-blue) by amino acid position. Panel b is the model architecture: a heatmap input in a blue box, a blue-to-magenta trapezoid encoder, mu/sigma boxes feeding a sampling step, a 16D latent bar, a decoder, and a reconstructed heatmap in an orange box. Panel c is a 2x2 tradeoff chart with smoothness on the y-axis and reconstruction quality on the x-axis. PCA, auto-encoder and the proposed model fill the quadrants, which are shaded green, yellow and pink. The eye goes first to the colored encoder-decoder trapezoids.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11106309.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11106309.webp",
+ "img": "cc-by"
+}

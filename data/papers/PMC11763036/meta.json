@@ -1,0 +1,49 @@
+{
+ "id": "PMC11763036",
+ "pmcid": "PMC11763036",
+ "doi": "10.1038/s41467-025-56409-5",
+ "pmid": 39863604,
+ "title": "Solvent-dripping modulated 3D/2D heterostructures for high-performance perovskite solar cells",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Jan 26;16:1042. doi: 10.1038/s41467-025-56409-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-56409-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11763036/",
+ "caption": "a 2D GIWAXS images of perovskite films with 0.1° X-ray incidence angles. b Combined intensity from GIWAXS data in the qz direction with 0.1° X-ray incidence angles. c Cross-sectional HR-STEM images of top 3D/2D interface of the perovskite/C60/BCP interfaces. d Schematic illustrating the reorientation of the 2D-MAP perovskite during and after the post-dripping process.",
+ "caption_title": "Processing and characterization of 3D/2D perovskite films.",
+ "abstract": "The controlled growth of two-dimensional (2D) perovskite atop three-dimensional (3D) perovskite films reduces interfacial recombination and impedes ion migration, thus improving the performance and stability of perovskite solar cells (PSCs). Unfortunately, the random orientation of the spontaneously formed 2D phase atop the pre-deposited 3D perovskite film can deteriorate charge extraction owing to energetic disorder, limiting the maximum attainable efficiency and long-term stability of the PSCs. Here, we introduce a meta-amidinopyridine ligand and the solvent post-dripping step to generate a highly ordered 2D perovskite phase on the surface of a 3D perovskite film. The reconstructed 2D/3D perovskite interface exhibits reduced energetic disorder and yields cells with improved performance compared with control 2D/3D samples. PSCs fabricated with the meta-amidinopyridine-induced phase-pure 2D perovskite passivation show a maximum power conversion efficiency of 26.05% (a certified value of 25.44%). Under damp heat and outdoor tests, the encapsulated PSCs maintain 82% and 75% of their initial PCE after 1000 h and 840 h, respectively, demonstrating improved practical durability.",
+ "n_figs": 4,
+ "quote": "Schematic illustrating the reorientation of the 2D-MAP perovskite during and after the post-dripping process.",
+ "role": "headline-result",
+ "role2": "concept-schematic",
+ "role_confidence": 0.6,
+ "claim": "A processing step reorients a randomly oriented surface layer into an ordered, parallel one, shown by scattering and electron microscopy and explained by a dissolution-recrystallization mechanism.",
+ "layout": "4 panels: scattering image row on top, line plot and micrographs in the middle, mechanism schematic along the bottom",
+ "tags": [
+  "perovskite-solar-cell",
+  "interface-reorientation",
+  "gixrd-scattering",
+  "post-treatment-ordering",
+  "dissolution-recrystallization"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "micrograph/photo",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "minimal"
+ ],
+ "description": "Top row (a): six 2D GIWAXS scattering images on dark blue backgrounds with bright cyan, yellow and red rings, ordered left to right from no post-dripping through 1st, 2nd, 3rd, 4th and 10th post-dripping. Labels mark disordered/random at the start, ordered/parallel at the 4th, and PbI2 at the 10th, plus the 3D (100) and 2D (n=1) rings. Middle left (b): stacked, colour-coded line profiles of intensity versus qz, with dashed lines marking the 2D peak shift and the PbI2 peak. Middle right (c): two grayscale cross-sectional HR-STEM images comparing disordered and ordered 3D/2D interfaces, with dashed white ellipses around 2D domains and 10 nm scale bars. Bottom (d): a three-stage cartoon of lattice octahedra and cations undergoing dissolution, then recrystallization, with arrows, solvent icons and a legend. The eye goes first to the colourful scattering rings.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11763036.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11763036.webp",
+ "img": "cc-by"
+}

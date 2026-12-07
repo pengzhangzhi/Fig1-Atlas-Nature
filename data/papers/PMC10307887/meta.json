@@ -1,0 +1,50 @@
+{
+ "id": "PMC10307887",
+ "pmcid": "PMC10307887",
+ "doi": "10.1038/s41467-023-39529-8",
+ "pmid": 37380642,
+ "title": "Electrical detection of spin pumping in van der Waals ferromagnetic Cr2Ge2Te6 with low magnetic damping",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jun 28;14:3824. doi: 10.1038/s41467-023-39529-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-39529-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10307887/",
+ "caption": "a Schematic illustration of the spin-pumping experimental set-up, where Hrf and Js stand for the oscillating magnetic field and d.c. spin current, respectively. b Atomic structure of CGT from top and side views, where a central Cr atom (magenta sphere) bonded to six ligand atoms (Te) consisting of a honeycomb network of edge-shared CrTe6 octahedra elongated by Ge dimers. c Raman spectra for various CGT/Pt thin films, which are detected from the spots shown in the inset (the red, magenta, blue and black colors correspond to the stacks with monolayer, bilayer, four-layer, and bulk CGT, respectively). d High-angle annular dark-field STEM image of the cross-section of a CGT/Pt bilayer, its interface region is marked by a white dashed rectangle with Au particles beneath the CGT. e The spin-pumping device layout, where the RF signal is introduced via the left side of Ground-Source-Ground (GSG) pads (which are isolated from CGT/HM stacks by a SiO2 layer), an oscillating RF magnetic field was generated perpendicular to the CGT stack. f Typical Hall resistance of a CGT/Pt bilayer, where the vanishing anomalous Hall resistance between 60 K and 70 K signifies a Curie temperature of around ~65 K. The scale bars are 200 µm, 5 nm, and 200 µm in (c), (d), and (e), respectively.",
+ "caption_title": "Schematic diagram of the spin-pumping device based on vdW Cr2Ge2Te6 (CGT).",
+ "abstract": "The discovery of magnetic order in atomically-thin van der Waals materials has strengthened the alliance between spintronics and two-dimensional materials. An important use of magnetic two-dimensional materials in spintronic devices, which has not yet been demonstrated, would be for coherent spin injection via the spin-pumping effect. Here, we report spin pumping from Cr2Ge2Te6 into Pt or W and detection of the spin current by inverse spin Hall effect. The magnetization dynamics of the hybrid Cr2Ge2Te6/Pt system are measured, and a magnetic damping constant of ~ 4–10 × 10−4 is obtained for thick Cr2Ge2Te6 flakes, a record low for ferromagnetic van der Waals materials. Moreover, a high interface spin transmission efficiency (a spin mixing conductance of 2.4 × 1019/m2) is directly extracted, which is instrumental in delivering spin-related quantities such as spin angular momentum and spin-orbit torque across an interface of the van der Waals system. The low magnetic damping that promotes efficient spin current generation together with high interfacial spin transmission efficiency suggests promising applications for integrating Cr2Ge2Te6 into low-temperature two-dimensional spintronic devices as the source of coherent spin or magnon current.",
+ "n_figs": 4,
+ "quote": "Raman spectra for various CGT/Pt thin films, which are detected from the spots shown in the inset",
+ "role": "system-qualification",
+ "role2": "tool-validation",
+ "role_confidence": 0.5,
+ "claim": "The layered material and its device stack are of verified identity and quality, with the magnetic order and layout the experiments require.",
+ "layout": "6 panels, 2 rows of 3; set-up schematic and structure first, characterization after",
+ "tags": [
+  "van-der-waals-magnet",
+  "spin-pumping-device",
+  "material-characterization",
+  "interface-quality",
+  "device-layout"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot",
+  "molecular structure"
+ ],
+ "style": [
+  "colorful",
+  "data-dense",
+  "icon-heavy"
+ ],
+ "description": "Six panels in two rows. Panel a is a 3D cartoon of the measurement set-up. A microwave field drives magnetization in a green magnetic layer under a grey metal layer, a spin current arrow crosses the interface, and a voltmeter is wired across the stack. Panel b shows the atomic lattice from top and side, with colored spheres for the elements. Panel c plots Raman spectra for four thicknesses as offset colored curves, with an optical micrograph inset marking the measured spots. Panel d is a grayscale electron micrograph of the stack cross-section, with the interface boxed by dashed lines. Panel e is a false-color photo of the device with its contact pads and lock-in wiring. Panel f plots Hall resistance against field at seven temperatures, as stacked colored curves. Bold red labels and colored curves draw the eye first.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10307887.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10307887.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "PMC13181038",
+ "pmcid": "PMC13181038",
+ "doi": "10.1038/s41467-026-71037-3",
+ "pmid": 41882009,
+ "title": "Rhizobacteria opportunistically boost colonization and impair plant fitness by degrading plant-derived coumarins under iron deficiency",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Mar 25;17:4398. doi: 10.1038/s41467-026-71037-3",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-71037-3",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13181038/",
+ "caption": "a Quantification of average fluorescence intensity of the differently cultured Col-0 roots. Plants were grown on ½ Murashige Skoog (½ MS) agar plates containing 100 μM Fe2+, 100 μM Fe3+, 10 μM Fe2+ or 10 μM Fe3+ for two weeks. Representative images were taken under bright and UV light (365 nm). Data are mean values of three biological replicates (n = 3). Each biological replicate consisted of one plate containing six seedlings. b Quantification of simple coumarins including coumarin (COU), esculetin (ESC), fraxetin (FRA) and scopoletin (SCO) in the spent liquid ½ MS media of 18-day-old Col-0 by liquid chromatograph mass spectrometer (LC-MS). NyZ480 inoculation was performed on 16-day-old Col-0 plants that had been pre-grown under 10 µM Fe³⁺, a condition under which simple coumarin exudation is maximized. c Degradation of COU, ESC, FRA, and SCO by NyZ480 over time. HPLC chromatograms were captured during the time course of the degradation assays (0, 1, 2, 4, 6 h), and red arrows indicate the degradation of each compound over time. d Growth of NyZ480 with COU, ESC, FRA, and SCO as its sole carbon sources. Solid lines represent the mean values of three biological replicates (n = 3), and shaded areas indicate the standard deviation (SD). Control groups without bacterial inoculation or substrate were included. e Gene expression was profiled in response to induction by COU alone (group COU) or a mixture of ESC, FRA, and SCO (group EFS). Two-tailed Wald test in DESeq255 was used to calculate p-values. Significantly up-regulated (p < 0.05, log₂FC > 1), down-regulated (p < 0.05, log₂FC < −1), and non-significant (ns) genes are highlighted in red, green, and black, respectively, with their log₂FC values displayed. Statistical differences in a, b were determined by one-way ANOVA with Tukey’s post hoc test (p < 0.05), and the exact p-values are provided in the Source Data file. Error bars in a, b indicate ± SD of biological replicates.",
+ "caption_title": "NyZ480 degrades and utilizes simple coumarins exuded by iron-limited Arabidopsis Col-0.",
+ "abstract": "Plants recruit root-associated bacterial assemblies primarily through the secretion of specialized metabolites, and the resultant rhizospheric microbiota is empirically considered beneficial. However, detrimental effects on plants arising from bacterial colonization that exploits plant-derived metabolites are rarely documented. Here, we demonstrate that the rhizosphere-derived Pseudomonas sp. strain NyZ480 exhibits a versatile capacity to effectively degrade and utilize simple coumarins—a class of root exudates essential for plant iron acquisition and pathogen defense. This robust catabolic capability is mediated by conserved genetic determinants in NyZ480. In particular, redundant degradation-initiating xenA genes confer NyZ480 not only growth using simple coumarins but also resistance to these antimicrobial metabolites. Consequently, NyZ480 significantly colonizes iron-stressed, coumarin-secreting Arabidopsis roots, trapping plants in perpetual iron scarcity and progressively compromising iron acquisition and overall fitness. Bioinformatic analyses indicate that xenA homologs are prevalent and redundant in environmental bacteria. Thus, we reveal a rhizospheric phenomenon where microorganisms opportunistically utilize and detoxify host-secreted specialized metabolites under stress conditions, enhancing colonization and impairing plant fitness.",
+ "n_figs": 6,
+ "quote": "NyZ480 degrades and utilizes simple coumarins exuded by iron-limited Arabidopsis Col-0.",
+ "role": "system-qualification",
+ "role2": "headline-result",
+ "role_confidence": 0.5,
+ "claim": "A microbe is shown to consume and detoxify a host-secreted stress-induced metabolite, through dedicated genes, establishing the biological basis for later colonization experiments.",
+ "layout": "5 panels: photos and bar plot top, chromatograms and growth curves middle, gene map bottom",
+ "tags": [
+  "host-metabolite-degradation",
+  "nutrient-stress-exudation",
+  "microbial-catabolism",
+  "gene-cluster-induction",
+  "plant-microbe-interaction"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "quantitative plot",
+  "sequence/alignment",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Five-panel, data-dense figure. Panel a pairs plant photos under natural and UV light, across four nutrient conditions, with a bar chart of root fluorescence. Fluorescence rises under the limiting conditions. Panel b is a broken-axis bar chart of four metabolites in the spent medium, colored by condition. A fifth bar for the bacterium-inoculated condition is near zero. Panel c has four small HPLC chromatogram panels. Each shows overlaid time-course traces with red arrows marking falling peaks. Panel d has four growth curves comparing the experimental group with no-substrate and no-inoculation controls. Panel e is a chromosome gene-cluster map of colored arrows, with log2 fold-change values below for two induction groups, in red, blue or ns. The eye goes first to the bright bar chart at top right.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13181038.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13181038.webp",
+ "img": "cc-by"
+}

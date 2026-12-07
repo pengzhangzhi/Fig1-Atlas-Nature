@@ -1,0 +1,47 @@
+{
+ "id": "PMC11239663",
+ "pmcid": "PMC11239663",
+ "doi": "10.1038/s41467-024-49236-7",
+ "pmid": 38992008,
+ "title": "Cell atlas of the regenerating human liver after portal vein embolization",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jul 11;15:5827. doi: 10.1038/s41467-024-49236-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-49236-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11239663/",
+ "caption": "a Single-cell and single-nucleus RNA-seq experiments were performed on patient-derived fresh (n = 3) and frozen (n = 3) liver tissues. Prior to single-cell RNA-seq, cells isolated from the fresh tissue were partitioned into parenchymal (hepatocytes) and non-parenchymal (other hepatic cell types) fractions (left). Prior to single-nucleus RNA-seq, nuclei from snap-frozen tissues were isolated using fluorescence activated cell sorting (right). b UMAP plot of transcriptomes from fresh (left) and frozen (right) tissue datasets colored by major cell type (see Supplementary Figs. 1, 2 for each donor’s representation). Gray represents potential doublets. c Scaled expression of marker genes per major cell type across fresh and frozen tissue data (cells and nuclei are represented in rows, genes in columns). d Number of detected genes per cell (top) and nucleus (bottom) across major cell types. Ch cholangiocytes, En endothelial cells, He hepatocytes, Im immune cells, Me mesenchymal cells. Boxplot shows the median (center line), 25th, and 75th percentile (lower and upper boundary), and the whiskers indicate the minimum and maximum values. e Comparison of marker gene detection is shown for each major cell type in fresh and frozen samples (dark gray represents genes shared between both experimental setups; PCC, Pearson correlation coefficient). Source data are provided as a Source Data file for (b–e).",
+ "caption_title": "Fresh single-cell and frozen single-nucleus RNA-seq reveal major cell populations in adult healthy liver specimens.",
+ "abstract": "The liver has the remarkable capacity to regenerate. In the clinic, regeneration is induced by portal vein embolization, which redirects portal blood flow, resulting in liver hypertrophy in locations with increased blood supply, and atrophy of embolized segments. Here, we apply single-cell and single-nucleus transcriptomics on healthy, hypertrophied, and atrophied patient-derived liver samples to explore cell states in the regenerating liver. Our data unveils pervasive upregulation of genes associated with developmental processes, cellular adhesion, and inflammation in post-portal vein embolization liver, disrupted portal-central hepatocyte zonation, and altered cell subtype composition of endothelial and immune cells. Interlineage crosstalk analysis reveals mesenchymal cells as an interaction hub between immune and endothelial cells, and highlights the importance of extracellular matrix proteins in liver regeneration. Moreover, we establish tissue-scale iterative indirect immunofluorescence imaging for high-dimensional spatial analysis of perivascular microenvironments, uncovering changes to tissue architecture in regenerating liver lobules. Altogether, our data is a rich resource revealing cellular and histological changes in human liver regeneration.",
+ "n_figs": 6,
+ "quote": "Fresh single-cell and frozen single-nucleus RNA-seq reveal major cell populations in adult healthy liver specimens.",
+ "role": "system-qualification",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "The two sample-preparation routes each recover the same major cell types with consistent marker expression, though one detects fewer genes, so the resulting data can be trusted.",
+ "layout": "5 panels: workflow schematic, paired embeddings, marker heatmap, boxplots, correlation scatterplots; left-to-right, top-to-bottom",
+ "tags": [
+  "single-cell-atlas",
+  "sample-preparation-comparison",
+  "cell-type-markers",
+  "method-concordance",
+  "reference-dataset"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Panel a is a small cartoon. A patient's liver biopsy splits into a fresh branch (isolated cells, parenchymal and non-parenchymal fractions, single-cell RNA-seq) and a frozen branch (nuclei sorted by FACS, single-nucleus RNA-seq). Panel b shows two large UMAP scatterplots, cells (fresh) and nuclei (frozen). Both are coloured by five cell types, with doublets in gray, and share a colour legend. Panel c is a red-blue heatmap of marker genes. Rows are cell types and conditions, with colour-coded side bars and a dendrogram. Panel d has two stacked boxplots of genes detected per cell type, for cells and for nuclei. Panel e has a large scatterplot for one cell type and four smaller ones. They compare fold changes between nuclei and cells, with the Pearson correlation printed above each. The eye goes first to the colourful UMAPs.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11239663.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11239663.webp",
+ "img": "cc-by"
+}

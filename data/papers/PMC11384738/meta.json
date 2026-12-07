@@ -1,0 +1,49 @@
+{
+ "id": "PMC11384738",
+ "pmcid": "PMC11384738",
+ "doi": "10.1038/s41467-024-51794-9",
+ "pmid": 39251582,
+ "title": "FoxO transcription factors actuate the formative pluripotency specific gene expression programme",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Sep 9;15:7879. doi: 10.1038/s41467-024-51794-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-51794-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11384738/",
+ "caption": "a Schematic representation of our experimental setup. Nx indicates differentiation time (x) after 2i withdrawal in N2B27 medium. b Flow cytometry analysis of Rex1-GFP levels in WT and two independent Pten KO clones in naïve pluripotency supporting conditions (2i, green) and 24 h after 2i removal (N24, blue). One representative of n = 11 independent experiments is shown. c Pten expression levels (transcript per million, TPM) from a 2 h-resolved RNA-seq differentiation time course in WT28. d Western blot analysis for indicated proteins in WT and Pten KO in 2i/LIF, at N24 and N48. TUBULIN served as a loading control. e Quantification of pAKT (S473) levels by flow cytometry in indicated cells and conditions. Mean and standard deviation (SD) of mean fluorescence intensity (MFI) from n = 3 independent experiments (distinct shades of grey) are shown. p values result from paired, two-tailed t-tests. f Heatmap showing row-normalised expression values of indicated naïve and formative genes in indicated genotypes and conditions. g Scatter plots showing correlation between differentially expressed genes (DEGs, p adj. ≤ 0.05, |log2foldchange (log2FC)| ≤ 0.5) in Pten or Tsc2 KO in 2i and N24. Trend lines with 95% confidence intervals, and Pearson’s correlation coefficients (R) are shown. h Flow cytometry analysis of Rex1-GFP levels in indicated cell lines at N24, after indicated treatments. Rapamycin-treated WT cells are shown as dashed grey line. One representative of n = 5 independent experiments is shown. i Expression levels of indicated genes in indicated cell lines at N24 after indicated treatments measured by RNA-seq. p adj. values resulting from DESeq analysis are indicated in the plot. j Box plot showing expression of 377 naïve genes (naïve early and naïve late genes33) in indicated KOs and conditions measured by RNA-seq. p values from two-tailed Wilcoxon signed rank tests are indicated. k Box plot showing the expression of 377 naïve genes in indicated KOs and conditions measured by RNA-seq. p value from two-tailed Wilcoxon signed rank test is indicated. All box plots in this paper show the 25th and 75th percentiles and median. Whiskers indicate minimum and maximum values.",
+ "caption_title": "mTORC1 inhibition only partially rescues Pten KO phenotype.",
+ "abstract": "Naïve pluripotency is sustained by a self-reinforcing gene regulatory network (GRN) comprising core and naïve pluripotency-specific transcription factors (TFs). Upon exiting naïve pluripotency, embryonic stem cells (ESCs) transition through a formative post-implantation-like pluripotent state, where they acquire competence for lineage choice. However, the mechanisms underlying disengagement from the naïve GRN and initiation of the formative GRN are unclear. Here, we demonstrate that phosphorylated AKT acts as a gatekeeper that prevents nuclear localisation of FoxO TFs in naïve ESCs. PTEN-mediated reduction of AKT activity upon exit from naïve pluripotency allows nuclear entry of FoxO TFs, enforcing a cell fate transition by binding and activating formative pluripotency-specific enhancers. Indeed, FoxO TFs are necessary and sufficient for the activation of the formative pluripotency-specific GRN. Our work uncovers a pivotal role for FoxO TFs in establishing formative post-implantation pluripotency, a critical early embryonic cell fate transition.",
+ "n_figs": 7,
+ "quote": "Flow cytometry analysis of Rex1-GFP levels in indicated cell lines at N24, after indicated treatments.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "Loss of a pathway brake delays exit from the starting state, and blocking one downstream branch only partially restores normal transition, implying another branch also contributes.",
+ "layout": "11 panels a–k, small schematic top-left, data plots in grid, left-to-right, top-to-bottom",
+ "tags": [
+  "knockout-phenotype",
+  "differentiation-exit-delay",
+  "pathway-inhibitor-partial-rescue",
+  "reporter-flow-cytometry",
+  "transcriptomic-profiling"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "gel/blot",
+  "schematic",
+  "table"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense eleven-panel figure. A small cartoon at top left shows cells moving from a green naive state to a blue formative state after 2i withdrawal. Next to it are overlaid flow cytometry histograms comparing wild-type with two knockout clones in two conditions (green and blue). A rising time-course line plot follows, then a western blot and a bar chart with significance brackets. A red-blue heatmap of marker genes sits at the top right. The middle row has two scatter plots with trend lines and a row of histograms comparing treated and untreated knockout lines. The bottom row has bar charts of individual genes and two box plots of naive-gene expression. Blue and green palettes distinguish conditions and treatments.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11384738.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11384738.webp",
+ "img": "cc-by"
+}

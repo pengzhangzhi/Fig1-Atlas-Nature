@@ -1,0 +1,49 @@
+{
+ "id": "PMC13586312",
+ "pmcid": "PMC13586312",
+ "doi": "10.1038/s41467-026-76752-5",
+ "pmid": 42754570,
+ "title": "Decoding isozyme-specific substrate recognition in protein arginine deiminases by in vitro lysate-based citrullination mapping",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Aug 20;17:9950. doi: 10.1038/s41467-026-76752-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-76752-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13586312/",
+ "caption": "A Schematic overview of the workflow. Created in BioRender. Laposchan, S. (2026) BioRender.com/8qb0alk. B Total number of peptides and proteins identified per experiment. Light bars represent the mean number of peptides across replicates (n = 3 for all experiments except HeLa PAD2, where n = 2), ± standard deviation shown as error bars, and with markers for individual data points (X). Dark bars indicate number of peptides shared across all replicates, and dots represent proteins shared across replicates. C Number of citrullination sites and citrullinated proteins identified per experiment. Light bars represent the average number of sites across replicates (n = 3 for all experiments except HeLa PAD2, where n = 2), ±standard deviation shown as error bars, and with markers for individual data points (X). Dark bars indicate number of sites shared across all replicates, and dots represent proteins shared across replicates. D Principal component analysis (PCA) of all citrullination sites shared between all replicates, isozymes and lysates (n = 2221). E Overlap of citrullination sites catalyzed by PAD isozymes in H4 cell lysate. Sites shared exclusively between PAD1 and PAD3 (263 sites) or PAD2 and PAD4 (87 sites) were omitted to maintain proportional visualization. Source data are provided as a Source Data file.",
+ "caption_title": "Lysate-based citrullination mapping delineates PAD isozyme-specific substrate landscape.",
+ "abstract": "Protein arginine deiminases (PADs) convert arginine to citrulline, altering protein structure. Of the five human isozymes, PAD1–4 are catalytically active with distinct tissue-specificities, yet isozyme-specific substrate recognition remains poorly defined. Here, we perform in vitro lysate-based substrate profiling of PAD1–4 via mass spectrometry across human H4 and HeLa cell lines, identifying ~30,000 citrullination sites across ~5,500 proteins. Only 14% of sites are shared among all, reflecting distinct sequence preferences: PAD1–2 show broad specificity, whereas PAD3–4 favor arginines flanked by acidic or glycine residues. These preferences persist over 10 min–16 h, indicating sequence context rather than temporal dynamics drives specificity. Mutation analysis of eleven PAD4 variants reveal Q346, G403, R639, and H640 as key determinants distinguishing substrate recognition from that of PAD2. This work provides a comprehensive in vitro atlas of maximal substrate capacity, defining isozyme-specific motifs and molecular determinants to guide selective inhibitors and probes for citrullination mechanisms in health and disease.",
+ "n_figs": 5,
+ "quote": "Overlap of citrullination sites catalyzed by PAD isozymes in H4 cell lysate.",
+ "role": "tool-validation",
+ "role2": "headline-result",
+ "role_confidence": 0.5,
+ "claim": "A new profiling workflow is laid out and shown to yield deep, reproducible coverage, with distinct profiles for each enzyme variant across two sample sources.",
+ "layout": "5 panels: workflow strip on top, two bar charts, then PCA scatter and Venn below",
+ "tags": [
+  "proteomics-workflow",
+  "enzyme-substrate-profiling",
+  "reproducibility-benchmark",
+  "isozyme-specificity",
+  "lysate-based-mapping"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "sequence/alignment"
+ ],
+ "style": [
+  "colorful",
+  "data-dense",
+  "icon-heavy"
+ ],
+ "description": "Panel A is a left-to-right strip of seven boxed steps: cell lysis of two cell lines, in vitro treatment with four enzyme isozymes (each a coloured blob icon), tryptic digestion, fractionation, LC-MS/MS, database search with rescoring, and a final heatmap of the resulting substrate landscape. Panels B and C are paired bar charts per enzyme, with solid bars for one cell line and hatched bars for the other. Light bars show averages, dark bars show shared counts, and dots show protein counts on a second axis. Panel D is a PCA scatter, with filled and open circles for the two cell lines, in which points cluster by enzyme. Panel E is a three-way Venn diagram with counts and percentages showing partial overlap of sites. Yellow, green, pink and blue mark the four enzymes throughout, and the eye lands first on the workflow strip.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13586312.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13586312.webp",
+ "img": "cc-by"
+}

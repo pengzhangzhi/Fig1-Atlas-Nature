@@ -1,0 +1,45 @@
+{
+ "id": "PMC10497605",
+ "pmcid": "PMC10497605",
+ "doi": "10.1038/s41467-023-40947-x",
+ "pmid": 37699874,
+ "title": "Membrane manipulation by free fatty acids improves microbial plant polyphenol synthesis",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Sep 12;14:5619. doi: 10.1038/s41467-023-40947-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-40947-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10497605/",
+ "caption": "AroH 3-deoxy-d-arabino-heptulosonate-7-phosphate synthase, TAL tyrosine ammonia lyase, 4CL 4-coumarate:CoA ligase, STS stilbene synthase, CHS chalcone synthase, CHI chalcone isomerase.",
+ "caption_title": "Schematic representation of the pathway for the synthesis of RES and NAR.",
+ "abstract": "Microbial synthesis of nutraceutically and pharmaceutically interesting plant polyphenols represents a more environmentally friendly alternative to chemical synthesis or plant extraction. However, most polyphenols are cytotoxic for microorganisms as they are believed to negatively affect cell integrity and transport processes. To increase the production performance of engineered cell factories, strategies have to be developed to mitigate these detrimental effects. Here, we examine the accumulation of the stilbenoid resveratrol in the cell membrane and cell wall during its production using Corynebacterium glutamicum and uncover the membrane rigidifying effect of this stilbenoid experimentally and with molecular dynamics simulations. A screen of free fatty acid supplements identifies palmitelaidic acid and linoleic acid as suitable additives to attenuate resveratrol’s cytotoxic effects resulting in a three-fold higher product titer. This cost-effective approach to counteract membrane-damaging effects of product accumulation is transferable to the microbial production of other polyphenols and may represent an engineering target for other membrane-active bioproducts.",
+ "n_figs": 6,
+ "quote": "Schematic representation of the pathway for the synthesis of RES and NAR.",
+ "role": "background-primer",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "A known multi-step biosynthetic route from a simple feedstock to two target products is laid out as the platform the paper builds on.",
+ "layout": "Single vertical pathway, top-to-bottom, branching into two product arms at the bottom",
+ "tags": [
+  "metabolic-engineering",
+  "biosynthetic-pathway",
+  "pathway-primer",
+  "enzyme-steps",
+  "microbial-cell-factory"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "minimal"
+ ],
+ "description": "A single tall, black-and-white chemical pathway diagram read from top to bottom. It starts with glucose and a dashed arrow labelled 'Shikimate pathway' that leads to L-tyrosine. Solid arrows then lead through p-coumaric acid and p-coumaroyl-CoA, with skeletal structures drawn for each intermediate. Enzyme names sit beside the arrows: AroH and TAL in brown-grey, and 4CL, STS, CHS and CHI in green. Small side arrows show cofactors and by-products (ATP + CoA, AMP + PPi, 3x malonyl-CoA, CoA-SH, CO2). At the bottom the pathway forks. STS leads left to resveratrol. CHS leads right to naringenin chalcone, and CHI then converts that to naringenin. The eye goes first to the colored enzyme labels and then down the chemical structures. There is no data and no quantitative content.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10497605.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10497605.webp",
+ "img": "cc-by"
+}

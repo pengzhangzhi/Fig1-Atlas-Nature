@@ -1,0 +1,48 @@
+{
+ "id": "PMC10881973",
+ "pmcid": "PMC10881973",
+ "doi": "10.1038/s41467-024-45938-0",
+ "pmid": 38383668,
+ "title": "4D printed hydrogel scaffold with swelling-stiffening properties and programmable deformation for minimally invasive implantation",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Feb 21;15:1587. doi: 10.1038/s41467-024-45938-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-45938-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881973/",
+ "caption": "a Multi-material 4D printing process of DTPU extruded through heated nozzles above the reversed DA reaction temperature and deposited on a substrate to form a swelling mismatch scaffold with body temperature-responsive shape memory, water-triggered programmable deformation, and swelling-stiffening properties. b Multi-dimensional deformation of the printed scaffold from 1D to 3D based on temperature response and water response and the operation of minimally invasive implantation.",
+ "caption_title": "Design and application of 4D printed scaffold.",
+ "abstract": "The power of three-dimensional printing in designing personalized scaffolds with precise dimensions and properties is well-known. However, minimally invasive implantation of complex scaffolds is still challenging. Here, we develop amphiphilic dynamic thermoset polyurethanes catering for multi-material four-dimensional printing to fabricate supportive scaffolds with body temperature-triggered shape memory and water-triggered programmable deformation. Shape memory effect enables the two-dimensional printed pattern to be fixed into temporary one-dimensional shape, facilitating transcatheter delivery. Upon implantation, the body temperature triggers shape recovery of the one-dimensional shape to its original two-dimensional pattern. After swelling, the hydrated pattern undergoes programmable morphing into the desired three-dimensional structure because of swelling mismatch. The structure exhibits unusual soft-to-stiff transition due to the water-driven microphase separation formed between hydrophilic and hydrophobic chain segments. The integration of shape memory, programmable deformability, and swelling-stiffening properties makes the developed dynamic thermoset polyurethanes promising supportive void-filling scaffold materials for minimally invasive implantation.",
+ "n_figs": 7,
+ "quote": "Multi-dimensional deformation of the printed scaffold from 1D to 3D based on temperature response and water response",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "A single printed material is designed to change shape and stiffness in staged steps, which lets a complex structure be delivered compactly and then deployed in place.",
+ "layout": "2 panels: mechanism schematics on top, staged delivery workflow below, left-to-right with arrows",
+ "tags": [
+  "4d-printing",
+  "shape-memory-polymer",
+  "minimally-invasive-delivery",
+  "staged-deformation",
+  "design-concept"
+ ],
+ "panel_mix": [
+  "schematic",
+  "cartoon organism"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "3d-render"
+ ],
+ "description": "Panel a shows a multi-material printer with two nozzles depositing a blue-and-red grid pattern. Magnified circles show the polymer network, and a dashed legend defines the molecular building blocks. Beneath it, three tinted boxes illustrate the material mechanisms with chain-level diagrams and double-headed arrows: temperature-driven fixing and recovery (orange), swelling mismatch that bends a strip when wet and flattens it when dry (pink), and swelling-induced stiffening (green). Panel b is a staged workflow. A realistic surgical scene with instruments entering a body leads to a cutaway tissue block. A flat pattern is rolled into a line (Stage I), delivered through a catheter (Stage II), warmed back to flat, then wetted into a 3D curve (Stage III). Small insets show possible final shapes. The eye goes first to the printer at top centre, then down to the surgical scene.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10881973.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10881973.webp",
+ "img": "cc-by"
+}

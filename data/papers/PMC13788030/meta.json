@@ -1,0 +1,49 @@
+{
+ "id": "PMC13788030",
+ "pmcid": "PMC13788030",
+ "doi": "10.1038/s41467-026-79750-9",
+ "pmid": 43064697,
+ "title": "Biosynthesis of iboga alkaloids",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Nov 21;17:11878. doi: 10.1038/s41467-026-79750-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-79750-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13788030/",
+ "caption": "a The proposed pathways for voacangine and ibophyllidine in T. iboga are shown along with the conserved portion of the pathway that is also found in the related plant Catharanthus roseus. Bold arrows indicate steps investigated in this study. Blue, teal, and pink colors highlight the major alkaloid scaffolds of T. iboga. Compounds in brackets have not been directly detected, but are believed to be intermediates in these pathways. b Summary of strategy used for prioritizing enzyme candidates. At the bulk tissue level, ibophyllidine is present in both leaf and root, but iboga-type alkaloids voacangine and ibogaine are detected only in root. At the single-cell level, we focused on genes specifically expressed in clusters containing the known biosynthetic gene TiCorS (CorS+ clusters). Supplementary Figs. 1, 2 for expanded UMAP plots shown in panel b and for annotation assignments of selected cell types.",
+ "caption_title": "Monoterpene indole alkaloid pathways elucidated in this study.",
+ "abstract": "Tabernanthe iboga (iboga) is the source of voacangine, which is widely used as a semi-synthetic starting material for the anti-addiction agent ibogaine. Despite extensive investigation of voacangine biosynthesis, production of this compound cannot be reconstituted in a heterologous host, suggesting that one or more enzymes required for biosynthesis are missing. Additionally, T. iboga produces ibophyllidine, a pyrroloindole alkaloid that utilizes the same upstream precursor as voacangine, but is a member of a structurally distinct alkaloid class. Here we use bulk and single cell gene expression from leaf and root tissue to identify the unknown enzymes from these two pathways. We identify two additional enzymes that enable biosynthesis of voacangine in a heterologous host. The missing enzymes includes a pathogenesis-related (PR)10 family protein that likely catalyzes cyclization of a transient intermediate. Careful analysis of gene expression profiles in leaf and root also enabled the discovery of four additional enzymes that convert an upstream intermediate to ibophyllidine. This work reveals the chemical logic that generates two distinct alkaloid scaffolds in this important medicinal plant.",
+ "n_figs": 4,
+ "quote": "Bold arrows indicate steps investigated in this study.",
+ "role": "background-primer",
+ "role2": "discovery-screen",
+ "role_confidence": 0.55,
+ "claim": "A branched pathway to two structurally distinct product classes is mapped with its unresolved steps marked, and a cell-type expression comparison is proposed to find the missing enzymes.",
+ "layout": "2 panels: large branching reaction scheme above, left-to-right strategy workflow below",
+ "tags": [
+  "biosynthetic-pathway-map",
+  "missing-enzyme-discovery",
+  "single-cell-expression-filtering",
+  "branch-point-intermediate",
+  "candidate-prioritization-strategy"
+ ],
+ "panel_mix": [
+  "schematic",
+  "molecular structure",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Panel a is a large reaction network of chemical structures joined by arrows. The upstream route runs along the top right, from one precursor through a reactive intermediate. It reaches a central branch point, shown in brackets, which splits toward several product classes. Enzyme names sit in blue beside the arrows. Bold arrows mark the steps the paper investigates. Coloured highlights (blue, teal, pink, orange) trace the distinct ring scaffolds. Bracketed intermediates are undetected, and a bold label marks the medically relevant end product. Panel b is a workflow. A photo of the whole plant, with leaf and root labelled, feeds arrows into two grey UMAP cell-cluster plots. One cluster in each plot is highlighted in teal. The highlighted cells lead to a two-circle Venn diagram comparing leaf and root genes, with each scaffold class labelled under its circle. The eye goes first to the coloured structures and the central branch.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13788030.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13788030.webp",
+ "img": "cc-by"
+}

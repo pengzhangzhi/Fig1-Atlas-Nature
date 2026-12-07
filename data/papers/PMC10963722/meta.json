@@ -1,0 +1,47 @@
+{
+ "id": "PMC10963722",
+ "pmcid": "PMC10963722",
+ "doi": "10.1038/s41467-024-46161-7",
+ "pmid": 38528002,
+ "title": "The Persian plateau served as hub for Homo sapiens after the main out of Africa dispersal",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Mar 25;15:1882. doi: 10.1038/s41467-024-46161-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-46161-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10963722/",
+ "caption": "Summary of the major population events (A) and schematic representation of our reference space and expected position of admixed and unadmixed populations (B – note that this panel is a rotation of the blue and red portion of A); derived allele sharing of each ancient or modern individual/population with Kostenki14 and Tianyuan (C); East Asians in red, Oceanians in orange, Native Americans in pink, South Asians in yellow, Northern South Asians in green, West Eurasians in blue, Levantines in cornflowerblue, ancient samples in black (N stands for Neolithic, WHG for Western Hunter Gatherers). A graph with all populations analysed, and individual population names are in Supplementary Fig. 1, Source Data in Supplementary Data 3.",
+ "caption_title": "Relationship and legacy of the West and East Eurasian Core populations.",
+ "abstract": "A combination of evidence, based on genetic, fossil and archaeological findings, indicates that Homo sapiens spread out of Africa between ~70-60 thousand years ago (kya). However, it appears that once outside of Africa, human populations did not expand across all of Eurasia until ~45 kya. The geographic whereabouts of these early settlers in the timeframe between ~70-60 to 45 kya has been difficult to reconcile. Here we combine genetic evidence and palaeoecological models to infer the geographic location that acted as the Hub for our species during the early phases of colonisation of Eurasia. Leveraging on available genomic evidence we show that populations from the Persian Plateau carry an ancestry component that closely matches the population that settled the Hub outside Africa. With the paleoclimatic data available to date, we built ecological models showing that the Persian Plateau was suitable for human occupation and that it could sustain a larger population compared to other West Asian regions, strengthening this claim.",
+ "n_figs": 4,
+ "quote": "schematic representation of our reference space and expected position of admixed and unadmixed populations",
+ "role": "background-primer",
+ "role2": "headline-result",
+ "role_confidence": 0.5,
+ "claim": "A model of the population-splitting history is drawn, then converted into a coordinate space where real populations are placed to test where they fall.",
+ "layout": "3 panels: tree top, coordinate-space schematic bottom-left, scatter plot bottom-right, reading A→B→C",
+ "tags": [
+  "population-history-model",
+  "ancestry-inference",
+  "reference-space-schematic",
+  "allele-sharing-scatter",
+  "hub-hypothesis"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Three lettered panels. Panel A, at top, is a branching tree. Sub-Saharan Africans and archaic humans split off to the right. A grey 'Hub' node leads to a red East Eurasian Core branch (Tianyuan) and a blue West Eurasian Core branch (Kostenki14). A green Basal Eurasian branch joins on the left. Panel B, at bottom left, is a schematic coordinate plane. Two axes show derived allele sharing with each reference, with red and blue lines for the two cores. Labelled points mark the Hub, admixed populations and the observed position, joined by dashed lines. Panel C, at bottom right, is a scatter plot on the same axes. Colour-coded circled clusters mark East Asians, Oceanians, South Asians, West Eurasians, Levantines and ancient samples. The eye goes first to the coloured tree, then to the clusters.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10963722.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10963722.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PMC11971449",
+ "pmcid": "PMC11971449",
+ "doi": "10.1038/s41467-025-58516-9",
+ "pmid": 40185769,
+ "title": "Phase glides and self-organization of atomically abrupt interfaces out of stochastic disorder in α-Ga2O3",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Apr 5;16:3245. doi: 10.1038/s41467-025-58516-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-58516-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11971449/",
+ "caption": "The orthogonal supercells of (a) γ-and (b) α-Ga2O3 polymorphs. Ga atoms are represented as big blue (color-coded by coordination numbers), and O atoms are small red spheres. Notably, the γ phase adopts a defective spinel structure, where, in a simplified two-Ga-site model, the Ga site occupation is reduced from 1 to maintain the stoichiometric ratio of Ga2O3. The purple hexagon and green rectangle highlight typical Ga patterns observed in the γ and α phases, respectively (refer to Fig. 4).",
+ "caption_title": "Structural relationship between different Ga2O3 polymorphs.",
+ "abstract": "Disorder-induced ordering and remarkably high radiation tolerance in γ-phase of gallium oxide is a recent spectacular discovery at the intersection of the fundamental physics and electronic applications. Importantly, by far, these data were collected with initial samples in form of the thermodynamically stable β-phase of this material. Here, we investigate these phenomena starting from metastable α-phase and explain radically new trend occurring in the system. We argue that in contrast to that in β-to-γ disorder-induced transitions, the O sublattice in α-phase exhibits hexagonal close-packed structure, so that to activate α-to-γ transformation significant structural rearrangements are required in both Ga and O sublattices. Moreover, consistent with theoretical predictions, α-to-γ phase transformation requires accumulation of the substantial tensile strain to initiate otherwise impossible lattice glides. Thus, we explain the experimentally observed trends in term of the combination of disorder and strain governed process. Finally, we demonstrate atomically abrupt α/γ interfaces paradoxically self-organized out of the stochastic disorder.",
+ "n_figs": 5,
+ "quote": "The purple hexagon and green rectangle highlight typical Ga patterns observed in the γ and α phases, respectively",
+ "role": "background-primer",
+ "role2": "concept-schematic",
+ "role_confidence": 0.55,
+ "claim": "Two crystal structures are drawn side by side with their layer-stacking sequences marked, showing that one stacking is cubic and the other hexagonal, so the transformation between them needs rearrangement.",
+ "layout": "2 panels, each with two projection views, stacking layers labelled A/B/C by dashed lines",
+ "tags": [
+  "crystal-structure-comparison",
+  "polymorph-transformation",
+  "sublattice-stacking",
+  "radiation-disorder",
+  "background-orientation"
+ ],
+ "panel_mix": [
+  "molecular structure",
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Two labelled panels show ball-and-stick atomic models of two crystal polymorphs, each in two orthogonal viewing directions inside tall black rectangular cells. Large blue spheres are the metal atoms, with a lighter cyan shade marking the lower-coordination sites. Small red spheres are oxygen. Horizontal dashed lines run across each cell and are labelled with stacking letters (A, B, C on the left phase; A, B on the right phase) to show how the layers repeat. A vertical arrow in each panel marks the stacking axis. A purple hexagon on the left phase and a green rectangle on the right phase highlight characteristic atom patterns. A small legend at the bottom gives the atom colours. The eye goes first to the coloured highlights and the stacking labels.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11971449.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11971449.webp",
+ "img": "cc-by"
+}

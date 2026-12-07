@@ -1,0 +1,48 @@
+{
+ "id": "PMC10287673",
+ "pmcid": "PMC10287673",
+ "doi": "10.1038/s41467-023-38844-4",
+ "pmid": 37349306,
+ "title": "Mycobacterium abscessus VapC5 toxin potentiates evasion of antibiotic killing by ribosome overproduction and activation of multiple resistance pathways",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jun 22;14:3705. doi: 10.1038/s41467-023-38844-4",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-38844-4",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10287673/",
+ "caption": "A T-Coffee and BoxShade alignment of Mab VapB5 and VapC5 to M. tuberculosis counterparts. B qPCR of Mab vapC5-pMC1s after 6 h of induction with ATc. C Mab cells containing both vapC5-pMC1s and vapC5-pNIT were streaked onto 7H9 plates containing either: no inducer, +ATc or +ATc +IVN (clockwise from left). D Mab cultures harboring either an empty vector (-VapC5, blue) or vapC5-pMC1s (+VapC5, red) were grown in 7H9 media until OD600 = ~0.1 followed by addition of ATc. Error bars represent standard deviation from the average of the three biological replicates. Asterisks represent statistical significance between control and induced in a two-sided Student’s t-test comparison (*p < 0.02; **p < 0.01). The raw data (B and D) or uncropped images (C) are in the Source Data file.",
+ "caption_title": "Many M. abscessus clinical strains contain an M. tuberculosis VapC5 ortholog whose expression leads to cell growth arrest.",
+ "abstract": "Mycobacterium abscessus (Mab) infections are inexplicably intractable to clearing after aggressive and lengthy treatment regimens. Here we discovered that acquisition of a single toxin-antitoxin system enables Mab to activate a phenotypic switch that enhances survival upon treatment with current first-line antibiotics. This switch is tripped when the VapC5 toxin inactivates tRNASerCGA by cleavage at only one site within its anticodon, leading to growth arrest. Concomitant tRNASerCGA depletion then reprograms the transcriptome to favor synthesis of proteins naturally low in the cognate Ser UCG codon including the transcription factor WhiB7 and members of its regulon as well as the ribosomal protein family. This programmed stockpiling of ribosomes is predicted to override the efficacy of ribosome-targeting antibiotics while the growth arrest phenotype attenuates antibiotics targeting cell wall synthesis. In agreement, VapC5 increases Mab persister formation upon exposure to amikacin and the next-generation oxazolidinone tedizolid (both target ribosomes) or cefoxitin (inhibits cell wall synthesis). These findings expand the repertoire of genetic adaptations harnessed by Mab to survive assaults intended to eradicate it, as well as provide a much-needed framework for selection of shorter and more efficacious alternate treatment options for Mab infections using currently available antimicrobials whose targets are not confounded by VapC5.",
+ "n_figs": 9,
+ "quote": "Many M. abscessus clinical strains contain an M. tuberculosis VapC5 ortholog whose expression leads to cell growth arrest.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.55,
+ "claim": "A single toxin gene, conserved with a known pathogen's ortholog, is enough to halt bacterial growth, and its antitoxin reverses that arrest.",
+ "layout": "4 panels: alignment top, bar plot and streak plate middle, growth curve bottom",
+ "tags": [
+  "toxin-antitoxin",
+  "growth-arrest",
+  "ortholog-conservation",
+  "inducible-expression",
+  "antitoxin-rescue"
+ ],
+ "panel_mix": [
+  "sequence/alignment",
+  "quantitative plot",
+  "micrograph/photo"
+ ],
+ "style": [
+  "data-dense",
+  "minimal"
+ ],
+ "description": "Four stacked panels. Panel A is a tall black-and-white protein alignment. It compares the antitoxin and toxin sequences of the study species with those of a well-known relative. Identical residues are shaded black, similar ones grey, and a few conserved catalytic residues are red. Panel B is a single red bar with replicate dots showing a modest log2 fold-change in induced toxin transcript. Panel C is a photo of a semicircular agar plate split into three wedges. The wedges are labelled no antitoxin or toxin, toxin only, and toxin plus antitoxin. Only the toxin-only wedge lacks growth. Panel D is a line plot of optical density over 24 hours. The blue control curve rises while the red toxin curve stays flat, with significance asterisks.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10287673.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10287673.webp",
+ "img": "cc-by"
+}

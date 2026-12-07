@@ -1,0 +1,46 @@
+{
+ "id": "PMC10995135",
+ "pmcid": "PMC10995135",
+ "doi": "10.1038/s41467-024-46477-4",
+ "pmid": 38575557,
+ "title": "Increase in concerns about climate change following climate strikes and civil disobedience in Germany",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Apr 4;15:2916. doi: 10.1038/s41467-024-46477-4",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-46477-4",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10995135/",
+ "caption": "Dots show the weekly averages of concerns about the consequences of climate change constructed as a binary variable (not concerned or concerned) from 2016 to 2020 (SOEP) between 65 and 95 percent. Darker shades of gray indicate a higher number of observations per week. The dashed line represents a linear fit, while the vertical lines indicate the dates of the 17 identified climate protests (see numbers corresponding to Table 1). The graph below shows the weekly values of Google Trends for Fridays for Future (FFF), Ende Gelände (EG), and Extinction Rebellion (XR). Source data are provided as a Source Data file.",
+ "caption_title": "Climate change concerns in Germany and Google Trends of protest movements.",
+ "abstract": "Climate movements have gained momentum in recent years, aiming to create public awareness of the consequences of climate change through salient climate protests. This paper investigates whether concerns about climate change increase following demonstrative protests and confrontational acts of civil disobedience. Leveraging individual-level survey panel data from Germany, we exploit exogenous variations in the timing of climate protests relative to survey interview dates to compare climate change concerns in the days before and after a protest (N = 24,535). Following climate protests, we find increases in concerns about climate change by, on average, 1.2 percentage points. Further, we find no statistically significant evidence that concerns of any subpopulation decreased after climate protests. Lastly, the increase in concerns following protests is highest when concern levels before the protests are low.",
+ "n_figs": 4,
+ "quote": "The graph below shows the weekly values of Google Trends for Fridays for Future (FFF), Ende Gelände (EG), and Extinction Rebellion (XR).",
+ "role": "clinical-motivation",
+ "role2": "study-design",
+ "role_confidence": 0.6,
+ "claim": "Public concern about the issue is high and rising over time, and attention to the protest movements spikes around the dated protest events, which the study can exploit.",
+ "layout": "2 stacked time-series panels sharing a time axis, protest event lines running through the top panel",
+ "tags": [
+  "panel-survey",
+  "protest-timing",
+  "natural-experiment",
+  "public-concern-trend",
+  "attention-spikes"
+ ],
+ "panel_mix": [
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "minimal"
+ ],
+ "description": "Two stacked time-series panels share a 2016–2021 horizontal axis. The top panel is a scatter of weekly average concern (65–95%), with dots shaded from light to dark gray by weekly respondent count. A dashed black linear fit rises slightly. Seventeen vertical lines are numbered along the bottom, and their colors (navy, green, light blue) identify the protest movement. A few lines are dashed to show two movements on the same date. The bottom panel plots weekly Google Trends search interest (0–100) as three colored lines. These show sharp spikes that line up with the protest dates, and the green and light-blue lines appear only from 2019. A legend below gives the movement colors and the respondent-count shading. The eye goes first to the dense dot cloud and the colored vertical lines.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10995135.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10995135.webp",
+ "img": "cc-by"
+}

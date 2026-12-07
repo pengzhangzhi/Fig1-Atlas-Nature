@@ -1,0 +1,47 @@
+{
+ "id": "PMC10730565",
+ "pmcid": "PMC10730565",
+ "doi": "10.1038/s41467-023-44148-4",
+ "pmid": 38114480,
+ "title": "Autoregulation of the LIM kinases by their PDZ domain",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Dec 19;14:8441. doi: 10.1038/s41467-023-44148-4",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-44148-4",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10730565/",
+ "caption": "a LIM domain kinase family architecture showing human LIMK1 (UniProt ID: P53667), and human LIMK2 (UniProt ID: P53671). LIM1: first LIM domain, LIM2: second LIM domain, PDZ: PDZ domain, Kinase: kinase domain. Activation loop phosphorylation residues indicated, Thr508/Thr505 for LIMK1 and LIMK2, respectively. Residue numbers are shown. b Sequence alignment of PDZ domains. Alignment was created using PROMALS74. Uniprot ID for LIMK1_HUMAN, P53667; LIMK1_MOUSE, P53668; LIMK1_XENLA, O42565; LIMK1_DANRE, B3DIV5; LIMK1_DROME, Q8IR79; LIMK2_HUMAN, P53671; LIMK2_MOUSE, O54785; LIMK2_XENTR, F7AFJ1; LIMK2_DANRE, Q6DG29; GRIP1_PDZ6, P97879; PSD95_PDZ3, P31016. GRIP1_PDZ6 is a Class I PDZ domain, PSD95_PDZ3 is a Class II PDZ domain. ‘x-Φ-G-Φ’ sequence is inside a black lined box. The conserved arginine residue equivalent to Arg163 in human LIMK1 is colored red. Conserved amino acid residues targeted in mutagenesis studies are in bold and under a black arrow.",
+ "caption_title": "LIMK domain architecture.",
+ "abstract": "LIM domain kinases (LIMK) are important regulators of actin cytoskeletal remodeling. These protein kinases phosphorylate the actin depolymerizing factor cofilin to suppress filament severing, and are key nodes between Rho GTPase cascades and actin. The two mammalian LIMKs, LIMK1 and LIMK2, contain consecutive LIM domains and a PDZ domain upstream of the C-terminal kinase domain. The roles of the N-terminal regions are not fully understood, and the function of the PDZ domain remains elusive. Here, we determine the 2.0 Å crystal structure of the PDZ domain of LIMK2 and reveal features not previously observed in PDZ domains including a core-facing arginine residue located at the second position of the ‘x-Φ-G-Φ’ motif, and that the expected peptide binding cleft is shallow and poorly conserved. We find a distal extended surface to be highly conserved, and when LIMK1 was ectopically expressed in yeast we find targeted mutagenesis of this surface decreases growth, implying increased LIMK activity. PDZ domain LIMK1 mutants expressed in yeast are hyperphosphorylated and show elevated activity in vitro. This surface in both LIMK1 and LIMK2 is critical for autoregulation independent of activation loop phosphorylation. Overall, our study demonstrates the functional importance of the PDZ domain to autoregulation of LIMKs.",
+ "n_figs": 7,
+ "quote": "The conserved arginine residue equivalent to Arg163 in human LIMK1 is colored red.",
+ "role": "background-primer",
+ "role2": null,
+ "role_confidence": 0.6,
+ "claim": "A multi-domain protein family's architecture and one conserved region's sequence are laid out, flagging an unusual divergent motif the paper will examine.",
+ "layout": "2 panels stacked: domain-architecture bars on top, annotated multi-species alignment below",
+ "tags": [
+  "domain-architecture",
+  "sequence-conservation",
+  "autoregulation",
+  "kinase-family",
+  "divergent-motif"
+ ],
+ "panel_mix": [
+  "schematic",
+  "sequence/alignment"
+ ],
+ "style": [
+  "minimal",
+  "data-dense"
+ ],
+ "description": "Panel a draws two proteins as horizontal chains of rounded boxes, with domain boundary residue numbers beneath each. Two small grey LIM domains sit at the left, followed by an orange PDZ domain, a long linker, and a large dark-grey kinase domain. A red lollipop above each kinase domain marks the activation-loop phosphorylation site, and the total length is labelled at the right end. Panel b shows a multi-species sequence alignment of the PDZ region, split into two blocks. Secondary-structure cartoons (arrows for beta strands, cylinders for helices) sit above the sequences. A black box outlines the x-Φ-G-Φ motif, with the conserved arginine in red. Black arrows and bold letters mark residues chosen for mutagenesis. The orange PDZ domain and the red arginine draw the eye first.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10730565.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10730565.webp",
+ "img": "cc-by"
+}

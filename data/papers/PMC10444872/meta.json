@@ -1,0 +1,46 @@
+{
+ "id": "PMC10444872",
+ "pmcid": "PMC10444872",
+ "doi": "10.1038/s41467-023-40631-0",
+ "pmid": 37607911,
+ "title": "Longitudinal high-dimensional analysis identifies immune features associating with response to anti-PD-1 immunotherapy",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Aug 22;14:5115. doi: 10.1038/s41467-023-40631-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-40631-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10444872/",
+ "caption": "a The frequency of CD8+ T cells from responders’ (n = 11) PBMC were lower than that of non-responders (n = 14) (baseline). This box plots represent the interquartile range (IQR), with the horizontal line indicating the median. The whiskers extend to the farthest data point within a maximum of 1.5 × IQR. b Much lower frequencies of CCT subtype were observed in responders’ PBMC (n = 11) as well (baseline) compared to non-responders’ (n = 14). This box plots represent the interquartile range (IQR), with the horizontal line indicating the median. The whiskers extend to the farthest data point within a maximum of 1.5 × IQR. c By longitudinal analysis, both CD8+ T cells and CCT T cells remained at low levels in most responders during the 10 treatment cycles. Data are presented as mean values +/− SD. d High frequency of CD8+ T cells and CCT T cells was correlated with bad prognosis after the treatment of anti-PD1 therapy. e High level of total CD8+ T cell exhibited worse median PFS. The percentages for each subpopulation are based on overall live CD45+ singlet cell counts. p-value in PFS analysis was examined by the log-rank test. Other p-value was calculated using two-sided t-tests and were corrected for multiple comparisons using the Benjamini-Hochberg adjustment. R responder, NR non-responder, CR complete response, PR partial response, SD stable disease, PD progressive disease. Two baseline samples (J015A and J024A) and 4 samples after treatment (J013B, J029B, and J024 B & C) as they failed the CyTOF QC test were excluded.",
+ "caption_title": "The enrichment of CD8+ and CCT subsets predict the efficacy of anti-PD-1 therapy.",
+ "abstract": "Response to immunotherapy widely varies among cancer patients and identification of parameters associating with favourable outcome is of great interest. Here we show longitudinal monitoring of peripheral blood samples of non-small cell lung cancer (NSCLC) patients undergoing anti-PD1 therapy by high-dimensional cytometry by time of flight (CyTOF) and Meso Scale Discovery (MSD) multi-cytokines measurements. We find that higher proportions of circulating CD8+ and of CD8+CD101hiTIM3+ (CCT T) subsets significantly correlate with poor clinical response to immune therapy. Consistently, CD8+ T cells and CCT T cell frequencies remain low in most responders during the entire multi-cycle treatment regimen; and higher killer cell lectin-like receptor subfamily G, member 1 (KLRG1) expression in CCT T cells at baseline associates with prolonged progression free survival. Upon in vitro stimulation, CCT T cells of responders produce significantly higher levels of cytokines, including IL-1β, IL-2, IL-8, IL-22 and MCP-1, than of non-responders. Overall, our results provide insights into the longitudinal immunological landscape underpinning favourable response to immune checkpoint blockade therapy in lung cancer patients.",
+ "n_figs": 4,
+ "quote": "High frequency of CD8+ T cells and CCT T cells was correlated with bad prognosis after the treatment of anti-PD1 therapy.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.85,
+ "claim": "A circulating immune cell subset is enriched in patients who respond poorly to treatment and predicts worse outcome, at baseline and over time.",
+ "layout": "5 panels stacked vertically: paired UMAP and box plots, time-course lines, pie charts, survival curve with risk table",
+ "tags": [
+  "immunotherapy-response",
+  "biomarker-prediction",
+  "longitudinal-monitoring",
+  "cytometry-profiling",
+  "survival-stratification"
+ ],
+ "panel_mix": [
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A tall figure of five data panels with no schematic. Panels a and b each pair a UMAP scatter of cells, coloured red for non-responders and blue for responders, with a box plot beside it. The box plots show non-responders (red) with higher frequencies than responders (blue), and p-values are printed in the titles. Panel c has two line plots of frequency across baseline and treatment cycles 1-10, with thick mean curves and shaded bands in red and blue. Panel d is a row of four pie charts of clinical response categories (CR, PR, SD, PD) for patients with high versus low cell frequency, in blue, light blue, yellow and red. Panel e is a Kaplan-Meier progression-free survival plot with a number-at-risk table below. The red/blue response coding runs through all panels.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10444872.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10444872.webp",
+ "img": "cc-by"
+}

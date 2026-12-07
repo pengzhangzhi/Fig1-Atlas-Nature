@@ -1,0 +1,47 @@
+{
+ "id": "PMC10307906",
+ "pmcid": "PMC10307906",
+ "doi": "10.1038/s41467-023-39561-8",
+ "pmid": 37380657,
+ "title": "Direct measurements of the colloidal Debye force",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jun 29;14:3838. doi: 10.1038/s41467-023-39561-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-39561-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10307906/",
+ "caption": "a Molecular dipole‒induced dipole (D‒I) interactions between polar and nonpolar molecules. b Colloidal D‒I interactions between an interface-trapped particle and a water-immersed particle. c Experimental fluid cell (not drawn to scale). d Direct measurements of the colloidal D‒I interaction via optical laser tweezers.",
+ "caption_title": "Schematic illustration.",
+ "abstract": "Colloids often behave in a manner similar to their counterparts in molecular space and are used as model systems to understand molecular behavior. Here, we study like-charged colloidal attractions between a permanent dipole on an interfacial particle and its induced dipole on a water-immersed particle caused by diffuse layer polarization. We find that the scaling behavior of the measured dipole-induced dipole (D‒I) interaction via optical laser tweezers is in good agreement with that predicted from the molecular Debye interaction. The dipole character propagates to form aggregate chains. Using coarse-grained molecular dynamic simulations, we identify the separate roles of the D‒I attraction and the van der Waals attraction on aggregate formation. The D‒I attraction should be universal in a broad range of soft matter, such as colloids, polymers, clays, and biological materials, motivating researchers to further conduct in-depth research on these materials.",
+ "n_figs": 6,
+ "quote": "Colloidal D‒I interactions between an interface-trapped particle and a water-immersed particle.",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "A familiar molecular interaction is carried over to a new, larger-scale system, and the experimental setup to test it is shown.",
+ "layout": "4 panels: molecular analogy top, colloidal analogue middle, setup photo and zoom below",
+ "tags": [
+  "analogy-transfer",
+  "induced-dipole-interaction",
+  "optical-tweezers-setup",
+  "colloid-molecule-mapping",
+  "mechanism-proposal"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "3d-render",
+  "icon-heavy"
+ ],
+ "description": "Four stacked panels. Panel a, at the top, shows rendered diatomic molecules: a polar HCl with its dipole arrow, a nonpolar Cl2 that becomes polarized beside it, and an isolated nonpolar Cl2 in brackets as the reference. Electron-rich and electron-poor ends are labelled and tinted red and blue. Panel b repeats this layout with colloids. A dark particle at an oil-water boundary and a nearby particle in water are each surrounded by dashed ion clouds of red negative and blue positive charges. Dipole arrows and an isolated-particle bracket mirror panel a. Panel c is a rendered fluid cell with a yellow decane layer and a green water drop containing optically trapped particles. Panel d zooms in on laser cones trapping two particles, with a chain of particles drifting through the water; yellow arrows show the motion. A legend identifies the surface charge, anions and cations.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10307906.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10307906.webp",
+ "img": "cc-by"
+}

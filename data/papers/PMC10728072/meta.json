@@ -1,0 +1,47 @@
+{
+ "id": "PMC10728072",
+ "pmcid": "PMC10728072",
+ "doi": "10.1038/s41467-023-43450-5",
+ "pmid": 38110418,
+ "title": "Respiration modulates sleep oscillations and memory reactivation in humans",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Dec 18;14:8351. doi: 10.1038/s41467-023-43450-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-43450-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10728072/",
+ "caption": "a During encoding, participants were presented with 120 verb-object or verb-scene pairs (counterbalanced across sessions). Memory performance was tested before and after a 120 min nap period. Each session ended with a localizer task in which participants processed a new set of object and scene images. b Hypnogram of a sample participant, showing time spent in different sleep stages across one nap. The gray shading indicates NREM sleep stages N2 and SWS. c Example of a NREM sleep segment at Cz (30 s; top row (red): EEG recording; bottom row (blue): respiration). d Example of 1/f corrected power spectrum during NREM sleep at Cz for EEG (red) and respiratory recordings (blue), as obtained by Irregular Resampling Auto-Spectral Analysis (IRASA)103. Source data are provided as a Source Data file.",
+ "caption_title": "Experimental procedure.",
+ "abstract": "The beneficial effect of sleep on memory consolidation relies on the precise interplay of slow oscillations and spindles. However, whether these rhythms are orchestrated by an underlying pacemaker has remained elusive. Here, we tested the relationship between respiration, which has been shown to impact brain rhythms and cognition during wake, sleep-related oscillations and memory reactivation in humans. We re-analysed an existing dataset, where scalp electroencephalography and respiration were recorded throughout an experiment in which participants (N = 20) acquired associative memories before taking a nap. Our results reveal that respiration modulates the emergence of sleep oscillations. Specifically, slow oscillations, spindles as well as their interplay (i.e., slow-oscillation_spindle complexes) systematically increase towards inhalation peaks. Moreover, the strength of respiration - slow-oscillation_spindle coupling is linked to the extent of memory reactivation (i.e., classifier evidence in favour of the previously learned stimulus category) during slow-oscillation_spindles. Our results identify a clear association between respiration and memory consolidation in humans and highlight the role of brain-body interactions during sleep.",
+ "n_figs": 3,
+ "quote": "Example of a NREM sleep segment at Cz (30 s; top row (red): EEG recording; bottom row (blue): respiration).",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "The experimental paradigm and example recordings show that the two concurrent signals of interest were captured together during a sleep period, so later coupling analyses are grounded.",
+ "layout": "4 panels: task timeline top-left, hypnogram top-right, raw traces and spectrum below",
+ "tags": [
+  "experimental-paradigm",
+  "nap-study",
+  "brain-body-coupling",
+  "concurrent-recordings",
+  "signal-examples"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "minimal",
+  "data-dense"
+ ],
+ "description": "Four panels with bracketed, dashed-style titles. Panel a, a boxed timeline, runs left to right through encoding, a first recall test, a 120-minute nap, a second recall test and a localizer. Two rows of cue-word cards are shown, one with an object photo and one with a scene photo. A red EEG trace appears in the nap boxes. Panel b is a stepped hypnogram of sleep stages for one participant, with shaded NREM and a black REM bar. Panel c stacks a red EEG trace over a blue respiration trace across 30 seconds, with rhythmic breathing cycles. Panel d overlays red EEG and blue respiration power spectra, with peaks labelled at 0.3, 1.2 and 14 Hz. The eye goes first to the task timeline, then to the red and blue traces.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10728072.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10728072.webp",
+ "img": "cc-by"
+}

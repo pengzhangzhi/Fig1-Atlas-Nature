@@ -1,0 +1,48 @@
+{
+ "id": "PMC11014977",
+ "pmcid": "PMC11014977",
+ "doi": "10.1038/s41467-024-47491-2",
+ "pmid": 38609372,
+ "title": "Neurocomputational mechanisms involved in adaptation to fluctuating intentions of others",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Apr 12;15:3189. doi: 10.1038/s41467-024-47491-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-47491-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11014977/",
+ "caption": "a After a fixation cross, four cards were presented on the screen. The two cards shown on top of the screen represent the cards presented to the opponent/partner (i.e., Artificial Agent), and not seen by the participant while the two kings (one black and one red) are the cards presented to the participant (shown in the bottom of the screen). The participants had to choose between these two cards. At the time of the decision, the upper screen represents the display if the AA makes its choice first, while the lower screen shows how one card is highlighted with yellow border if the participant makes his choice first. Then a screen presents the participant’s and Artificial Agent’s choices together. Finally, at the time of outcome the participant wins if both he/she chooses the same card as the AA (here red king). b Payoff matrix of the two types of block. Participant’s payoff (bottom left of each small square) and the Artificial Agent payoff (top right of each small square). c Frequency of winning (black line) during Competitive (red background) and Cooperative (green background) blocks. The gray area represents the 95% confidence interval. The orange background represents 5 initial trials in which the AA was played randomly for initialization purposes.",
+ "caption_title": "fMRI experiment.",
+ "abstract": "Humans frequently interact with agents whose intentions can fluctuate between competition and cooperation over time. It is unclear how the brain adapts to fluctuating intentions of others when the nature of the interactions (to cooperate or compete) is not explicitly and truthfully signaled. Here, we use model-based fMRI and a task in which participants thought they were playing with another player. In fact, they played with an algorithm that alternated without signaling between cooperative and competitive strategies. We show that a neurocomputational mechanism with arbitration between competitive and cooperative experts outperforms other learning models in predicting choice behavior. At the brain level, the fMRI results show that the ventral striatum and ventromedial prefrontal cortex track the difference of reliability between these experts. When attributing competitive intentions, we find increased coupling between these regions and a network that distinguishes prediction errors related to competition and cooperation. These findings provide a neurocomputational account of how the brain arbitrates dynamically between cooperative and competitive intentions when making adaptive social decisions.",
+ "n_figs": 6,
+ "quote": "Frequency of winning (black line) during Competitive (red background) and Cooperative (green background) blocks.",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "The task is set up as a trial-by-trial timeline with a hidden, alternating partner intention governed by payoff matrices, so later behavioral and neural analyses can be trusted.",
+ "layout": "3 panels: trial timeline top-left, hidden-state diagram top-right, block time-series below",
+ "tags": [
+  "fmri-task-design",
+  "hidden-state-switching",
+  "competition-cooperation",
+  "payoff-matrix",
+  "social-decision-making"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "table"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Panel a is a left-to-right timeline of one trial on black screens. It runs from fixation cross to cue, then decision, jitter and outcome. Each stage is labelled with its duration. The decision stage branches in two. In one branch the computer chooses first, and in the other the participant chooses first, with a yellow highlight on the chosen card. Panel b is at top right. Two circles, red for Competitive and green for Non Competitive, are linked by arrows that show the block-switch rules (after 10 or 13 trials). Under each circle is a 2x2 payoff matrix with diagonally split cells. Panel c is a wide time-series. A black line of winning frequency is drawn over a grey confidence band and a dashed 0.5 line. Coloured vertical stripes mark orange random trials, green cooperative blocks and red competitive blocks. Red and green carry the meaning throughout, and the eye goes first to the card screens.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11014977.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11014977.webp",
+ "img": "cc-by"
+}

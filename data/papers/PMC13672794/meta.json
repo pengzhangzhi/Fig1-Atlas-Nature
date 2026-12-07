@@ -1,0 +1,47 @@
+{
+ "id": "PMC13672794",
+ "pmcid": "PMC13672794",
+ "doi": "10.1038/s41467-026-77678-8",
+ "pmid": 42881158,
+ "title": "Mobile genetic elements drive a plasmid fusion and deletion lifecycle shaping evolution and antimicrobial resistance",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Sep 15;17:10849. doi: 10.1038/s41467-026-77678-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-77678-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13672794/",
+ "caption": "Plasmids were classified into four mobility types: pCONJ (conjugative), pMOB (mobilizable), pOriT (carrying oriT sequences) and pNT (non-transmissible). A Density distribution of plasmid sizes (log10 transformed) across mobility classes (top) and relative proportion of plasmids in each mobility category (bottom). Approximately 69% of plasmids encode genetic determinants associated with conjugation-related mobility. B Distribution of replicon number across plasmid mobility classes. Plasmids carrying more than four replicons were grouped as “4+”, whereas plasmids lacking identifiable replicons were assigned “0”. Multireplicon plasmids are enriched among pOriT plasmids (chi-square test, P < 0.001; pairwise Fisher’s exact test, odds ratio > 7, Benjamini–Hochberg adjusted P < 0.001). C Size distribution of single- and multireplicon plasmids. Single-replicon plasmids display a bimodal size distribution, whereas multireplicon plasmids exhibit a predominantly unimodal distribution. D Replicon co-occurrence network for multireplicon plasmids. Nodes represent replicon families, with node size proportional to family frequency. Edges indicate co-occurrence within the same plasmid, and edge thickness reflects the number of co-occurrence events. RepA_N, Rep3 and Inc18 replicons are frequently associated with multireplicon architectures. Rolling-circle replicons: Rep1, Rep2, RepL and Rep_trans. Theta-replicating plasmids: RepA_N, Inc18, Rep3 and ColRNAI.",
+ "caption_title": "Mobility classes and replicon architectures of Staphylococcus plasmids.",
+ "abstract": "Plasmids are key drivers of bacterial adaptation, yet the mechanisms that generate their diversity remain poorly understood. Here, we show that mobile genetic elements (MGEs) orchestrate a fusion-deletion life cycle that repeatedly remodels plasmids in Staphylococcus aureus. Large-scale genomic analyses reveal that multireplicon plasmids are widespread and strongly enriched in transposases. Using experimental assays, we demonstrate that rare MGE-mediated fusion events, via homologous recombination or transposition, combine distinct plasmids into single multireplicon elements, expanding gene content and transfer potential. Antibiotic pressure selectively enriches these fused plasmids, rescuing bacterial populations under stress, whereas opposing selective forces, including phage predation, favour deletion derivatives that preserve essential functions and phage transmissibility. This cyclical process generates dynamic plasmid repertoires with conserved backbones and diverse accessory modules. We propose that MGE-driven fusion-deletion cycles represent a general principle of plasmid evolution, explaining the rapid emergence and persistence of multidrug-resistant plasmids across bacterial pathogens.",
+ "n_figs": 6,
+ "quote": "Multireplicon plasmids are enriched among pOriT plasmids (chi-square test, P < 0.001; pairwise Fisher’s exact test, odds ratio > 7",
+ "role": "headline-result",
+ "role2": "clinical-motivation",
+ "role_confidence": 0.55,
+ "claim": "Across a large population of genomes, the factor of interest is unevenly distributed across categories and linked to larger size, which signals an underlying process worth explaining.",
+ "layout": "4 data panels in 2x2 grid; density plots, stacked bars, network at lower right",
+ "tags": [
+  "genomic-survey",
+  "plasmid-classification",
+  "multireplicon-enrichment",
+  "size-distribution",
+  "co-occurrence-network"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A four-panel, all-data figure with no cartoon. Panel A (top left) shows stacked ridgeline density plots of plasmid size on a log axis for four mobility classes plus a total, each in its own colour (salmon, dark red, teal, cream, grey). A thin stacked bar below gives each class's share of the total. Panel B (top right) is a horizontal stacked bar chart of replicon number (0 to 4+) per mobility class, in grey, greens and blues. Panel C (bottom left) overlays two density curves, a bimodal green single-replicon curve and a unimodal blue multi-replicon curve. Panel D (bottom right) is a circular co-occurrence network of replicon families. Coloured nodes are sized by frequency, and grey edges are thickened by count. The large orange and thick grey hubs draw the eye first.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13672794.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13672794.webp",
+ "img": "cc-by"
+}

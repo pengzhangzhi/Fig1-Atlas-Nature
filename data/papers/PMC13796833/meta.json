@@ -1,0 +1,48 @@
+{
+ "id": "PMC13796833",
+ "pmcid": "PMC13796833",
+ "doi": "10.1038/s41467-026-78978-9",
+ "pmid": 43078841,
+ "title": "Increasing dengue outbreaks in temperate Brazil are associated with Aedes aegypti invasion and infestation levels",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Oct 27;17:11993. doi: 10.1038/s41467-026-78978-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-78978-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13796833/",
+ "caption": "A Reference map of Brazil with a zoomed-in view of the southern region, covering the three states from north to south: Paraná, Santa Catarina, and Rio Grande do Sul. Rio Grande do Sul, the southernmost state, is depicted with the subregions of the state (Brazilian Institute of Geography and Statistics, IBGE, 2020). Climate zones are depicted in green (tropical) and blue (temperate). B The upper panel depicts the incidence of dengue cases (per 100,000 inhabitants) in Rio Grande do Sul during the study period (2015–2023); the lower panel shows the incidence per municipality in the years 2015, 2019, 2021, and 2023. C Municipalities invaded by dengue virus (DENV; incidence ≥ 20 cases/100,000 inhabitants) in the years 2015, 2019, 2021, and 2023. Source data are provided as a Source Data file.",
+ "caption_title": "Historical spatiotemporal dengue epidemiology in Rio Grande do Sul.",
+ "abstract": "Dengue fever, caused by dengue virus (DENV), is one of the most significant mosquito-borne diseases globally, with increasing risk due to the expansion of Aedes vectors into subtropical and temperate zones. Brazil accounted for 70% of dengue cases reported worldwide in 2024, and the virus has recently become endemic in the southernmost state of Rio Grande do Sul. Here, we integrate entomological, epidemiological and environmental data and generate complementary genomic data to investigate DENV dynamics in Southern Brazil from 2015 to 2023. During this period, Aedes aegypti expanded across state municipalities, with a marked increase in dengue cases from 2020 onward. Nearly half of the municipalities surpassed the incidence threshold of ≥20 cases per 100,000 residents per year by 2023, indicating endemic transmission. Genomic analysis of 665 new DENV genomes is consistent with the local persistence of viral lineages across years, driving seasonal outbreaks. Moreover, Northwest and Metropolitan regions are identified as key hubs for viral spread within the Rio Grande do Sul state. These findings highlight the north-to-south expansion of dengue into temperate regions, emphasizing the urgent need for intensification of vector control and surveillance in newly endemic areas to mitigate dengue burden in a mostly naive human population.",
+ "n_figs": 8,
+ "quote": "Municipalities invaded by dengue virus (DENV; incidence ≥ 20 cases/100,000 inhabitants) in the years 2015, 2019, 2021, and 2023.",
+ "role": "clinical-motivation",
+ "role2": "background-primer",
+ "role_confidence": 0.6,
+ "claim": "A disease has spread geographically and surged in incidence across a previously low-burden region, with many more areas crossing the endemic threshold over time, which motivates studying its dynamics.",
+ "layout": "3 panels: large reference map left, time-series bars plus map series right, threshold maps below",
+ "tags": [
+  "dengue-epidemiology",
+  "spatiotemporal-spread",
+  "incidence-trend",
+  "endemic-threshold",
+  "regional-expansion"
+ ],
+ "panel_mix": [
+  "map",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "minimal"
+ ],
+ "description": "Panel A is a tall reference map of a three-state southern region, shaded by climate zone (green tropical in the far north, pale blue temperate elsewhere). The southernmost state is divided into labelled subregions (Northwest, Northeast, Center West, Center East, Metropolitan, Southwest, Southeast). It has latitude and longitude ticks, a compass rose and a small inset locating the region within the country. Panel B, top right, is a bar chart of annual incidence from 2015 to 2023, near zero until 2019 and peaking sharply in 2022. Below it, four choropleth maps of municipalities (2015, 2019, 2021, 2023) use a white-to-navy incidence scale, and the 2023 map is far darker than 2015. Panel C, along the bottom, shows four maps with municipalities above the incidence threshold filled in blue. The invaded area grows from a few northern clusters to most of the state's north and west.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13796833.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13796833.webp",
+ "img": "cc-by"
+}

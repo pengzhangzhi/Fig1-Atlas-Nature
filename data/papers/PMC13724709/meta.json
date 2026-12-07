@@ -1,0 +1,46 @@
+{
+ "id": "PMC13724709",
+ "pmcid": "PMC13724709",
+ "doi": "10.1038/s41467-026-78208-2",
+ "pmid": 42967929,
+ "title": "Reconfiguring interfacial hydrogen-bond networks to enhance anodic oxidation for efficient wastewater treatment",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Oct 5;17:11322. doi: 10.1038/s41467-026-78208-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-78208-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13724709/",
+ "caption": "a The processes of AO wastewater treatment technology. (IHP: Inner Helmholtz Plane, OHP: Outer Helmholtz Plane). b A summary of the limitations of the traditional AO system. c Fe3+ coupled AO system for efficient and sustainable wastewater treatment. AO, an electrochemical advanced oxidation process that employs high-oxygen-overpotential anodes to generate reactive species for the degradation and mineralization of organic pollutants.",
+ "caption_title": "Schematic illustration of anode oxidation (AO) wastewater treatment technology.",
+ "abstract": "Anodic oxidation is a pivotally electrochemical technology for wastewater treatment containing emerging contaminants such as isothiazolinone antimicrobials, but sluggish interfacial water-splitting kinetics for hydroxyl radical (•OH) formation and a limited oxidation range, constrain its industrial scalability. This study leverages Fe3+ to strengthen interfacial water hydrogen bond, accelerating •OH formation and high-valent iron production, thus enhancing oxidation kinetics and scope. [Fe(OH)(H2O)5]2+ enhances the hydrogen-bond (H-bond) population at the electrode surface—particularly 4-HB-H2O motifs increase from 21% to 37% and weakens O–H bonds, due to its strong hydration and polarization ability. This reconfigured interfacial water H-bond structure markedly enhances water dissociation, leading to a 7-fold increase in the •OH concentration. Ultimately, Fe3+-mediated precise tuning of the H-bond network of water molecules enables non-selective degradation of diverse emerging contaminants, delivering stable long-term flow operation of 500 hours with ~95% removal efficiency maintained for contaminant. The system achieves a 44.3% cost reduction relative to conventional boron-doped diamond electrodes, establishing a convenient approach for industrial-scale electrochemical water treatment.",
+ "n_figs": 6,
+ "quote": "A summary of the limitations of the traditional AO system. c Fe3+ coupled AO system for efficient and sustainable wastewater treatment.",
+ "role": "gap-framing",
+ "role2": "concept-schematic",
+ "role_confidence": 0.62,
+ "claim": "Conventional electrochemical treatment is limited by poor radical yield, slow kinetics and narrow oxidation range; adding a cation that restructures interfacial water removes these limits.",
+ "layout": "3 panels: wide system overview on top, conventional-vs-this-work comparison below, linked by arrows",
+ "tags": [
+  "anodic-oxidation",
+  "wastewater-treatment",
+  "cation-effect",
+  "prior-vs-this-work",
+  "hydroxyl-radical-generation"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Three schematic panels with no data plots. Panel a, across the top, shows the treatment system: a sun and solar panels feed a power supply wired to a 3D tank with two electrodes. A zoomed callout shows the double-layer regions (IHP, OHP, diffusion layer), with H2O converting to •OH at the electrode and pollutants diffusing in. Panel b, bottom left, shows 'Typical anodic •OH generation': an anode with scattered water molecules, 'Less diffusion' and 'Serious waste' arrows, and a blue box listing the limitations (low utilization, slow kinetics, narrow range). Panel c, bottom right, is titled 'Cation effect (This work)'. It shows Fe(III) ions surrounded by ordered water shells, with 'More diffusion', 'Increase oxidation range' and 'Minor waste', and a red box listing the improvements. Blue is used for the problems and red for the remedy. The eye goes first to the sun and tank, then down to the blue-versus-red contrast.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13724709.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13724709.webp",
+ "img": "cc-by"
+}

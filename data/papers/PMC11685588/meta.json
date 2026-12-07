@@ -1,0 +1,48 @@
+{
+ "id": "PMC11685588",
+ "pmcid": "PMC11685588",
+ "doi": "10.1038/s41467-024-54367-y",
+ "pmid": 39737892,
+ "title": "Brainstem BDNF neurons are downstream of GFRAL/GLP1R signalling",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Dec 30;15:10749. doi: 10.1038/s41467-024-54367-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-54367-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11685588/",
+ "caption": "a Schematic illustrating the cross between a GfralCre and a Cre-dependent channel rhodopsin-eYFP mouse. b Dual-fluorescence labelling for GFRAL (magenta) with eYFP (green) in GfralCre:ChR2-eYFP mice. Note that the GFRAL antibody has been validated as staining is not present in null Gfral-/- mice. The percentage co-localisation GFP+ve/GFRAL+ve neurons (black squares) and GFRAL+ve/GFP+ve neurons (red squares) in the AP and NTS of GfralCre:ChR2-eYFP mice is presented on the right (male and female 12-weeks old; n = 6). c Dual-fluorescence labelling showing FOS expression (magenta) with eYFP (green) in the AP and NTS of GfralCre:ChR2-eYFP mice following GDF15 (4 nmol kg–1, SC). White arrows in higher magnification insets indicate co-labelled cells. The percentage of activated GfralCre:ChR2-eYFP neurons and of FOS+ve/GFRAL+ve neurons is presented on the right (vehicle black squares, n = 5; red squares, n = 7; ****p < 0.0001, two-way ANOVA followed by Sidak’s multiple comparisons test). d Dual-fluorescence labelling showing GDF15-induced FOS expression (magenta) in a group of non-identified GFRAL-ve neurons, in the medial NTS or elPBN of GfralCre:ChR2-eYFP mice (eYFP in green; vehicle n = 5, GDF15 n = 7). AP (area postrema), CC (central canal), DMX (dorsal motor nucleus of the tenth cranial nerve, vagus), elPBN (exterolateral parabrachial nucleus), NTS (nucleus of the tractus solitarius), scp (superior cerebellar peduncle). All data presented as mean ± SEM. Scale bars indicate 100 μm. Source data are provided as a Source Data file.",
+ "caption_title": "GFRAL neurons and their connections are confined to the brainstem.",
+ "abstract": "Growth differentiation factor 15, GDF15, and glucagon-like peptide-1 (GLP-1) analogues act through brainstem neurons that co-localise their receptors, GDNF-family receptor α-like (GFRAL) and GLP1R, to reduce food intake and body weight. However, their use as clinical treatments is partially hampered since both can also induce sickness-like behaviours, including aversion, that are mediated through a well-characterised pathway via the exterolateral parabrachial nucleus. Here, in mice, we describe a separate pathway downstream of GFRAL/GLP1R neurons that involves a distinct population of brain-derived neurotrophic factor (BDNF) cells in the medial nucleus of the tractus solitarius. Thus, BDNFmNTS neurons are required for the weight-reducing actions of both GDF15 and the GLP1RA, Exendin-4. Moreover, acute activation of BDNFmNTS neurons is sufficient to reduce food intake and drive fatty acid oxidation and might provide a route for longer-term weight loss.",
+ "n_figs": 7,
+ "quote": "GFRAL neurons and their connections are confined to the brainstem.",
+ "role": "system-qualification",
+ "role2": null,
+ "role_confidence": 0.82,
+ "claim": "A genetic driver line is shown to label the intended cell population specifically and to respond to the relevant stimulus, so later manipulations can be trusted.",
+ "layout": "4 lettered panels stacked vertically: breeding schematic, then micrographs with adjacent bar plots, then paired micrograph comparisons",
+ "tags": [
+  "reporter-mouse-validation",
+  "cell-type-specificity",
+  "stimulus-induced-activation",
+  "brainstem-neurons",
+  "model-characterization"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Panel a is a breeding schematic. A mouse carrying a receptor-driven Cre is crossed with a Cre-dependent channelrhodopsin-eYFP reporter mouse. Gene constructs are drawn as coloured boxes, with LoxP sites and a stop cassette, and the offspring construct appears below. Panel b is a green and magenta fluorescence micrograph of the area postrema and NTS, with anatomical outlines, a boxed inset and a bar chart of percentage overlap between the two markers. Panel c shows vehicle versus GDF15 sections stained for FOS, with arrows marking co-labelled cells. Two paired bar plots on the right show the percentage of reporter cells that are activated. Panel d shows vehicle and GDF15 sections of the NTS and the parabrachial nucleus, with FOS-positive cells in magenta. The eye goes first to the bright green and magenta micrographs.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11685588.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11685588.webp",
+ "img": "cc-by"
+}

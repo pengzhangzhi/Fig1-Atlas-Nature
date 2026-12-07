@@ -1,0 +1,47 @@
+{
+ "id": "PMC12624060",
+ "pmcid": "PMC12624060",
+ "doi": "10.1038/s41467-025-65078-3",
+ "pmid": 41249155,
+ "title": "Structures of human organellar SPFH protein complexes",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Nov 17;16:10064. doi: 10.1038/s41467-025-65078-3",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-65078-3",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12624060/",
+ "caption": "a Cryo-EM map of the Erlin1/2 complex, with alternating Erlin1 and Erlin2 subunits colored pink and blue, respectively, viewed from the ER lumen (“top”, left) and from the ER membrane (right). b Side view of the cryo-EM map (left) and model of the Erlin1/2 complex superposed in a low-pass filtered map showing the detergent micelle (right) as a proxy for the ER membrane (dashed lines). The dimensions of the complex and placement of Erlin1/2 domains are indicated.",
+ "caption_title": "Cryo-EM structure of the Erlin1/2 complex.",
+ "abstract": "Stomatin, Prohibitin, Flotillin, and HflK/C (SPFH) family proteins are found in all kingdoms of life and in multiple eukaryotic organelles. SPFH proteins assemble into homo- or hetero-oligomeric rings that form domed structures. Most SPFH assemblies also abut a cellular membrane, where they are implicated in diverse functions ranging from membrane organization to protein quality control. However, the precise architectures of different SPFH complexes remain unclear. Here, we report single-particle cryo-EM structures of the endoplasmic reticulum (ER)-resident Erlin1/2 complex and the mitochondrial prohibitin (PHB1/2) complex, revealing assemblies of 13 heterodimers of Erlin1 and Erlin2 and 11 heterodimers of PHB1 and PHB2, respectively. We also describe key interactions underlying the architecture of each complex and conformational heterogeneity of the PHB1/2 complex. Our findings elucidate the distinct stoichiometries and properties of human organellar SPFH complexes and highlight common principles of SPFH complex organization.",
+ "n_figs": 7,
+ "quote": "Side view of the cryo-EM map (left) and model of the Erlin1/2 complex superposed in a low-pass filtered map",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.6,
+ "claim": "A newly resolved high-resolution structure shows a ring-shaped multi-subunit assembly forms a domed cage anchored at a membrane, with defined subunit count and dimensions.",
+ "layout": "2 panels: top and bottom views above, side views below, linked by rotation arrows",
+ "tags": [
+  "cryo-em-structure",
+  "oligomeric-ring-assembly",
+  "domed-cage-architecture",
+  "membrane-complex",
+  "subunit-stoichiometry"
+ ],
+ "panel_mix": [
+  "molecular structure"
+ ],
+ "style": [
+  "colorful",
+  "data-dense",
+  "3d-render"
+ ],
+ "description": "Two lettered panels of rendered cryo-EM density maps, with two alternating subunit types coloured pink and blue. Panel a shows the ring viewed from the lumenal top on the left and from the membrane side on the right. Rotation arrows (180°, 90°) link the views, and the right-hand ring has its 13 subunit pairs numbered with purple arcs. Panel b shows the side view of the dome on the left, with a bell shape marked by dimensions of 115 Å, 210 Å and 165 Å. On the right the same dome is shown as an atomic model inside a translucent low-pass-filtered map. A grey detergent micelle sits at the membrane line, and dashed lines mark ER versus cytosol. Colour-coded labels mark the domain layers (SPFH1, SPFH2, CC1, CC2+CT). The eye goes first to the large pink-and-blue top-view ring.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12624060.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12624060.webp",
+ "img": "cc-by"
+}

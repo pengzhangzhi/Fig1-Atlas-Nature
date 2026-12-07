@@ -1,0 +1,47 @@
+{
+ "id": "PMC10997774",
+ "pmcid": "PMC10997774",
+ "doi": "10.1038/s41467-024-47415-0",
+ "pmid": 38580640,
+ "title": "Activating reversible carbonate reactions in Nasicon solid electrolyte-based Na-air battery via in-situ formed catholyte",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Apr 5;15:2952. doi: 10.1038/s41467-024-47415-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-47415-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10997774/",
+ "caption": "a Schematic diagram of the Nasicon SE-based Na-air cell with carbon-free air-electrode and the duplex solid electrolyte. Microstructures of the SE-based Na-air cell: (b) cross-sectional and (c) top view of the air-electrode. Optical images of (d) air-electrode and (e) anode side of the cell.",
+ "caption_title": "Configuration of the Nasicon SE-based Na-air cell by using a duplex structure with a dense/porous Nasicon solid electrolyte.",
+ "abstract": "Out of practicality, ambient air rather than oxygen is preferred as a fuel in electrochemical systems, but CO2 and H2O present in air cause severe irreversible reactions, such as the formation of carbonates and hydroxides, which typically degrades performance. Herein, we report on a Na-air battery enabled by a reversible carbonate reaction (Na2CO3·xH2O, x = 0 or 1) in Nasicon solid electrolyte (Na3Zr2Si2PO12) that delivers a much higher discharge potential of 3.4 V than other metal-air batteries resulting in high energy density and achieves > 86 % energy efficiency at 0.1 mA cm−2 over 100 cycles. This cell design takes advantage of moisture in ambient air to form an in-situ catholyte via the deliquescent property of NaOH. As a result, not only reversible electrochemical reaction of Na2CO3·xH2O is activated but also its kinetics is facilitated. Our results demonstrate the reversible use of free ambient air as a fuel, enabled by the reversible electrochemical reaction of carbonates with a solid electrolyte.",
+ "n_figs": 4,
+ "quote": "Schematic diagram of the Nasicon SE-based Na-air cell with carbon-free air-electrode and the duplex solid electrolyte.",
+ "role": "tool-validation",
+ "role2": "concept-schematic",
+ "role_confidence": 0.5,
+ "claim": "A layered device design is laid out in a schematic, then confirmed by micrographs and photos of the fabricated build.",
+ "layout": "5 panels: schematic left, two micrographs middle, two photos right",
+ "tags": [
+  "device-architecture",
+  "layered-cell-design",
+  "fabrication-confirmation",
+  "microstructure-imaging",
+  "solid-state-battery"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo"
+ ],
+ "style": [
+  "colorful",
+  "photo-real"
+ ],
+ "description": "Panel a, on the left, is a 3D exploded-style schematic of a layered cell. Colored slabs are stacked and numbered 1–5: dense electrolyte, porous electrolyte with nanoparticles, porous metal, a thin buffer layer and a metal anode. Black arrows labelled O2, H2O and CO2 enter the top from 'Ambient Air'. A bracket marks the 'Air electrode' and another marks the 'Duplex structure'. A circuit loop with a load symbol connects the two sides. To the right, panels b and c are grayscale electron micrographs, a cross-section ('Side view') and a surface ('Top view'), with scale bars and layer labels. Panels d and e are photos of the real electrode disc and the buffer-coated side, held in tweezers. Black lines link a boxed region of d to b and c.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10997774.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10997774.webp",
+ "img": "cc-by"
+}

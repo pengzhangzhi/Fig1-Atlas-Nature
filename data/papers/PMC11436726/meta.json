@@ -1,0 +1,49 @@
+{
+ "id": "PMC11436726",
+ "pmcid": "PMC11436726",
+ "doi": "10.1038/s41467-024-52484-2",
+ "pmid": 39333491,
+ "title": "Creating a bacterium that forms eukaryotic nucleosome core particles",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Sep 27;15:8283. doi: 10.1038/s41467-024-52484-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-52484-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11436726/",
+ "caption": "A schematic of the polycistronic construct for expression of Xenopus histones in E. coli. In (a, b, e, and f), “tag-H2A” is a histone H2A construct with an N-terminal S-tag and a hexahistidine (6 × His) tag, while “tag-H4” is a histone H4 construct with a C-terminal 6 × His tag. b Expression of Xenopus histones in E. coli Rosetta(DE3) grown at 37 °C, induced with (+) or without (−) 400 μM IPTG. T, total lysate; S, supernatant; P, pellet; M, protein standards. tag-H2A, 18.15 kDa; H2B, 13.64 kDa; H3, 15.07 kDa; tag-H4, 13.31 kDa. The figure is representative of three independent experiments. c A schematic of in situ micrococcal nuclease digestion assay for E. coli cells (ecMNase assay). d DNA fragmentation profiles of two E. coli strains grown at 37 °C, induced with 400 μM IPTG, using ecMNase assay. Arrows mark mono-, di- and tri-nucleosome bands. M, DNA standards. In (b) and (d), Ec-r-pET29a represents the control strain with pET29a, while Ec-r-pXen represents the nucleosome-forming strain. The figure is representative of three independent experiments. e Elution diagram of the nucleosome complexes from the size exclusion chromatography monitored by UV (280 nM) absorption (top), and SDS-PAGE analysis of fractions 27–46 (bottom). The 8–15 mL elution peak corresponds to these fractions. The figure is representative of three independent experiments. f A schematic of two polycistronic constructs for expression of Xenopus histones with H3 either deleted (pET-Xen-H3del) or truncated between amino acid residues 101–132 (pET-Xen-H3Δ). g Expression of Xenopus histones in E. coli strains Ec-r-pXen-H3del and Ec-r-pXen-H3Δ containing pET-Xen-H3del and pET-Xen-H3Δ, grown at 37 °C, induced with (+) or without (−) 400 μM IPTG, respectively. H3Δ, 11.55 kDa. The figure is representative of three independent experiments. h DNA fragmentation profiles of strains Ec-r-pXen-H3del and Ec-r-pXen-H3Δ using ecMNase assay. i AFM images of nucleosome complexes (bead-like structure) in Xenopus (left) and Ec-r-pXen (right), but not in Ec-r-pET29a (middle). The height profiles were provided in Supplementary Fig. 1e. Arrows indicate the nucleosome core. Bar length = 100 nm. The figure is representative of two independent experiments. Source data are provided as a Source Data file.",
+ "caption_title": "In vivo assembly and detection of eukaryotic nucleosome core in E. coli.",
+ "abstract": "The nucleosome is one of the hallmarks of eukaryotes, a dynamic platform that supports many critical functions in eukaryotic cells. Here, we engineer the in vivo assembly of the nucleosome core in the model bacterium Escherichia coli. We show that bacterial chromosome DNA and eukaryotic histones can assemble in vivo to form nucleosome complexes with many features resembling those found in eukaryotes. The formation of nucleosomes in E. coli was visualized with atomic force microscopy and using tripartite split green fluorescent protein. Under a condition that moderate histones expression was induced at 1 µM IPTG, the nucleosome-forming bacterium is viable and has sustained growth for at least 110 divisions in longer-term growth experiments. It exhibits stable nucleosome formation, a consistent transcriptome across passages, and reduced growth fitness under stress conditions. In particular, the nucleosome arrays in E. coli genic regions have profiles resembling those in eukaryotic cells. The observed compatibility between the eukaryotic nucleosome and the bacterial chromosome machinery may reflect a prerequisite for bacteria-archaea union, providing insight into eukaryogenesis and the origin of the nucleosome.",
+ "n_figs": 6,
+ "quote": "A schematic of in situ micrococcal nuclease digestion assay for E. coli cells (ecMNase assay).",
+ "role": "headline-result",
+ "role2": "tool-validation",
+ "role_confidence": 0.6,
+ "claim": "A foreign complex can be assembled in a host organism, shown by gel, fragmentation-ladder, chromatography and microscopy evidence that disappears when a key component is removed or truncated.",
+ "layout": "9 panels (a–i), construct schematics and assay cartoon interleaved with gels, read top-to-bottom",
+ "tags": [
+  "heterologous-assembly",
+  "synthetic-biology",
+  "nucleosome-in-bacteria",
+  "nuclease-digestion-assay",
+  "deletion-control"
+ ],
+ "panel_mix": [
+  "gel/blot",
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Nine lettered panels. Panel a is a plasmid map with a polycistronic gene cassette drawn above it in coloured arrows. Panel b is a protein gel comparing control and histone-expressing strains with and without inducer. Red arrows point to the four histone bands, labelled with coloured boxes. Panel c is a cartoon workflow: a bacterial cell becomes a protoblast, then chromatin is nuclease-digested, DNA is purified, and the fragments are run on a gel. Panel d shows two time-course DNA gels. Only the histone strain shows a ladder, and red arrows mark mono-, di- and tri-nucleosome bands. Panel e shows a chromatography trace above a fraction gel. Panel f is a second plasmid map with H3-deleted and H3-truncated constructs. Panel g shows protein gels for those constructs. Panel h shows digestion gels with no ladder. Panel i has three atomic force microscopy images with bead-on-string structures marked by arrows.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11436726.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11436726.webp",
+ "img": "cc-by"
+}

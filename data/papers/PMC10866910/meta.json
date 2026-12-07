@@ -1,0 +1,48 @@
+{
+ "id": "PMC10866910",
+ "pmcid": "PMC10866910",
+ "doi": "10.1038/s41467-024-45714-0",
+ "pmid": 38355607,
+ "title": "Gene-expression-based T-Cell-to-Stroma Enrichment (TSE) score predicts response to immune checkpoint inhibitors in urothelial cancer",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Feb 14;15:1349. doi: 10.1038/s41467-024-45714-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-45714-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10866910/",
+ "caption": "a Flowchart of patient inclusion. Patients with advanced or metastatic urothelial cancer who were scheduled for systemic palliative treatment were selected from the prospective Center for Personalized Cancer Treatment (CPCT-02) patient cohort (n = 288). Patients were excluded if no tumor biopsy was obtained, the biopsy was non-evaluable (tumor cell percentage <20%), or in case patients were not treated with pembrolizumab monotherapy after biopsy. As a result, 70 patients were included for analysis. Whole-genome DNA sequencing (WGS) data were available for all 70 patients. Matched RNA-sequencing data were available for 41 of these patients, and tissues for immunofluorescence stainings were available for 20 of these patients. b Overview of the number of biopsies per metastatic site included in this study. Primary tumor samples were obtained from patients with locally advanced disease with synchronous distant metastases that were not safely accessible for a biopsy. *Other biopsy sites include adrenal gland (n = 2), peritoneum (n = 2), and local recurrence of the primary tumor (n = 1). Created with BioRender.com.",
+ "caption_title": "Study design and biopsy sites of patients with metastatic urothelial cancer treated with pembrolizumab.",
+ "abstract": "Immune checkpoint inhibitors (ICI) improve overall survival in patients with metastatic urothelial cancer (mUC), but therapeutic success at the individual patient level varies significantly. Here we identify predictive markers of response, based on whole-genome DNA (n = 70) and RNA-sequencing (n = 41) of fresh metastatic biopsy samples, collected prior to treatment with pembrolizumab. We find that PD-L1 combined positivity score does not, whereas tumor mutational burden and APOBEC mutagenesis modestly predict response. In contrast, T cell-to-stroma enrichment (TSE) score, computed from gene expression signature data to capture the relative abundance of T cells and stromal cells, predicts response to immunotherapy with high accuracy. Patients with a positive and negative TSE score show progression free survival rates at 6 months of 67 and 0%, respectively. The abundance of T cells and stromal cells, as reflected by the TSE score is confirmed by immunofluorescence in tumor tissue, and its good performance in two independent ICI-treated cohorts of patients with mUC (IMvigor210) and muscle-invasive UC (ABACUS) validate the predictive power of the TSE score. In conclusion, the TSE score represents a clinically applicable metric that potentially supports the prospective selection of patients with mUC for ICI treatment.",
+ "n_figs": 7,
+ "quote": "Flowchart of patient inclusion. Patients with advanced or metastatic urothelial cancer who were scheduled for systemic palliative treatment were selected",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.95,
+ "claim": "Of a large screened clinical cohort, a small subset met inclusion criteria and had multi-omic data, with samples drawn from varied body sites.",
+ "layout": "2 panels: left vertical attrition flowchart, right body diagram with labelled sampling sites",
+ "tags": [
+  "patient-inclusion-flowchart",
+  "biopsy-site-distribution",
+  "cohort-attrition",
+  "multi-omic-profiling",
+  "treatment-response-prediction"
+ ],
+ "panel_mix": [
+  "flow/consort diagram",
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "minimal",
+  "colorful"
+ ],
+ "description": "Two panels. Panel a is a top-to-bottom flowchart headed 'CPCT-02 biopsy protocol'. It starts with 288 included patients and moves through boxes for biopsy obtained (256), successful biopsy (184) and pembrolizumab monotherapy (70). Red-shaded side boxes with left-pointing arrows show exclusions: no biopsy (32), non-evaluable biopsy (72) and other or no treatment (114). Three green boxes at the bottom show the data types and their sample sizes: whole-genome DNA sequencing (70), RNA sequencing (41) and immunofluorescence staining (20). Panel b is a pale human body outline with organs drawn in. Arrows point from dots on the organs to labels with counts: lymph node 31, liver 14, soft tissue 10, lung 3, bone 2, primary tumor 5 and other 5. The red and green colour coding and the narrowing funnel draw the eye first.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10866910.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10866910.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "PMC10587167",
+ "pmcid": "PMC10587167",
+ "doi": "10.1038/s41467-023-42432-x",
+ "pmid": 37857661,
+ "title": "Obesity dysregulates the pulmonary antiviral immune response",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Oct 19;14:6607. doi: 10.1038/s41467-023-42432-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-42432-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10587167/",
+ "caption": "Subjects were recruited as part of a case control study. Total subject numbers screened in each group and subjects excluded are shown.",
+ "caption_title": "Schematic diagram showing recruitment into the study.",
+ "abstract": "Obesity is a well-recognized risk factor for severe influenza infections but the mechanisms underlying susceptibility are poorly understood. Here, we identify that obese individuals have deficient pulmonary antiviral immune responses in bronchoalveolar lavage cells but not in bronchial epithelial cells or peripheral blood dendritic cells. We show that the obese human airway metabolome is perturbed with associated increases in the airway concentrations of the adipokine leptin which correlated negatively with the magnitude of ex vivo antiviral responses. Exogenous pulmonary leptin administration in mice directly impaired antiviral type I interferon responses in vivo and ex vivo in cultured airway macrophages. Obese individuals hospitalised with influenza showed dysregulated upper airway immune responses. These studies provide insight into mechanisms driving propensity to severe influenza infections in obesity and raise the potential for development of leptin manipulation or interferon administration as novel strategies for conferring protection from severe infections in obese higher risk individuals.",
+ "n_figs": 6,
+ "quote": "Total subject numbers screened in each group and subjects excluded are shown.",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.97,
+ "claim": "Two matched groups were screened, filtered by explicit exclusion criteria, and narrowed to equal analysed cohorts, so comparisons rest on a controlled sample.",
+ "layout": "Single flow diagram, two parallel columns, top-to-bottom, side exclusion boxes branching off vertical arrows",
+ "tags": [
+  "case-control-recruitment",
+  "consort-flow-diagram",
+  "participant-exclusion-criteria",
+  "matched-cohort-design",
+  "study-design-overview"
+ ],
+ "panel_mix": [
+  "flow/consort diagram"
+ ],
+ "style": [
+  "minimal",
+  "text-heavy"
+ ],
+ "description": "A single black-and-white flow diagram with two parallel vertical columns, one for controls and one for the exposed (obese) group. Each column starts with a boxed header and its screened count (n=21 each). A vertical arrow runs down each column. Boxed lists of exclusion reasons with counts branch off to the left (controls, n=6) and right (obese, n=16). Below those, boxes show the numbers proceeding to the procedure (15 and 16). A second, smaller exclusion box (n=1) leads to the final boxes, which show 15 analysed in each group. There is no colour. The eye goes first to the bold headers at the top, then follows the arrows down to the matched final counts.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10587167.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10587167.webp",
+ "img": "cc-by"
+}

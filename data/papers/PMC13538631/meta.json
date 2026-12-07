@@ -1,0 +1,46 @@
+{
+ "id": "PMC13538631",
+ "pmcid": "PMC13538631",
+ "doi": "10.1038/s41467-026-76102-5",
+ "pmid": 42686686,
+ "title": "The inherent capacity of neurons to learn order relations and support abstract reasoning",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Aug 5;17:9436. doi: 10.1038/s41467-026-76102-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-76102-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13538631/",
+ "caption": "A The underlying online learning framework: Weights are updated whenever the model produces through its rank estimates r(a) and r(b) predictions about the order between two items a and b that turn out to be wrong. B Proposed architecture for learning rank estimates (summation code) in area LIP: High-D representations of items are projected through synapses with weights w onto a population of neurons that has an ~1-D dynamics. C Scheme for 1-D dynamics of firing rates in a network: Activity states of the network drawn to a 1-D attractor a suggested by ref. 2 (compare with their Fig. 2).",
+ "caption_title": "Architecture of our model.",
+ "abstract": "Brains extract relations between objects and concepts and integrate them into cognitive maps for decision-making. But it remains unclear how they achieve that. Here we present a rigorous theory showing that single neurons can already learn to extract ranks of items in a linear order with a simple local rule for synaptic plasticity. The resulting model explains human brain data on the emergence of cognitive maps from linear orders, accounts for the terminal item effect in transitive inference, and enables rapid reconfiguration of internal representations when new evidence appears. We also present a theoretical explanation for the surprising fact that 2D projections of neural representations of linear orders in the brain are curved rather than linear. Since the model requires only local synaptic plasticity in shallow networks, it is suited for relational learning and fast inference on low-energy edge devices. We demonstrate this on the neuromorphic chip Loihi 2.",
+ "n_figs": 10,
+ "quote": "Weights are updated whenever the model produces through its rank estimates r(a) and r(b) predictions about the order",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.88,
+ "claim": "A simple learning loop that updates one set of synaptic weights only on prediction errors can produce scalar ranks from high-dimensional item codes in a network with low-dimensional dynamics.",
+ "layout": "3 panels: wide flow diagram on top, network sketch and 3D manifold below",
+ "tags": [
+  "online-error-driven-learning",
+  "single-layer-architecture",
+  "rank-estimation",
+  "low-dimensional-attractor",
+  "concept-schematic"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "minimal",
+  "colorful"
+ ],
+ "description": "Three schematic panels, with no data plots. Panel A, across the top, is a box-and-arrow loop. A green box labelled 'neural code for items a, b' sends a pink arrow labelled 'weights w' to a pink box labelled 'area LIP (1D dynamics)'. A black arrow carries the scalar rank estimates wa and wb to a rounded 'disagreement' node. A 'ground truth' arrow also feeds that node, and a dotted blue 'learning signal' arrow returns to the weights. Panel B, bottom left, shows a column of green input units connected by pink arrows to a dashed ellipse of red neurons. The output is labelled 'Wa_i, rate vector with dominant 1D dynamics'. Panel C, bottom right, shows a blue curved sheet in r1-r2-r3 axes, which depicts a 1-D attractor. Colour separates inputs (green) from the target population (pink/red).",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13538631.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13538631.webp",
+ "img": "cc-by"
+}

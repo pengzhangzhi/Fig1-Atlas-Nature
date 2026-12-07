@@ -1,0 +1,47 @@
+{
+ "id": "PMC11217282",
+ "pmcid": "PMC11217282",
+ "doi": "10.1038/s41467-024-49857-y",
+ "pmid": 38951529,
+ "title": "Role of atmospheric rivers in shaping long term Arctic moisture variability",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jun 29;15:5505. doi: 10.1038/s41467-024-49857-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-49857-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11217282/",
+ "caption": "a–d Linear trends of June–July–August (JJA) AR frequency (days/month/decade) (a), lower to middle tropospheric (surface to 500 hPa average) specific humidity (g/kg/decade) (b), 200 hPa geopotential height (Z200, shaded) (m/decade) and 200 hPa winds (200hPa_Wind, vectors) (m/s/decade) (c), and tropospheric (surface to 200 hPa average) air temperature (K/decade) (d) in the Arctic from 1979 to 2019. e, f Spatial pattern of the leading Maximum Covariance Analysis (MCA) mode of detrended summer Z200 (e, in m) and AR frequency (f, in days/month) over the period. g Standardized time series of the leading MCA mode of summer Z200 (orange line) and AR frequency (blue line). Black dots in (a–d) denote statistically significant trends at the 95% confidence level. The scale for the wind trend is shown at the bottom-right corner of (c). Wind anomalies (vectors, m/s) at 200 hPa in (f) are obtained by linear regression of anomalous JJA winds at 200 hPa against the standardized time series of the Z200 pattern in the leading MCA mode. The scale for wind anomalies is shown at the bottom-right corner of (f). “SCF” in (g) indicates the squared covariance fraction of the leading MCA mode. “r” in (g) indicates the correlation coefficient between the time series of Z200 and AR frequency patterns in the leading MCA mode.",
+ "caption_title": "Relationships between summer atmospheric rivers (ARs) and atmospheric variables.",
+ "abstract": "Atmospheric rivers (ARs) reaching high-latitudes in summer contribute to the majority of climatological poleward water vapor transport into the Arctic. This transport has exhibited long term changes over the past decades, which cannot be entirely explained by anthropogenic forcing according to ensemble model responses. Here, through observational analyses and model experiments in which winds are adjusted to match observations, we demonstrate that low-frequency, large-scale circulation changes in the Arctic play a decisive role in regulating AR activity and thus inducing the recent upsurge of this activity in the region. It is estimated that the trend in summertime AR activity may contribute to 36% of the increasing trend of atmospheric summer moisture over the entire Arctic since 1979 and account for over half of the humidity trends in certain areas experiencing significant recent warming, such as western Greenland, northern Europe, and eastern Siberia. This indicates that AR activity, mostly driven by strong synoptic weather systems often regarded as stochastic, may serve as a vital mechanism in regulating long term moisture variability in the Arctic.",
+ "n_figs": 5,
+ "quote": "Linear trends of June–July–August (JJA) AR frequency (days/month/decade) (a), lower to middle tropospheric (surface to 500 hPa average) specific humidity",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "Observed regional trends in a transport phenomenon coincide with trends in large-scale circulation, humidity and temperature, and a covariance mode links circulation to the phenomenon.",
+ "layout": "7 panels: 2x3 polar maps, then wide time-series panel beneath, left-to-right",
+ "tags": [
+  "atmospheric-rivers",
+  "arctic-moisture-trends",
+  "circulation-driven-variability",
+  "covariance-analysis",
+  "observed-trend-maps"
+ ],
+ "panel_mix": [
+  "map",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Six circular polar-projection maps in two rows of three show the Arctic with coastlines. The top row has linear trends in atmospheric river frequency (a), humidity (b), and 200 hPa geopotential height with purple wind vectors (c). The second row has temperature trends (d), the leading covariance-mode pattern for 200 hPa height (e), and the matching pattern for river frequency with regressed winds (f). Warm brown-orange shading marks increases and green-teal marks decreases. Black stippling marks significant trends. Each map has its own colour bar, and the wind panels have scale arrows. A wide line plot (g) spans the bottom and shows two standardized time series, orange for height and blue for river frequency, that track each other closely from 1979 to 2019. Its title text gives the covariance fraction and correlation. The eye goes first to the brown hotspots over western Greenland, northern Europe and eastern Siberia, which repeat across panels.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11217282.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11217282.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PMC10582010",
+ "pmcid": "PMC10582010",
+ "doi": "10.1038/s41467-023-41693-w",
+ "pmid": 37848442,
+ "title": "Soundscapes and deep learning enable tracking biodiversity recovery in tropical forests",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Oct 17;14:6191. doi: 10.1038/s41467-023-41693-w",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-41693-w",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582010/",
+ "caption": "The map was created in QGIS using the ESRI “Satellite” basemap (Scale Not Given, January 23rd 2023, https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}) and the “Stamen Terrain Background” and “Stamen Terrain Lines” basemaps (Scale Not Given, January 23rd 2023, https://maps.stamen.com/.",
+ "caption_title": "Map of the study area, the sampling locations and sampling devices to test soundscapes and metabarcoding for monitoring of restoration success in tropical forests; top left sound recorder, top right light trap.",
+ "abstract": "Tropical forest recovery is fundamental to addressing the intertwined climate and biodiversity loss crises. While regenerating trees sequester carbon relatively quickly, the pace of biodiversity recovery remains contentious. Here, we use bioacoustics and metabarcoding to measure forest recovery post-agriculture in a global biodiversity hotspot in Ecuador. We show that the community composition, and not species richness, of vocalizing vertebrates identified by experts reflects the restoration gradient. Two automated measures – an acoustic index model and a bird community composition derived from an independently developed Convolutional Neural Network - correlated well with restoration (adj-R² = 0.62 and 0.69, respectively). Importantly, both measures reflected composition of non-vocalizing nocturnal insects identified via metabarcoding. We show that such automated monitoring tools, based on new technologies, can effectively monitor the success of forest recovery, using robust and reproducible data.",
+ "n_figs": 4,
+ "quote": "Map of the study area, the sampling locations and sampling devices to test soundscapes and metabarcoding for monitoring",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "Data were collected with identical devices at many plots spread across a land-use gradient in one region.",
+ "layout": "3 panels: two field photos on top, large satellite map with inset below",
+ "tags": [
+  "sampling-map",
+  "space-for-time-substitution",
+  "passive-monitoring-devices",
+  "land-use-gradient",
+  "standardized-protocol"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "map"
+ ],
+ "style": [
+  "photo-real",
+  "colorful"
+ ],
+ "description": "The top row has two field photographs. On the left, a white weatherproof acoustic recorder is strapped to a mossy tree trunk. On the right, a funnel-style light trap with a clear rain cover and a blue collection sleeve sits on the forest floor. Below, a wide satellite map of a forested landscape fills the frame. A small inset locates the study site with a red star on the western coast of South America, between Colombia and Peru. Numbered coloured markers on the map show the plots. Marker shapes and colours distinguish six habitat or recovery classes: cacao, regenerating cacao I and II, pasture, regenerating pasture I and II, and old-growth forest. A legend sits at lower left, with a north arrow and a 2 km scale bar at lower right. The eye goes first to the equipment photos, then to the scattered markers on the map.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10582010.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10582010.webp",
+ "img": "cc-by"
+}

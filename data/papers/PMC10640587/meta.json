@@ -1,0 +1,49 @@
+{
+ "id": "PMC10640587",
+ "pmcid": "PMC10640587",
+ "doi": "10.1038/s41467-023-43027-2",
+ "pmid": 37952051,
+ "title": "SARS-CoV-2 hijacks a cell damage response, which induces transcription of a more efficient Spike S-acyltransferase",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Nov 11;14:7302. doi: 10.1038/s41467-023-43027-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-43027-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10640587/",
+ "caption": "a Acyl-PEG exchange, Vero E6, infected MOI = 0.1, 24 h or Spike-transfected. Western blot (WB) of cell extract (Inpt), PEG-tagged protein ( + PEG), and control (−) after hydroxylamine treatment. Spike (full length -SFL and cleaved S2) or control Climp-63. b WB of ZDHHC20, nucleocapsid (N) and GAPDH (control) of Vero E6, uninfected (U) or infected as in (a). Short (42 KDa, S) and Long (49 KDa, L) ZDHHC20 are indicated. c Same as (b) through time. d Quantification of ZDHHC20 band shifts. Results are mean ± SEM, and each dot represents one independent experiment of n = 4 (U and 24 h) and n = 3 (2, 4, 8 h). P values comparing to Uninfected were obtained by two-way ANOVA, Dunnet’s multiple comparison. e Same as in (b) in human airway epithelial, days post infection (dpi) (XL/XXL-62/69 KDa). f zdhhc20 locus (version hg19) indicating in-frame transcription start sites (TSS), coding for XXL/XL, Long and Short; 5’-RACE coverage (blue); Transcript from GENCODE Genes track (V4 0lift37); Chromatin State segmentation from ENCODE for H1.hESC and HepG2. g mRNA quantification probing different locations in zdhhc20 transcripts (coding region: C1, C2; 5’ UTR: 1–5 cover increasing lengths of 5’ ends (Supplementary Fig. 1D) in Calu-3 uninfected or infected as in (a). Results are mean ± SEM, and each dot represents one independent experiment. P obtained by unpaired, two-tailed, t tests, (C1, n = 10; C2 and primer 3, n = 7; primers 1 and 2, n = 5; primers 4 and 5, n = 8); h WB of ZDHHC20 on Vero E6 transfected with myc-ZDHHC20 for 24 h, probed with anti-ZDHHC20Long (left) or anti-myc antibodies (right) i WB as in (b) (left) compared to ZDHHC20Long-specific WB (right). j WB of ZDHHC20 and Calnexin (control, CNX) on HEPG2 treated 24 h with 100 nM JQ1 (FOXA1 inhibitor) or 100 nM mithramycin (SP1 inhibitor). k WB in infected Vero E6 as in (j). l Phyml tree for ZDHHC20 with the presence of ZDHHC20Long (shaded blue). Common names indicated (see also Supplementary Table S1). All source data are provided as a Source Data file or Supplementary information.",
+ "caption_title": "SARS-CoV-2 triggers a change in the transcriptional start site of the zdhhc20 gene.",
+ "abstract": "SARS-CoV-2 infection requires Spike protein-mediated fusion between the viral and cellular membranes. The fusogenic activity of Spike depends on its post-translational lipid modification by host S-acyltransferases, predominantly ZDHHC20. Previous observations indicate that SARS-CoV-2 infection augments the S-acylation of Spike when compared to mere Spike transfection. Here, we find that SARS-CoV-2 infection triggers a change in the transcriptional start site of the zdhhc20 gene, both in cells and in an in vivo infection model, resulting in a 67-amino–acid-long N-terminally extended protein with approx. 40 times higher Spike acylating activity, resulting in enhanced fusion of viruses with host cells. Furthermore, we observed the same induced transcriptional change in response to other challenges, such as chemically induced colitis and pore-forming toxins, indicating that SARS-CoV-2 hijacks an existing cell damage response pathway to optimize it fusion glycoprotein.",
+ "n_figs": 5,
+ "quote": "zdhhc20 locus (version hg19) indicating in-frame transcription start sites (TSS), coding for XXL/XL, Long and Short",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "Infection triggers a shift to an alternative transcript start site, producing a longer, more active enzyme isoform conserved across several species.",
+ "layout": "12 panels, blots and plots top to bottom, locus map and phylogenetic tree at the end",
+ "tags": [
+  "alternative-transcription-start-site",
+  "viral-infection-host-response",
+  "enzyme-isoform-induction",
+  "western-blot-evidence",
+  "evolutionary-conservation"
+ ],
+ "panel_mix": [
+  "gel/blot",
+  "quantitative plot",
+  "sequence/alignment",
+  "map"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense multi-panel figure made mostly of western blots. Panel a compares infected and transfected cells in an acyl-PEG exchange assay, showing a band shift only after infection. Panels b, c, e, h, i, j and k are blots of the enzyme, with short (S) and long (L) isoforms marked beside molecular-weight ladders. Panel d is a bar chart with pink dots, showing the band shift growing over time. Panel f is a genome-browser view of the gene locus, with coloured chromatin-state tracks and a labelled schematic of the alternative start sites. Panel g is a bar chart of mRNA measured with primers along the 5' end, in pink and black. Panel l is a large circular phylogenetic tree with species names in many colours and shaded blue clusters that mark species carrying the long isoform.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10640587.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10640587.webp",
+ "img": "cc-by"
+}

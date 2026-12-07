@@ -1,0 +1,46 @@
+{
+ "id": "PMC11196693",
+ "pmcid": "PMC11196693",
+ "doi": "10.1038/s41467-024-49665-4",
+ "pmid": 38914561,
+ "title": "Environmental versus phylogenetic controls on leaf nitrogen and phosphorous concentrations in vascular plants",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jun 24;15:5346. doi: 10.1038/s41467-024-49665-4",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-49665-4",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11196693/",
+ "caption": "a, b Indicate the Biogeochemical Niche Hypothesis and Stoichiometric plasticity, respectively. Each colored line represents species-specific linear regressions of a species’ leaf N (P or N:P) vs the mean leaf N (P or N:P) across all species occurring at the respective site.",
+ "caption_title": "Two hypotheses of leaf N and P stoichiometry variations expressed in a trait gradient analysis.",
+ "abstract": "Global patterns of leaf nitrogen (N) and phosphorus (P) stoichiometry have been interpreted as reflecting phenotypic plasticity in response to the environment, or as an overriding effect of the distribution of species growing in their biogeochemical niches. Here, we balance these contrasting views. We compile a global dataset of 36,413 paired observations of leaf N and P concentrations, taxonomy and 45 environmental covariates, covering 7,549 sites and 3,700 species, to investigate how species identity and environmental variables control variations in mass-based leaf N and P concentrations, and the N:P ratio. We find within-species variation contributes around half of the total variation, with 29%, 31%, and 22% of leaf N, P, and N:P variation, respectively, explained by environmental variables. Within-species plasticity along environmental gradients varies across species and is highest for leaf N:P and lowest for leaf N. We identified effects of environmental variables on within-species variation using random forest models, whereas effects were largely missed by widely used linear mixed-effect models. Our analysis demonstrates a substantial influence of the environment in driving plastic responses of leaf N, P, and N:P within species, which challenges reports of a fixed biogeochemical niche and the overriding importance of species distributions in shaping global patterns of leaf N and P.",
+ "n_figs": 4,
+ "quote": "Each colored line represents species-specific linear regressions of a species’ leaf N (P or N:P) vs the mean leaf N",
+ "role": "concept-schematic",
+ "role2": "gap-framing",
+ "role_confidence": 0.8,
+ "claim": "Two competing hypotheses make different predictions: flat within-group slopes mean variation comes from group identity alone, while sloped lines mean the environment drives plastic responses within groups.",
+ "layout": "2 side-by-side axis panels, left-to-right comparison, dashed 1:1 reference diagonal in each",
+ "tags": [
+  "competing-hypotheses",
+  "trait-gradient-analysis",
+  "within-species-plasticity",
+  "leaf-stoichiometry",
+  "predicted-slopes"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "minimal",
+  "colorful"
+ ],
+ "description": "Two square scatter-style schematics sit side by side. Each has the same axes: 'Site N (P or N:P)' on the x-axis and 'Species N (P or N:P)' on the y-axis. A dashed black 1:1 diagonal crosses each panel. Panel (a), titled 'Biogeochemical Niche Hypothesis', shows seven red dots strung along the diagonal. Each dot has a short horizontal coloured line through it, so each species has a flat slope. Species differ in their position along the gradient, but none changes with the site. Panel (b), titled 'Stoichiometric plasticity', shows the same kind of red dots. Here each dot sits on a tilted coloured line that runs parallel to the diagonal, so each species rises with the site. The lines are offset from one another. The eye goes first to the red dots and the contrast between flat and sloped lines.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11196693.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11196693.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PMC10850097",
+ "pmcid": "PMC10850097",
+ "doi": "10.1038/s41467-024-45262-7",
+ "pmid": 38326331,
+ "title": "Visualizing the interfacial-layer-based epitaxial growth process toward organic core-shell architectures",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Feb 7;15:1130. doi: 10.1038/s41467-024-45262-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-45262-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850097/",
+ "caption": "Schematic illustrations of the preparation of the organic core-shell via (a) the previous perspective with the direct heterojunction between core and shell parts, as well as (b) the current perspective with the interfacial-layer between core and shell parts.",
+ "caption_title": "Interfacial-layer in the epitaxial-growth for organic core-shell heterostructure.",
+ "abstract": "Organic heterostructures (OHTs) with the desired geometry organization on micro/nanoscale have undergone rapid progress in nanoscience and nanotechnology. However, it is a significant challenge to elucidate the epitaxial-growth process for various OHTs composed of organic units with a lattice mismatching ratio of > 3%, which is unimaginable for inorganic heterostructures. Herein, we have demonstrated a vivid visualization of the morphology evolution of epitaxial-growth based on a doped interfacial-layer, which facilitates the comprehensive understanding of the hierarchical self-assembly of core-shell OHT with precise spatial configuration. Significantly, the barcoded OHT with periodic shells obviously illustrate the shell epitaxial-growth from tips to center parts along the seeded rods for forming the core-shell OHT. Furthermore, the diameter, length, and number of periodic shells were modulated by finely tuning the stoichiometric ratio, crystalline time, and temperature, respectively. This epitaxial-growth process could be generalized to organic systems with facile chemical/structural compatibility for forming the desired OHTs.",
+ "n_figs": 7,
+ "quote": "the previous perspective with the direct heterojunction between core and shell parts",
+ "role": "gap-framing",
+ "role2": "concept-schematic",
+ "role_confidence": 0.8,
+ "claim": "The prior view of layered growth assumes a direct sharp junction between core and shell; this work shows an intermediate doped layer mediates epitaxial growth.",
+ "layout": "2 stacked panels (a prior, b current), left-to-right flow, cross-section circles at right",
+ "tags": [
+  "epitaxial-growth",
+  "core-shell-heterostructure",
+  "interfacial-layer",
+  "prior-vs-current-model",
+  "self-assembly"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "3d-render"
+ ],
+ "description": "Two horizontally stacked schematic panels on a grey rounded background. Panel a, headed 'Previous works' with a dotted arrow, shows red core spheres assembling into a red seeded rod. Green shell spheres are added and give a green-sheathed rod. A cutaway cylinder and a two-tone circular cross-section show a red core directly surrounded by a green shell. Panel b, headed 'Current work' with a solid arrow, repeats the sequence. The seeded rod now has residual red spheres around it. An orange intermediate rod appears before the green shell forms. The cutaway and the concentric gradient cross-section add an orange 'interfacial layer' between core and shell. Blue and green arrows distinguish self-assembly from epitaxial growth. Bold red, green and orange colours and black labels guide the eye.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10850097.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10850097.webp",
+ "img": "cc-by"
+}

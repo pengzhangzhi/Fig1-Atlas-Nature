@@ -1,0 +1,47 @@
+{
+ "id": "PMC10067964",
+ "pmcid": "PMC10067964",
+ "doi": "10.1038/s41467-023-37524-7",
+ "pmid": 37005392,
+ "title": "Sulfolane-containing aqueous electrolyte solutions for producing efficient ampere-hour-level zinc metal battery pouch cells",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Apr 1;14:1828. doi: 10.1038/s41467-023-37524-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-37524-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10067964/",
+ "caption": "a Cathodic stability and H2 coevolution behavior for the H2O electrolyte determined by LSV and operando gas pressure measurement. b Schematic illustration of proton transport via the Grotthuss mechanism in the H2O electrolyte. c Schematic illustration of the transport limitation for protons and water in the RME. d Cathodic stability and H2 coevolution behavior for the RME determined by LSV and operando gas pressure measurement. The measurements were performed in a three-electrode cell consisting of Ti foil working electrode, activated carbon (AC) counter electrode, and Ag/AgCl reference electrode at scan rate of 1 mV s−1 at ~25 °C.",
+ "caption_title": "The cathodic stability of the 3 m Zn(OTf)2/H2O (H2O) electrolyte and the RME and corresponding proton transport mechanism.",
+ "abstract": "Aqueous zinc metal batteries are appealing candidates for grid energy storage. However, the inadequate electrochemical reversibility of the zinc metal negative electrode inhibits the battery performance at the large-scale cell level. Here, we develop practical ampere-hour-scale aqueous Zn metal battery pouch cells by engineering the electrolyte solution. After identifying the proton reduction as the primary source of H2 evolution during Zn metal electrodeposition, we design an electrolyte solution containing reverse micelle structures where sulfolane molecules constrain water in nanodomains to hinder proton reduction. Furthermore, we develop and validate an electrochemical testing protocol to comprehensively evaluate the cell’s coulombic efficiency and zinc metal electrode cycle life. Finally, using the reverse micelle electrolyte, we assemble and test a practical ampere-hour Zn||Zn0.25V2O5•nH2O multi-layer pouch cell capable of delivering an initial energy density of 70 Wh L−1 (based on the volume of the cell components), capacity retention of about 80% after 390 cycles at 56 mA g−1cathode and ~25 °C and prolonged cycling for 5 months at 56 mA g−1cathode and ~25 °C.",
+ "n_figs": 5,
+ "quote": "Schematic illustration of the transport limitation for protons and water in the RME.",
+ "role": "concept-schematic",
+ "role2": "headline-result",
+ "role_confidence": 0.55,
+ "claim": "Confining the reactive medium into nanodomains breaks its transport network and suppresses a parasitic side reaction that competes with the desired process.",
+ "layout": "4 panels, 2x2: data plots left, mechanism cartoons right, baseline above modified",
+ "tags": [
+  "aqueous-zinc-battery",
+  "side-reaction-suppression",
+  "reverse-micelle-electrolyte",
+  "proton-transport-mechanism",
+  "baseline-vs-modified"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "A 2x2 figure comparing a conventional system (top row, blue) with the engineered one (bottom row, orange). The left panels (a, d) are current-versus-potential curves with a second axis showing cumulative hydrogen gas. They have shaded potential regions labelled by the reaction that dominates, marked onset points with voltage values, and a boxed zoom inset around the metal deposition region. The right panels (b, c) are mechanism cartoons at an electrode surface. In b, water molecules form a connected hydrogen-bond chain with arrows showing proton hopping. In c, water is trapped inside micelle-like pockets, and green crosses mark blocked proton and water transfer. A downward arrow on the right labels increasingly cathodic potential. Colour coding (blue vs orange) links each plot to its cartoon.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10067964.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10067964.webp",
+ "img": "cc-by"
+}

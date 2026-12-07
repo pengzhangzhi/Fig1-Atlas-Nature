@@ -1,0 +1,49 @@
+{
+ "id": "PMC13328580",
+ "pmcid": "PMC13328580",
+ "doi": "10.1038/s41467-026-75046-0",
+ "pmid": 42393059,
+ "title": "Multitrophic interaction networks mediate biodiversity effects on ecosystem multifunctionality",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Jul 2;17:5787. doi: 10.1038/s41467-026-75046-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-75046-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13328580/",
+ "caption": "a Left graph illustrates correlations among network indices of 11 types of species interaction networks (A-K), averaged across all network indices considered (i.e., network size, niche overlap of higher (HL) and lower trophic level (LL), interaction evenness, and linkage density of bipartite interaction networks; see Supplementary Fig. 1 for individual network indices and Supplementary Table 2 for details on their calculation). Antagonistic (i.e., higher trophic level benefits at the cost of lower trophic level) and mutualistic (i.e., interactions benefit both trophic levels) interaction networks shown as purple and yellow nodes, respectively. Positive correlations are indicated in blue, negative correlations in red. Line width scales with the strength of a correlation. Only correlations with p < 0.05 are shown. The right graph in (a) shows a dendrogram of ecosystem functions based on correlation-based distances d used to calculate ecosystem multifunctionality. Ecosystem functions include measures of primary production (PP), nutrient cycling (NC), nutrient resorption (NR), soil quality (SQ), litter decomposition (LD), wood decomposition (WD), and animal and fungal activity rates (AFA). b Illustration of network indices used in our analyses and their expected effects on ecosystem multifunctionality (EMF).",
+ "caption_title": "Overview of species interaction networks, ecosystem functions, and network indices.",
+ "abstract": "Biodiversity loss threatens the multifunctionality of ecosystems on which human well-being ultimately depends. Multitrophic species interactions may be key to explaining the ecological consequences of biodiversity loss, but research explicitly linking species interactions and ecosystem multifunctionality remains rare. To fill this gap, we synthesize data from a large-scale biodiversity experiment established in 2009 in subtropical China that manipulates tree species richness (1-24 species). We integrate 11 types of antagonistic and mutualistic species interaction networks, and 34 ecosystem functions associated with a diverse set of species and trophic levels. Our analysis highlights that characterizing the structure of species interaction networks is invaluable for assessing interaction-mediated biodiversity effects and underlying mechanisms. Positive effects of network size align with expected benefits of multitrophic diversity for ecosystem multifunctionality. Positive effects of niche overlap among interacting species and negative effects of highly connected species (i.e. high linkage density) reveal additional, interaction-mediated drivers. The effects of niche overlap suggest benefits of functionally similar species, and the effects of linkage density underscore the importance of specialized interactions in promoting ecosystem multifunctionality. These findings emphasize that ecosystem service provisioning does not only rely on biodiversity across trophic levels, but to a similar degree on how species interact.",
+ "n_figs": 3,
+ "quote": "Overview of species interaction networks, ecosystem functions, and network indices.",
+ "role": "background-primer",
+ "role2": "concept-schematic",
+ "role_confidence": 0.55,
+ "claim": "Many interaction networks and many ecosystem functions are mapped onto one system, and indexed by structural network metrics whose expected effects on the outcome are predicted.",
+ "layout": "2 panels: top network graph, tree and dendrogram with arrow; bottom row of five index icons",
+ "tags": [
+  "biodiversity-ecosystem-function",
+  "interaction-networks",
+  "network-indices",
+  "multifunctionality",
+  "hypothesis-framing"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "cartoon organism"
+ ],
+ "style": [
+  "colorful",
+  "data-dense",
+  "icon-heavy"
+ ],
+ "description": "Panel a is split into three parts. On the left, a circular graph links 11 labelled nodes (A-K) that stand for network types. Nodes are ringed purple for antagonistic and orange for mutualistic interactions. Blue lines are positive correlations and a few thin red lines are negative. Line width shows correlation strength. A legend below the graph names each node. In the centre, a line-drawn tree with its roots carries the same node labels at its crown, trunk and roots. A large arrow marked with a question mark points from the tree to the right. On the right, a dendrogram of 34 ecosystem functions has abbreviated category tags and a distance scale. Panel b is a row of five columns. Each column shows high and low node-and-link diagrams for one network index. Under each, a blue up arrow or red down arrow gives the expected effect on multifunctionality.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13328580.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13328580.webp",
+ "img": "cc-by"
+}

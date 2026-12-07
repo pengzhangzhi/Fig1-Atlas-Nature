@@ -1,0 +1,48 @@
+{
+ "id": "PMC10656519",
+ "pmcid": "PMC10656519",
+ "doi": "10.1038/s41467-023-42894-z",
+ "pmid": 37978189,
+ "title": "Room-temperature super-elongation in high-entropy alloy nanopillars",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Nov 17;14:7469. doi: 10.1038/s41467-023-42894-z",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-42894-z",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10656519/",
+ "caption": "a XRD pattern of CoCrFeNi alloy. b An EBSD image of the well-annealed bulk CoCrFeNi alloy. c An SEM image of a typical <110>-oriented HEA nanopillar microfabricated via FIB milling. d TEM image of a well-defined gauging area from a single-crystalline <110>-oriented HEA nanopillar. e Tensile stress-strain curves of <110>-oriented HEA nanopillars. f Ashby chart of tensile elongation versus yield strength for <110>-oriented HEA nanopillars and various metallic nanowires1–6,16–23.",
+ "caption_title": "Microstructural characterization of bulk CoCrFeNi alloys and tensile properties of <110>-oriented HEA nanopillars.",
+ "abstract": "Nanoscale small-volume metallic materials typically exhibit high strengths but often suffer from a lack of tensile ductility due to undesirable premature failure. Here, we report unusual room-temperature uniform elongation up to ~110% at a high flow stress of 0.6–1.0 GPa in single-crystalline <110>-oriented CoCrFeNi high-entropy alloy nanopillars with well-defined geometries. By combining high-resolution microscopy and large-scale atomistic simulations, we reveal that this ultrahigh uniform tensile ductility is attributed to spatial and synergistic coordination of deformation twinning and dislocation slip, which effectively promote deformation delocalization and delay necking failure. These joint and/or sequential activations of the underlying displacive deformation mechanisms originate from chemical compositional heterogeneities at the atomic level and resulting wide variations in generalized stacking fault energy and associated dislocation activities. Our work provides mechanistic insights into superplastic deformations of multiple-principal element alloys at the nanoscale and opens routes for designing nanodevices with high mechanical reliability.",
+ "n_figs": 4,
+ "quote": "Tensile stress-strain curves of <110>-oriented HEA nanopillars. f Ashby chart of tensile elongation versus yield strength",
+ "role": "headline-result",
+ "role2": "system-qualification",
+ "role_confidence": 0.6,
+ "claim": "The studied material, once confirmed as a single-phase, well-characterized specimen, shows a record-breaking property that far exceeds the trade-off seen in comparable materials.",
+ "layout": "6 panels: characterization row on top, stress-strain plot bottom-left, comparison chart bottom-right",
+ "tags": [
+  "nanopillar-tensile-test",
+  "material-characterization",
+  "property-benchmark-chart",
+  "ductility-strength-tradeoff",
+  "headline-performance"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "micrograph/photo",
+  "map"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A six-panel data figure. The top row covers sample characterization: an X-ray diffraction pattern with labelled peaks marking a single phase, a colorful orientation map of equiaxed grains with an inverse-pole-figure key and a 100 µm scale bar, a grayscale electron micrograph of a T-shaped fabricated pillar, and a TEM image of the thin gauge section with a diffraction inset and an orientation arrow. The bottom row has two plots. The left plot overlays many jagged, multicolored stress-strain curves, most running out to large strain. The right plot is a comparison chart of elongation against strength. A cluster of red stars labelled 'This work' sits well above shaded regions of prior data, which are marked by deformation mechanism and drawn as many distinct colored symbols. The eye goes first to the colorful grain map and the red stars.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10656519.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10656519.webp",
+ "img": "cc-by"
+}

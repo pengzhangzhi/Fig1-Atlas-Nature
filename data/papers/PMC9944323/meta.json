@@ -1,0 +1,47 @@
+{
+ "id": "PMC9944323",
+ "pmcid": "PMC9944323",
+ "doi": "10.1038/s41467-023-36712-9",
+ "pmid": 36810848,
+ "title": "The KLF7/PFKL/ACADL axis modulates cardiac metabolic remodelling during cardiac hypertrophy in male mice",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Feb 21;14:959. doi: 10.1038/s41467-023-36712-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-36712-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9944323/",
+ "caption": "a–c Quantitative analysis of the mRNA levels of Bnp, Klf7, Pfkl and Acadl in human cardiomyocyte cell line AC16 treated with AngII for 24 h (n = 6 biologically independent samples). d, e GO functional analysis demonstrated enrichment in phosphofructokinase activity and acyl-CoA dehydrogenase activity. KEGG analysis demonstrated enrichment in glycolysis and fatty acid metabolism. f Klf7 positively regulated Acadl and negatively regulated Pfkl expression in a concentration-dependent manner, as quantified by luciferase reporter assay (n = 6 biologically independent experiments). g ChIP-PCR performed upon negative control lentivirus (lenti-NC) transfection or lentivirus-mediated HA-Klf7 expression in NMCMs confirmed that Klf7 binds the promoter regions of the Pfkl and Acadl genes (n = 2 biologically independent experiments, each independent experiment was repeated twice). h–l Cardiac hypertrophic growth induced by TAC downregulated the expression of KLF7, accompanied by upregulated PFKL expression and downregulated ACADL expression at the protein level (h, n = 6 biologically independent samples; i, k, l, sham, n = 4 biologically independent samples, TAC, n = 3 biologically independent samples; j, sham, n = 4 biologically independent samples, TAC, n = 5 biologically independent samples). m–p The protein level of PFKL was upregulated, while that of ACADL was downregulated, in NMCMs 48 h after AngII treatment (m, o, p, PBS, n = 3 biologically independent samples, AngII, n = 4 biologically independent samples; n, n = 6 biologically independent samples). Two-tailed unpaired Student’s t test in a–c and h–p. One-way ANOVA with Tukey’s multiple comparison test in (f). Data are depicted as the mean values ± SEM. KEGG Kyoto Encyclopedia of Genes and Genomes, GO Gene Ontology, NMCMs neonatal mouse cardiomyocytes, AngII angiotensin II, IP immunocoprecipitation, TAC transverse aortic constriction. Source data are provided as a Source Data file.",
+ "caption_title": "PFKL and ACADL function as direct targets of KLF7 in the cardiac metabolism pathway.",
+ "abstract": "The main hallmark of myocardial substrate metabolism in cardiac hypertrophy or heart failure is a shift from fatty acid oxidation to greater reliance on glycolysis. However, the close correlation between glycolysis and fatty acid oxidation and underlying mechanism by which causes cardiac pathological remodelling remain unclear. We confirm that KLF7 simultaneously targets the rate-limiting enzyme of glycolysis, phosphofructokinase-1, liver, and long-chain acyl-CoA dehydrogenase, a key enzyme for fatty acid oxidation. Cardiac-specific knockout and overexpression KLF7 induce adult concentric hypertrophy and infant eccentric hypertrophy by regulating glycolysis and fatty acid oxidation fluxes in male mice, respectively. Furthermore, cardiac-specific knockdown phosphofructokinase-1, liver or overexpression long-chain acyl-CoA dehydrogenase partially rescues the cardiac hypertrophy in adult male KLF7 deficient mice. Here we show that the KLF7/PFKL/ACADL axis is a critical regulatory mechanism and may provide insight into viable therapeutic concepts aimed at the modulation of cardiac metabolic balance in hypertrophied and failing heart.",
+ "n_figs": 8,
+ "quote": "Cardiac hypertrophic growth induced by TAC downregulated the expression of KLF7, accompanied by upregulated PFKL expression and downregulated ACADL expression",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.6,
+ "claim": "A regulator is shown to be suppressed in the diseased state, with its two opposing downstream targets shifting in opposite directions, and to bind and control those targets directly.",
+ "layout": "16 panels (a–p), stacked rows: qPCR bars, enrichment charts, reporter and ChIP assay, then blot-plus-bar pairs",
+ "tags": [
+  "cardiac-hypertrophy",
+  "transcription-factor-targets",
+  "glycolysis-fatty-acid-oxidation",
+  "disease-vs-control-expression",
+  "direct-target-validation"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "gel/blot"
+ ],
+ "style": [
+  "data-dense",
+  "minimal"
+ ],
+ "description": "A dense multi-panel data figure with no schematic. The top row (a–c) has small bar plots with individual dots, black for control and red or orange for AngII, showing mRNA changes in a cell line. Below, panel d is a large horizontal bar chart of GO terms in red, blue and orange, and panel e is a blue KEGG enrichment bar chart. Panel f is a luciferase reporter bar plot in teal and orange, and panel g is a ChIP-PCR gel. The lower two-thirds (h–p) are paired western blot strips over bar plots, comparing Sham with TAC hearts and PBS with AngII cardiomyocytes. Each plot carries a p-value. The eye goes first to the colourful GO chart in the middle.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC9944323.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC9944323.webp",
+ "img": "cc-by"
+}

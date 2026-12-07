@@ -1,0 +1,49 @@
+{
+ "id": "PMC12663461",
+ "pmcid": "PMC12663461",
+ "doi": "10.1038/s41467-025-65756-2",
+ "pmid": 41315244,
+ "title": "PCM1 coordinates centrosome asymmetry with polarized endosome dynamics to regulate daughter cell fate",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Nov 28;16:10728. doi: 10.1038/s41467-025-65756-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-65756-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12663461/",
+ "caption": "a Metaphase RGPs with posterior enrichment (upper row, n = 38), anterior enrichment (middle row, n = 18) and symmetric (lower row, n = 15) peri-centrosome localization of Pcm1. b Anaphase RGPs with Pcm1 in the central zone (Top: intense labeling, n = 52; middle: scattered labeling with posterior enrichment, n = 10; bottom, scattered labeling with anterior enrichment, n = 18). RGPs were from eight embryos. Scale bars, 2 μm. c Mitotic RGPs from control MO, pcm1 MO, and pcm1 KO embryos. Three independent repeats with similar results. Scale bars, 5 μm. Maximum intensity projection (MIP) of 8-10 z-plane (0.26 μm z-step). d Pcm1, CEP83-EGFP, and γ-tubulin in mitotic RGPs at metaphase (n = 11) and anaphase (n = 16). The pair of centrosomes of each RGP was outlined, and enlarged views were shown in i & ii. MIP of 10 z-planes are shown, Z-step is 0.26 μm. Scale bars indicate 2 μm or 0.5 μm (i & ii). Magenta arrows indicate the mother centrosome. e Schematic of Pcm1 localization in mitotic RGPs. f Statistic of Pcm1 pericentriolar asymmetry in metaphase (n = 71) and anaphase (n = 80) RGPs. g Statistics of Pcm1 distribution in the central zone of anaphase RGPs (n = 80). In (f) and (g), *** indicates p < 0.0001. Two-tailed unpaired t-test, six independent repeats. Error bars indicate SEM. h Schematic of in vivo imaging of Pcm1-GFP. Created in BioRender. Zhao, X. (2025) https://BioRender.com/ps32kwp. i Three montages show typical Pcm1-GFP dynamics with Dld endosomes. In all images, MIP of 5 μm z-stacks (1 μm z-step) are shown. Six independent repeats with similar results. j Statistics of Pcm1-GFP and Dld A-P asymmetry at T = 5 min (telophase). N = 27 from 6 embryos. *** indicates p < 0.0001. Two-tailed unpaired t-test. Error bars indicate SEM. k Scatterplot of individual RGP’s asymmetry indices for internalized Dld endosomes (x axis) and Pcm1-GFP (y axis), the dotted lines indicate the asymmetric index threshold: <−0.2: anterior enriched; >0.2: posterior enriched. N = 27 from 6 embryos. Magenta line is a simple linear regression test, F = 86.96; R-squared = 0.7767, Sy.x = 0.1887.",
+ "caption_title": "Pcm1 is enriched around the posterior centrosome and in the central zone of zebrafish embryonic forebrain mitotic RGPs.",
+ "abstract": "Vertebrate radial glia progenitors (RGPs) balance self-renewal and differentiation through asymmetric cell division (ACD), which involves unequal centrosome inheritance. How centrosome asymmetry directs cell fate remains poorly understood. Here, we identify Pericentriolar material 1 (Pcm1) as a key player in this process. In zebrafish embryonic RGPs, Pcm1 is asymmetrically associated with Cep83, a mother centrosome marker. Using in vivo time-lapse imaging and nanoscale-resolution expansion microscopy, we detect Pcm1 on Notch ligand-containing endosomes, where it interacts–either directly or indirectly–with Par-3 and dynein. Loss of pcm1 disrupts endosome dynamics, increasing neuronal differentiation at the expense of RGP self-renewal. Mechanistically, Pcm1 facilitates the transition from Rab5b to Rab11a and promotes the assembly of Par-3 and dynein macromolecular complexes on recycling endosomes. Furthermore, we find conserved PARD3-PCM1-CEP83-RAB11 associations in human cortical brain organoids. Our findings uncover that Pcm1 links centrosome asymmetry to polarized endosome trafficking, thereby regulating RGP fate decisions.",
+ "n_figs": 9,
+ "quote": "Pcm1 is enriched around the posterior centrosome and in the central zone of zebrafish embryonic forebrain mitotic RGPs.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "A key regulatory protein localizes asymmetrically to one daughter-fated side of dividing progenitor cells and co-tracks with signalling-vesicle cargo, as shown by fixed and live imaging.",
+ "layout": "11 panels (a–k), dense micrograph grids top, quantification middle, live-imaging workflow and montages bottom",
+ "tags": [
+  "asymmetric-cell-division",
+  "protein-localization",
+  "live-imaging",
+  "progenitor-fate",
+  "knockout-specificity-control"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "quantitative plot",
+  "schematic",
+  "cartoon organism"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense multi-panel figure. Top: fixed-cell confocal micrographs of dividing cells at metaphase and anaphase, with green target protein, magenta centrosome marker and blue DNA, arranged in rows showing posterior, anterior and symmetric enrichment. Right of these, a small schematic marks the central zone and surrounding cytoplasm. Below are control versus morpholino and knockout cells for antibody specificity, and a mother-centrosome marker co-stain with zoomed insets. Middle: scatter and bar plots quantify asymmetry indices and central-zone fraction. Bottom: a cartoon workflow of embryo injection and confocal imaging, time-lapse montages of vesicles over 5 minutes, a telophase schematic with bar charts, and a correlation scatterplot of protein versus vesicle asymmetry. Anterior-posterior axes are labelled throughout.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12663461.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12663461.webp",
+ "img": "cc-by"
+}

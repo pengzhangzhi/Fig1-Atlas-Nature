@@ -1,0 +1,48 @@
+{
+ "id": "PMC11001612",
+ "pmcid": "PMC11001612",
+ "doi": "10.1038/s41467-024-47266-9",
+ "pmid": 38589429,
+ "title": "Stress increases hepatic release of lipocalin 2 which contributes to anxiety-like behavior in mice",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Apr 8;15:3034. doi: 10.1038/s41467-024-47266-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-47266-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11001612/",
+ "caption": "a Experimental design of human cohort study, in which both healthy and major depressive disorder (MDD) patients were recruited for anxiety scaling and serum collection. b MDD patients exhibited higher blood LCN2 concentrations compared to healthy controls. Two-sided unpaired student t-test, t(24) = 7.106, P < 0.0001. c Serum LCN2 level is positively related with the severity of anxiety, as displayed by Hamilton Anxiety Scale (HAMA). Simple linear regression, R2 = 0.6969, P < 0.0001. N = 13 individuals in each group, in (b, c). d After 3-month antidepressant treatment, 13 patients showed decreased serum LCN2 levels. Two-sided paired t-test, t(12) = 11.92, P < 0.0001. e Time schedule of chronic restraint stress (CRS) paradigm. f CRS treatment decreased time spent in the central arena, and fluoxetine treatment recovered normal behaviors. One-way ANOVA, F(2,18) = 16.22, P < 0.0001. g CRS Mice displayed avoidance toward the open arm during the elevated plus-maze task, and fluoxetine treatment attenuated such behavioral deficits. One-way ANOVA, F(2,18) = 12.77, P = 0.0004. h CRS decreased preference of the mouse in the light box. One-way ANOVA, F(2,18) = 8.385, P = 0.0027. N = 7 mice in each group, in (f, h). i CRS mice presented significantly higher serum LCN2 levels compared to naïve ones, whilst fluoxetine treatment suppressed LCN2 concentration. One-way ANOVA, F(2,12) = 175.1, P < 0.0001. j LCN2 concentration in cerebrospinal fluid (CSF) followed similar patterns as those of serum samples. One-way ANOVA, F(2,18) = 401.4, P < 0.0001. N = 5 mice in each group, in (i, j). k Time schedules of peripheral LCN2 blockade assay, during which CRS mice received daily injection of polyclonal antibody against LCN2 for 14 days. l Antibody infusion decreased serum LCN2 levels of CRS mice. Two-sided, unpaired student t-test, t(12) = 5.499, P = 0.0001. N = 7 mice in each group. m LCN2 neutralization further inhibited CSF level of LCN. Two-sided, unpaired student t-test, t(8) = 7.905, P < 0.0001. N = 5 mice in each group. n Antibody infusion increased time spent in the central arena of open field in CRS mice. Two-sided, unpaired student t-test, t(12) = 9.378, P < 0.0001. o Antagonist of LCN2 pathway also recovered normal open arm duration in CRS individuals. Two-sided, unpaired student t-test, t(12) = 4.706, P = 0.0005. p The light-avoidance behavior deficit was recovered by peripheral LCN2 blockade. Two-sided, unpaired student t-test, t(12) = 5.776, P < 0.0001. N = 7 mice in each group, in (n–p). Exact P-values were indicated using Tukey’s post-hoc comparison in (f–j). All data were presented as mean ± sem. Source data are provided as a Source Data file.",
+ "caption_title": "Circulating LCN2 is related with anxiety disorders in both humans and mouse model.",
+ "abstract": "Chronic stress induces anxiety disorders via both neural pathways and circulating factors. Although many studies have elucidated the neural circuits involved in stress-coping behaviors, the origin and regulatory mechanism of peripheral cytokines in behavioural regulation under stress conditions are not fully understood. Here, we identified a serum cytokine, lipocalin 2 (LCN2), that was upregulated in participants with anxiety disorders. Using a mouse model of chronic restraint stress (CRS), circulating LCN2 was found to be related to stress-induced anxiety-like behaviour via modulation of neural activity in the medial prefrontal cortex (mPFC). These results suggest that stress increases hepatic LCN2 via a neural pathway, leading to disrupted cortical functions and behaviour.",
+ "n_figs": 7,
+ "quote": "Circulating LCN2 is related with anxiety disorders in both humans and mouse model.",
+ "role": "headline-result",
+ "role2": "clinical-motivation",
+ "role_confidence": 0.6,
+ "claim": "A circulating factor is elevated in patients and in a stress model, tracks symptom severity, and neutralizing it reverses the symptoms, suggesting a causal role.",
+ "layout": "16 panels in four rows; human cohort, mouse model, then blockade; schematics lead each row",
+ "tags": [
+  "circulating-biomarker",
+  "human-to-mouse-translation",
+  "antibody-neutralization",
+  "chronic-stress-model",
+  "behavioral-readout"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "schematic",
+  "cartoon organism"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Sixteen panels in four rows. Row one has a cohort workflow schematic (healthy adults and patients, symptom scales, blood draw, medication, 6-month re-measurement loop). Next to it are a bar plot of serum levels (patients vs controls), a regression scatter against anxiety score, and a before/after paired-line plot. Row two opens with a mouse cartoon timeline (restraint stress, drug treatment, behavioral test). Below it are three behavior plots (open field, elevated plus-maze, light/dark box) and serum and CSF bar plots. Row three repeats the timeline with an antibody or IgG injection. Below it are serum and CSF bar plots and three behavior plots. Gray, red and green mark control, disease and treatment groups. Dots show individual subjects and p-values are printed above bars. The eye goes first to the schematics and the red bars.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11001612.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11001612.webp",
+ "img": "cc-by"
+}

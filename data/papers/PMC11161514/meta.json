@@ -1,0 +1,46 @@
+{
+ "id": "PMC11161514",
+ "pmcid": "PMC11161514",
+ "doi": "10.1038/s41467-024-49227-8",
+ "pmid": 38849343,
+ "title": "Physical networks as network-of-networks",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jun 7;15:4882. doi: 10.1038/s41467-024-49227-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-49227-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11161514/",
+ "caption": "a Each physical node \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${{{{{{{\\mathcal{V}}}}}}}}_{i}$$\\end{document}Vi is a subgraph of the substrate \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${{{{{{\\mathcal{S}}}}}}}$$\\end{document}S. Physical nodes cannot overlap, i.e., \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${{{{{{{\\mathcal{V}}}}}}}}_{i}\\cap {{{{{{{\\mathcal{V}}}}}}}}_{j}=\\varnothing$$\\end{document}Vi∩Vj=∅ for i ≠ j. The physical layout \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${{{{{{\\mathcal{P}}}}}}}$$\\end{document}P (dashed area) is a network-of-networks: it is the union of physical nodes \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${{{{{{{\\mathcal{V}}}}}}}}_{i}$$\\end{document}Vi together with the bonds connecting them. b The combinatorial network \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${{{{{{\\mathcal{G}}}}}}}$$\\end{document}G is a coarse-grained representation of \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${{{{{{\\mathcal{P}}}}}}}$$\\end{document}P capturing the connections between the nodes without the physical structure.",
+ "caption_title": "Network-of-networks representation.",
+ "abstract": "Physical networks are made of nodes and links that are physical objects embedded in a geometric space. Understanding how the mutual volume exclusion between these elements affects the structure and function of physical networks calls for a suitable generalization of network theory. Here, we introduce a network-of-networks framework where we describe the shape of each extended physical node as a network embedded in space and these networks are bound together by physical links. Relying on this representation, we introduce a minimal model of network growth and we show for a general class of physical networks that volume exclusion induces heterogeneity in both node volume and degree, with the two becoming correlated. These emergent properties strongly affect the dynamics on physical networks: by calculating their Laplacian spectrum as a function of the coupling strength between the nodes we show that degree-volume correlations suppress the role of hubs as early spreaders in diffusive dynamics. We apply the network-of-networks framework to describe several real systems and find properties analog to the minimal model networks. The prevalence of these properties points towards general growth mechanisms that do not depend on the specifics of the systems.",
+ "n_figs": 4,
+ "quote": null,
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.93,
+ "claim": "A complex object is represented as a network of smaller networks, each embedded in a shared substrate and bound by links, then coarse-grained into one combinatorial graph.",
+ "layout": "2 panels, embedded lattice left, coarse-grained graph right, color-matched nodes",
+ "tags": [
+  "network-of-networks",
+  "physical-networks",
+  "volume-exclusion",
+  "coarse-graining",
+  "formal-framework"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "minimal",
+  "colorful"
+ ],
+ "description": "Two schematic panels share a colour code. Panel a shows a square grid, the substrate, with five coloured subgraphs. Each subgraph is a small tree of dots and lines, labelled V0 to V4 in matching colours: blue, green, yellow, orange and red. Dashed outlines trace each node's non-overlapping footprint, and the whole dashed region is labelled as the physical layout P. Short dotted segments link neighbouring subgraphs. Arrows point to the labels S and P. Panel b shows the coarse-grained combinatorial graph G. It has five large circles numbered 0 to 4, coloured to match the subgraphs, joined by thin grey edges. The eye goes first to the thick blue and yellow subgraphs in the centre of panel a, then across to the simplified graph on the right. There is no data.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11161514.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11161514.webp",
+ "img": "cc-by"
+}

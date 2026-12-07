@@ -1,0 +1,49 @@
+{
+ "id": "PMC12480492",
+ "pmcid": "PMC12480492",
+ "doi": "10.1038/s41467-025-63624-7",
+ "pmid": 41022800,
+ "title": "Genetic determinants of monocyte splicing are enriched for disease susceptibility loci",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Sep 29;16:8616. doi: 10.1038/s41467-025-63624-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-63624-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12480492/",
+ "caption": "Paired gene and transcript QTL mapping, using paired-end RNA-seq of primary monocytes that had been incubated in an untreated state or following exposure to IFN-γ or LPS. Imputed genotypes were derived from array-based genotyping. g/t/mQTL mapping was performed using QTLtools with biological significance and potential implications for disease inferred via integration with GWAS trait-associated SNPs. All data is available via a web browser.",
+ "caption_title": "Overview of approach.",
+ "abstract": "Insights into variation in monocyte context-specific splicing and transcript usage are limited. Here, we perform paired gene and transcript QTL mapping across distinct immune states using RNA sequencing data of monocytes isolated from a cohort of 185 healthy Europeans incubated alone or in the presence of interferon gamma (IFN-γ) or lipopolysaccharide (LPS). We identify regulatory variants for 5749 genes and 8727 transcripts, with 291 context-specific transcript QTL colocalizing with GWAS loci. Notable disease relevant associations include IFN-γ specific transcript QTL at COVID-19 severity locus rs10735079, where allelic variation modulates context-specific splicing of OAS1, and at rs4072037, a risk allele for gastro-esophageal cancer, which associates with context-specific splicing of MUC1. We use DNA methylation data from the same cells to demonstrate overlap between methylation QTL and causal context-specific expression QTL, permitting inference of the direction of effect. Finally, we identify a subset of expression QTL that uncouple genes from proximally acting regulatory networks, creating ‘co-expression QTL’ with different allele-specific correlation networks. Our findings highlight the interplay between context and genetics in the regulation of the monocyte gene expression and splicing, revealing putative mechanisms of diverse disease risk alleles including for COVID-19 and cancer.",
+ "n_figs": 7,
+ "quote": "Paired gene and transcript QTL mapping, using paired-end RNA-seq of primary monocytes that had been incubated in an untreated state",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.85,
+ "claim": "Cells from a cohort are isolated, split into several treatment conditions, profiled with multiple molecular assays, and passed through a planned analysis pipeline whose outputs are shared openly.",
+ "layout": "Single panel; sample workflow left-to-right along bottom, analysis list top-centre, outputs right",
+ "tags": [
+  "monocyte-qtl-mapping",
+  "study-design-overview",
+  "stimulation-conditions",
+  "multi-omic-pipeline",
+  "web-app-data-sharing"
+ ],
+ "panel_mix": [
+  "schematic",
+  "flow/consort diagram",
+  "text only"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "minimal"
+ ],
+ "description": "A single schematic reads as a workflow. At top left, a blood tube leads to a cartoon cell labelled as CD14+ monocytes isolated from 192 healthy individuals. An arrow leads to a 24-hour culture dish, then to three cartoon cells below: naive control (green), LPS-stimulated (blue) and IFNγ-stimulated (orange). Each is labelled with a sample count (176, 176 and 139). Arrows then lead through nucleic acid extraction (a tube icon) and expression, methylation and genotype profiling. These feed a samples-by-features matrix. At top centre, a bold 'Computational analysis' bullet list names the analyses: gene, transcript and methylation QTL, co-expression QTL, GWAS integration, chromatin enrichment and shared determinants. At right, small example plots (a QTL boxplot and a co-expression scatter) and a laptop labelled Shiny Apps show the outputs. The eye goes first to the cell icons and the bullet list.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12480492.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12480492.webp",
+ "img": "cc-by"
+}

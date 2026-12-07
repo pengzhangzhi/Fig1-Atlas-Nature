@@ -1,0 +1,46 @@
+{
+ "id": "PMC12032021",
+ "pmcid": "PMC12032021",
+ "doi": "10.1038/s41467-025-59060-2",
+ "pmid": 40280923,
+ "title": "An individual-based modelling study estimating the impact of maternity service delivery on health in Malawi",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Apr 25;16:3925. doi: 10.1038/s41467-025-59060-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-59060-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12032021/",
+ "caption": "A± The mean MMR (95% CI) across 20 simulation runs per year outputted from the model (shown in blue) is plotted against estimates of MMR produced by the Global Burden of Disease (GBD) group (purple), the UN Maternal Mortality Estimation Inter-Agency Group (grey) and the Malawi Demographic and Health Survey estimates from 2010 and 2015 (green). B The mean percentage of total direct maternal deaths by cause in 2015 are compared to estimates from Malawi’s most recent national EmONC needs assessment survey (green) in which all direct deaths were recorded over at twelve-month observation period. C± The mean NMR (95% CI) across 20 simulation runs per year (blue) is plotted against estimates of NMR produced by the UN Inter-agency Group for Child Mortality Estimation (IGME) (grey) and the DHS (green). D The mean percentage of total neonatal deaths by leading causes in 2015 are compared to estimates from Malawi’s most recent national EmONC needs assessment survey (green) and prospective surveillance study conducted in two Malawian sites by Fottrell et al. (grey). E± The mean SBR (95% CI) across 20 simulation runs per year (blue) is plotted against estimates of SBR produced by the UN IGCME (green). Model calibration is discussed further in the supporting information. (±The first year of the simulation, 2010, acts as a ‘burn-in’ period where outputs of the model stabilise and therefore are not presented. DHS data from reports published in 2010 is therefore plotted in 2011).",
+ "caption_title": "Model calibration to estimates of maternal and perinatal mortality within Malawi.",
+ "abstract": "Maternal and perinatal morbidity and mortality remain high in Malawi, partially due to gaps in the coverage and quality of health services. We developed an individual-based model of maternal and perinatal health and healthcare in Malawi, situated in a ‘whole-health system, all-disease’ framework (Thanzi La Onse). We modelled sixteen scenarios estimating the impact of current and improved coverage and quality of antenatal, intrapartum, and postnatal services from 2023 to 2030. Whilst current service delivery is inferred to avert morbidity and mortality, the largest reductions in the stillbirth, maternal and neonatal mortality rates were observed when the use and quality of all services was maximised concurrently (a 10%, 52% and 57% reduction respectively). When services were considered in isolation, generally, increased coverage without quality improvement did not impact mortality or DALYs. In only three scenarios was a sufficient reduction in neonatal mortality observed to achieve target 3.2 of the United Nation’s Sustainable Development Goals (SDG), and in no scenarios was a reduction in maternal mortality sufficient to achieve SDG target 3.1 observed, reaffirming that system wide investments are essential to achieve these goals.",
+ "n_figs": 5,
+ "quote": "The mean MMR (95% CI) across 20 simulation runs per year outputted from the model (shown in blue)",
+ "role": "system-qualification",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "The simulation model reproduces independent real-world estimates of mortality rates and cause-of-death breakdowns, so it is a credible basis for the scenario analyses that follow.",
+ "layout": "5 panels in 3 rows: time-series left, cause bar charts right, final panel below",
+ "tags": [
+  "model-calibration",
+  "simulation-validation",
+  "external-benchmark-agreement",
+  "individual-based-model",
+  "mortality-estimates"
+ ],
+ "panel_mix": [
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Five labelled plots on a pale grid background. Panels A, C and E are yearly time-series covering about 2011 to 2022. Each shows the model's mean as a blue line with a shaded 95% confidence band. Independent estimates are overlaid for comparison: grey or purple lines with uncertainty ribbons, and green survey points with error bars. They cover maternal mortality ratio (A), neonatal mortality rate (C) and stillbirth rate (E). Panels B and D are grouped bar charts for 2015. Blue model bars with black error bars sit beside green survey bars (and a grey-blue surveillance bar in D) for causes of maternal and neonatal death. The eye goes first to panel A's blue line against the reference curves. The model tracks most references closely. A few gaps show, such as neonatal mortality running below the reference estimates.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12032021.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12032021.webp",
+ "img": "cc-by"
+}

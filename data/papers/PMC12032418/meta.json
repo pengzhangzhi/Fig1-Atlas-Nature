@@ -1,0 +1,47 @@
+{
+ "id": "PMC12032418",
+ "pmcid": "PMC12032418",
+ "doi": "10.1038/s41467-025-58983-0",
+ "pmid": 40280911,
+ "title": "Evaluation of fetal exposure to environmental noise using a computer-generated model",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Apr 25;16:3916. doi: 10.1038/s41467-025-58983-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-58983-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12032418/",
+ "caption": "This figure shows the surface boundaries of the three anatomical regions considered for datasets used in computational meshes: A Subject 1, B Subject 2, C Subject 3, and D Subject 4. The anatomical regions are the maternal abdomen, the spine and the uterus.",
+ "caption_title": "Anatomical regions of datasets used in computational meshes.",
+ "abstract": "Acoustic noise can have profound effects on wellbeing, impacting the health of pregnant women and their fetus. Mounting evidence suggests neural memory traces are formed by auditory learning in utero. A better understanding of the fetal auditory environment is therefore critical to avoid exposure to damaging noise levels. Using anatomical data from MRI scans of pregnant patients (\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$N=4$$\\end{document}N=4) from 24 weeks of gestation, we develop a computational model to quantify fetal exposure to acoustic field. We obtain acoustic transfer characteristics across the human audio range and pressure maps in transverse planes passing through the uterus at 5 kHz, 10 kHz and 20 kHz, showcasing multiple scattering and modal patterns. Our calculations show that the sound transmitted in utero is attenuated by as little as 6 dB below 1 kHz, confirming results from animal studies that the maternal abdomen and pelvis do not shelter the fetus from external noise.",
+ "n_figs": 8,
+ "quote": "the surface boundaries of the three anatomical regions considered for datasets used in computational meshes",
+ "role": "study-design",
+ "role2": "system-qualification",
+ "role_confidence": 0.6,
+ "claim": "The model inputs are individual anatomical geometries, with labelled tissue regions, reconstructed from several subjects, so later simulations rest on realistic and varied body shapes.",
+ "layout": "4 panels in a 2x2 grid, each a labelled 3D surface with arrows",
+ "tags": [
+  "computational-model",
+  "subject-specific-anatomy",
+  "mesh-geometry",
+  "model-inputs",
+  "anatomical-variability"
+ ],
+ "panel_mix": [
+  "schematic",
+  "map"
+ ],
+ "style": [
+  "3d-render",
+  "colorful"
+ ],
+ "description": "Four panels in a 2x2 grid (A–D), one per subject, each titled Subject 1 to Subject 4. Each panel is a semi-transparent peach-coloured 3D surface of a pregnant torso, drawn inside a 3D axis box with x, y and z scales in millimetres. A larger rounded uterus sits inside the torso. A thin spine segment runs along the back. Black arrows with text labels point to the three regions: Spine, Uterus and Abdomen. Axis ranges and viewing angles differ slightly between panels, so the shapes and sizes of the four subjects can be compared. The uterus is the brightest and most prominent shape, so the eye goes there first. There are no data plots or statistics.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12032418.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12032418.webp",
+ "img": "cc-by"
+}

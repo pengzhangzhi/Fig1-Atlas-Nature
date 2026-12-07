@@ -1,0 +1,48 @@
+{
+ "id": "PMC10928157",
+ "pmcid": "PMC10928157",
+ "doi": "10.1038/s41467-024-46371-z",
+ "pmid": 38467629,
+ "title": "The thymocyte-specific RNA-binding protein Arpp21 provides TCR repertoire diversity by binding to the 3’-UTR and promoting Rag1 mRNA expression",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Mar 11;15:2194. doi: 10.1038/s41467-024-46371-z",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-46371-z",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10928157/",
+ "caption": "a Schematic representation of the OOPS method. b Volcano plots from two-sided Student’s t test analysis using a permutation-based FDR method for multiple hypothesis corrections showing the −log 10 p value plotted against the log2 fold-change comparing the organic phase after RNase treatment of the interphase of OOPS experiments of the crosslinked (XL) mouse thymocytes versus the non-crosslinked sample. Black dots represent proteins significant at a 5% FDR cutoff level. Yellow dots show RBPs additionally identified in the EuRBPDB and red dots represent proteins for which crosslinks to RNA moieties have directly been measured. c Venn diagram showing the overlap between mouse CD4 T cell RBPs and confirmed RBPs detected in thymocytes (represented by yellow and red dots in (b)). d Representative immunoblots from two independent experiments showing the indicated proteins in cell lysates from different tissues. e Scheme of Arpp21 isoforms showing the domains of R3H in red, SUZ in purple and coiled-coil (CC) in blue. f RT-qPCR analysis of the indicated mRNAs in sorted DN1, DN2, DN3, DN4, DP, CD4-SP, or CD8-SP thymocytes from WT mice. Data are presented as mean values ± SD. n = 7 (for Arpp21 and Rag1) or n = 4 (for Rag2), statistic significance was determined by One-way ANOVA, *p < 0.05, **P < 0.01, ***P < 0.001 and ****P < 0.001. Source data for (d, f) are provided as a Source Data file.",
+ "caption_title": "The thymic RBPome includes the dynamically expressed Arpp21 protein.",
+ "abstract": "The regulation of thymocyte development by RNA-binding proteins (RBPs) is largely unexplored. We identify 642 RBPs in the thymus and focus on Arpp21, which shows selective and dynamic expression in early thymocytes. Arpp21 is downregulated in response to T cell receptor (TCR) and Ca2+ signals. Downregulation requires Stim1/Stim2 and CaMK4 expression and involves Arpp21 protein phosphorylation, polyubiquitination and proteasomal degradation. Arpp21 directly binds RNA through its R3H domain, with a preference for uridine-rich motifs, promoting the expression of target mRNAs. Analysis of the Arpp21–bound transcriptome reveals strong interactions with the Rag1 3′-UTR. Arpp21–deficient thymocytes show reduced Rag1 expression, delayed TCR rearrangement and a less diverse TCR repertoire. This phenotype is recapitulated in Rag1 3′-UTR mutant mice harboring a deletion of the Arpp21 response region. These findings show how thymocyte-specific Arpp21 promotes Rag1 expression to enable TCR repertoire diversity until signals from the TCR terminate Arpp21 and Rag1 activities.",
+ "n_figs": 9,
+ "quote": "Venn diagram showing the overlap between mouse CD4 T cell RBPs and confirmed RBPs detected in thymocytes",
+ "role": "discovery-screen",
+ "role2": "system-qualification",
+ "role_confidence": 0.5,
+ "claim": "An unbiased proteome-wide capture identifies the full set of candidate regulators in the tissue, and one candidate is shown to have restricted, stage-specific expression.",
+ "layout": "6 panels: method schematic and volcano plot on left, Venn and domain map on right, blots and qPCR below",
+ "tags": [
+  "rbp-screen",
+  "proteomics-discovery",
+  "candidate-prioritization",
+  "tissue-specific-expression",
+  "developmental-stage-profiling"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "gel/blot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Eight-step workflow schematic (a) shows UV crosslinking, phase partitioning, repeated interphase transfer, RNase digest and mass spectrometry, drawn with tubes and dark red icons. Below it, a large volcano plot (b) plots fold change against significance, with points coloured black, yellow, red or grey and key RBPs labelled by name. Top right, a two-circle Venn diagram (c) compares thymocyte and CD4 T cell RBPs in blue and grey. Under it, a domain map (e) shows the long and short isoforms of the highlighted protein. Bottom left, a tissue immunoblot (d) with loading controls shows that the candidate is specific to thymus. Bottom right, three stacked bar charts (f) show mRNA levels across thymocyte stages, with dots and significance brackets. The eye goes first to the volcano plot.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10928157.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10928157.webp",
+ "img": "cc-by"
+}

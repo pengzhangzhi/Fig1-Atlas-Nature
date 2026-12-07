@@ -1,0 +1,48 @@
+{
+ "id": "PMC12680621",
+ "pmcid": "PMC12680621",
+ "doi": "10.1038/s41467-025-66034-x",
+ "pmid": 41350529,
+ "title": "Thermo-reversible gelation of self-assembled conducting polymer colloids",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Dec 5;16:10879. doi: 10.1038/s41467-025-66034-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-66034-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12680621/",
+ "caption": "a Chemical structure of PEDOT:PSS-b-PNIPAM. b Picture of the sol-gel transition in the TR-CP PEDOT:PSS96-b-PNIPAM440 at 35 °C (3.6 wt% in water). c Variation in storage (G’) and loss (G”) moduli upon heating from 20 °C to 50 °C (5 °C/min). d Change in storage (G’) and loss (G”) moduli as a function of time, at a constant temperature of 37 °C. e Reversibility of the gelation and cycling stability over 10 heat-cool cycles from 20 °C to 50 °C on the rheometer.",
+ "caption_title": "Design and rheological properties of the thermo-responsive conductive polymers (TR-CP).",
+ "abstract": "Electrically conductive hydrogels based on conducting polymers have found increased use in bioelectronics due to their low moduli that mimic biological tissues, their ability to transport both ionic and electronic charges, and their ease of processing in various form factors via printing or injection. Current approaches towards conductive hydrogels, however, rely on covalent and therefore irreversible crosslinking mechanisms. Here, we report a thermo-responsive conducting polymer (TR-CP) that undergoes a fully reversible non-covalent crosslinking at 35 °C within less than a minute to form conductive hydrogels. The TR-CP is based on a block polyelectrolyte complex, that self-assembles into well-defined colloidal particles in water which undergo an isovolumetric sol-gel transition just below physiological temperature. The hydrogels have tunable mechanical properties in the 20 to 200 Pa range, are stable at various pH and salt conditions, self-healing, injectable, and biocompatible in vitro and in vivo. We demonstrate that the TR-CPs can be used to fabricate sensitive, conformal and reusable electrodes for surface electromyography. This thermo-responsive material provides exciting opportunities for stimuli-responsive and adaptive bioelectronics.",
+ "n_figs": 6,
+ "quote": "Reversibility of the gelation and cycling stability over 10 heat-cool cycles from 20 °C to 50 °C on the rheometer.",
+ "role": "headline-result",
+ "role2": "concept-schematic",
+ "role_confidence": 0.6,
+ "claim": "A newly designed block-copolymer material switches reversibly and rapidly from liquid to gel at a physiologically relevant temperature, as shown by rheology.",
+ "layout": "5 panels: structure and photo pair on top, three rheology plots below, left-to-right",
+ "tags": [
+  "thermo-responsive-gelation",
+  "block-copolymer-design",
+  "rheology",
+  "reversible-sol-gel",
+  "conductive-hydrogel"
+ ],
+ "panel_mix": [
+  "molecular structure",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "minimal",
+  "data-dense"
+ ],
+ "description": "Five panels, labelled a to e. Panel a shows the colour-coded chemical structure of the block copolymer: the conducting polymer in dark blue, the sulfonated block in light blue and the thermo-responsive block in purple. Panel b has two photographs of a vial held with tweezers. The left vial holds a flowing dark liquid and the right vial holds a gel that does not flow. Arrows between them are labelled above 35 °C and below 35 °C. Three line plots on log axes fill the bottom row. Panel c plots storage and loss moduli against temperature, with a crossover at 35 °C. Panel d plots the moduli against time, with a gelation time of 41 s. Panel e shows ten repeating heat-cool cycles in orange and blue. The eye goes first to the structure and the vial photos, then to the plots.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12680621.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12680621.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PMC10687033",
+ "pmcid": "PMC10687033",
+ "doi": "10.1038/s41467-023-43381-1",
+ "pmid": 38030622,
+ "title": "PD-1- CD45RA+ effector-memory CD8 T cells and CXCL10+ macrophages are associated with response to atezolizumab plus bevacizumab in advanced hepatocellular carcinoma",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Nov 29;14:7825. doi: 10.1038/s41467-023-43381-1",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-43381-1",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687033/",
+ "caption": "a. Study design, patient and sample overview. b. UMAP depicting cell types identified in pre-treatment TME of advanced HCC (n = 38 tumour biopsies). c. UMAP representation of cell types identified in blood (n = 72 PBMC samples). (cDC, conventional dendritic cells; pDC, plasmacytoid dendritic cells; DN T cells, Double negative T cells; GD T cells, Gamma-delta T cells; HCC, hepatocellular carcinoma; PD1, Programmed cell death protein 1; PDL1, Programmed death-ligand 1; scRNAseq, single-cell RNA sequencing; scTCRseq, single-cell T cell receptor sequencing; TME, tumour-microenvironment; UMAP, Uniform Manifold Approximation and Projection).",
+ "caption_title": "The tumour-microenvironment and peripheral immune system of advanced HCC.",
+ "abstract": "The combination of atezolizumab plus bevacizumab (atezo/bev) has dramatically changed the treatment landscape of advanced HCC (aHCC), achieving durable responses in some patients. Using single-cell transcriptomics, we characterize the intra-tumoural and peripheral immune context of patients with aHCC treated with atezo/bev. Tumours from patients with durable responses are enriched for PDL1+ CXCL10+ macrophages and, based on cell–cell interaction analysis, express high levels of CXCL9/10/11 and are predicted to attract peripheral CXCR3+ CD8+ effector-memory T cells (CD8 TEM) into the tumour. Based on T cell receptor sharing and pseudotime trajectory analysis, we propose that CD8 TEM preferentially differentiate into clonally-expanded PD1- CD45RA+ effector-memory CD8+ T cells (CD8 TEMRA) with pronounced cytotoxicity. In contrast, in non-responders, CD8 TEM remain frozen in their effector-memory state. Finally, in responders, CD8 TEMRA display a high degree of T cell receptor sharing with blood, consistent with their patrolling activity. These findings may help understand the possible mechanisms underlying response to atezo/bev in aHCC.",
+ "n_figs": 7,
+ "quote": "Study design, patient and sample overview. b. UMAP depicting cell types identified in pre-treatment TME of advanced HCC",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.82,
+ "claim": "A cohort, sampling timeline and comparison groups are laid out, and the resulting single-cell atlases show the cell populations available for analysis.",
+ "layout": "3 panels: workflow banner on top, two UMAP atlases below side by side, left-to-right",
+ "tags": [
+  "single-cell-atlas",
+  "study-design-overview",
+  "treatment-response-cohort",
+  "tumour-and-blood-profiling",
+  "immunotherapy-biomarkers"
+ ],
+ "panel_mix": [
+  "flow/consort diagram",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "minimal"
+ ],
+ "description": "Panel a is a wide left-to-right workflow across the top. It starts with the treatment breakdown for 44 patients, with counts per regimen in coloured text. Next comes a timeline of chevrons for weeks 0, 3 and 6 and for the 3- and 6-month response checks, with tumour biopsy and blood sample boxes and their sample counts. A third box shows the clustering and annotation step, with a small UMAP and heatmap icon. The last box compares responders (15) with non-responders (10), with a double-headed arrow between them. Below are two UMAP scatter plots. Panel b shows tumour cells and panel c shows blood cells. Each has dense, colour-coded clusters with direct labels and a legend on the right. Cell counts sit under each plot title. The eye goes first to the pipeline and then to the large coloured clusters.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10687033.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10687033.webp",
+ "img": "cc-by"
+}

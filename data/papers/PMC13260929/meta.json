@@ -1,0 +1,49 @@
+{
+ "id": "PMC13260929",
+ "pmcid": "PMC13260929",
+ "doi": "10.1038/s41467-026-71343-w",
+ "pmid": 41986300,
+ "title": "ATP synthase is a promising target for identifying activated and non-activated adipose tissues",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Apr 15;17:5233. doi: 10.1038/s41467-026-71343-w",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-71343-w",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13260929/",
+ "caption": "a Radiolabelling procedure of [11C]J147. b, c In vitro autoradiography with [11C]J147 on tissue slices from interscapular BAT and visceral WAT, representative autoradiographs for each group. b Incubation with [11C]J147 (3–5 nM; baseline condition) or [11C]J147 (3–5 nM) together with 100 µM unlabelled J147 for competition (blocking condition). c Mice were treated with vehicle (control) or CL316,243 (activated), and tissue slices were incubated with [11C]J147 (3–5 nM). d Semiquantitative analysis of interscapular BAT and visceral WAT autographs following blockade (brown) or activation (pink) compared to baseline (green) (n = 6 for each). J147 blockade decreased signal in BAT and WAT (p = 0.0002; p < 0.0001), whereas signal increased in both activated tissues respectively (p = 0.0145; p = 0.0207). e Semiquantification of autoradiographs from interscapular BAT slices of CL316,243-treated mice incubated with [¹¹C]J147 (n = 6, 3–5 nM; baseline condition, green) and co-incubated with indicated concentrations of CJ1-34 (10 µM, n = 6, p = 0.0114; 100 µM, n = 6, p < 0.0001 and 1 mM, n = 4, p < 0.0001, blue) or BCPP-EF (100 µM, n = 6, pink, served as a negative control). f Semiquantifcation of autoradiographs of WAT (brown) vs BAT (green) (non-activated animals, same data as in (b, d) (n = 6). g ATP hydrolysis assay showing significant effect by J147 treatment (n = 9, p < 0.0001, green) and oligomycin A treatment (n = 9, p < 0.0001 blue) but no effect by rotenone (pink) compared to vehicle (brown) (all 100 µM, n = 9). The results are from three independent experiments measured in triplicates. h Significant knockdown of ATP5A gene expression in ATP5A siRNA treated PC-3 cells (blue) compared to Ctrl siRNA PC-3 cells (brown) (n = 3 per condition, p < 0.0001). i Significantly reduced [11C]J147 uptake in ATP5A siRNA treated PC-3 cells (blue) compared to Ctrl siRNA treated cells (brown) (n = 6 independent cell samples per condition, p < 0.0001). Data are represented as mean ± s.d. Two-tailed Student’s t tests with Welch correction and correction for multiple comparisons using Holm-Šídák method (d, f, h, i). one-way ANOVA with Dunnett’s multiple comparisons test (e, g). g, h Measured in 3 independent biological experiments.",
+ "caption_title": "In vitro evaluation of [11C]J147.",
+ "abstract": "Adipose tissue has gained increasing attention as a therapeutic target to combat human obesity and related metabolic disorders. We propose ATP synthase as a target to identify activated and non-activated adipose tissue. We investigated ATP synthase using the radiotracer [11C]J147 and confirmed the specificity of the radiotracer by in vitro autoradiography, cell knockdown studies, and in vivo competition binding studies. In addition to the interscapular brown adipose tissue (BAT), [11C]J147 could visualise several other BAT depots (supraspinal, infrascapular and axillary BAT) via in vivo positron emission tomography imaging after activation with a β3-adrenergic receptor agonist, as confirmed by immunohistochemistry and biodistribution studies. Furthermore, [11C]J147 demonstrated higher sensitivity for BAT and WAT (white adipose tissue) identification compared to the commonly used radiotracer [18F]FDG and the mitochondrial complex I tracer [18F]BCPP-EF. Our study uncovers ATP synthase as a promising target for monitoring adipose tissue and [11C]J147 could facilitate drug development for metabolic diseases such as obesity.",
+ "n_figs": 7,
+ "quote": "J147 blockade decreased signal in BAT and WAT",
+ "role": "tool-validation",
+ "role2": "headline-result",
+ "role_confidence": 0.6,
+ "claim": "A newly built probe binds its intended molecular target specifically, as shown by competition, genetic knockdown and enzyme assays, and its signal rises with tissue activation.",
+ "layout": "9 panels: synthesis scheme on top, autoradiographs left, bar plots right and below",
+ "tags": [
+  "radiotracer-validation",
+  "target-specificity",
+  "competition-binding",
+  "knockdown-control",
+  "activation-sensitive-signal"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "minimal"
+ ],
+ "description": "Panel a, across the top, is a chemical reaction scheme. A precursor structure is converted by a radiolabelling reagent into the labelled probe, with conditions written above and below the arrow. Below it, panels b and c show black-background autoradiograph images of tissue slices in rounded frames, with a rainbow heat scale from 0 to 1. Panel b compares baseline with blocking, and panel c compares vehicle with activated tissue, for two tissue types. To the right, bar charts with individual data points and P-value brackets use brown for blocking, green for baseline and pink for activated. Panel d compares tissues. Panel e shows a competitor dose series. Panels f to i, in a bottom row, show tissue comparison, an enzyme assay, knockdown efficiency and reduced probe uptake after knockdown.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13260929.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13260929.webp",
+ "img": "cc-by"
+}

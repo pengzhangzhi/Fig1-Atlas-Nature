@@ -1,0 +1,48 @@
+{
+ "id": "PMC10333294",
+ "pmcid": "PMC10333294",
+ "doi": "10.1038/s41467-023-39920-5",
+ "pmid": 37429863,
+ "title": "ARIH1 activates STING-mediated T-cell activation and sensitizes tumors to immune checkpoint blockade",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jul 10;14:4066. doi: 10.1038/s41467-023-39920-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-39920-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10333294/",
+ "caption": "a, b Tumor growth curves and tumor weights upon subcutaneous injection of 5 × 105 4T1 cells into female BALB/c mice (6–8 week old) treated with vehicle, cisplatin alone, anti-PD-L1 alone and cisplatin+anti-PD-L1. n = 6 mice/group. Data represent means ± SEM. a **P < 0.01 (P = 0.0052), ****P < 0.0001. b **P < 0.01 (P = 0.0014), ***P < 0.001 (P = 0.0007), ****P < 0.0001. c The survival curves of tumor bearing mice with indicated treatments. n = 7 mice/group. Log-rank test, *P < 0.05 (P = 0.0351), **P < 0.01 (P = 0.0023). d, e. Representative images of tumor CD8 and GzmB IHC staining of the mice as in (a). The percent of each expression pattern was quantified (e). Scale bar, 60 μm. n = 6 mice/group. Data represent means ± SEM, ***P < 0.001 (P = 0.0002), ****P < 0.0001. f Representative ARIH1 IHC staining for tumors of the mice as in (a). The percent of expression pattern was quantified. Scale bar, 60 μm. n = 6 mice/group. Data represent means ± SEM, *P < 0.05 (P = 0.0233). g Immunoblots analysis of the ARIH1 protein levels in the indicated tumor lysates of mice as in (a). h–j Tumor growth, final tumor image and tumor weights of Ctrl-KD and Arih1-KD 4T1 cells in female BALB/c mice (n = 7 per group, 6–8 week old) with indicated treatments. Data represent means ± SEM. h **P < 0.01, ****P < 0.0001. j *P < 0.05, ****P < 0.0001, ns, not significant. Data shown in a and h are representative of three independent experiments. For a, h data, Two-way ANOVA test. For b, e, j data, One-way ANOVA test. For f data, Two-tailed t-test. Source data are provided as a Source Data file.",
+ "caption_title": "ARIH1 accumulates after treatment of 4T1 tumor models with a combination of cisplatin and anti-PD-L1 antibody.",
+ "abstract": "Despite advances in cancer treatment, immune checkpoint blockade (ICB) only achieves complete response in some patients, illustrating the need to identify resistance mechanisms. Using an ICB-insensitive tumor model, here we discover cisplatin enhances the anti-tumor effect of PD-L1 blockade and upregulates the expression of Ariadne RBR E3 ubiquitin-protein ligase 1 (ARIH1) in tumors. Arih1 overexpression promotes cytotoxic T cell infiltration, inhibits tumor growth, and potentiates PD-L1 blockade. ARIH1 mediates ubiquitination and degradation of DNA-PKcs to trigger activation of the STING pathway, which is blocked by the phospho-mimetic mutant T68E/S213D of cGAS protein. Using a high-throughput drug screen, we further identify that ACY738, less cytotoxic than cisplatin, effectively upregulates ARIH1 and activates STING signaling, sensitizing tumors to PD-L1 blockade. Our findings delineate a mechanism that tumors mediate ICB resistance through the loss of ARIH1 and ARIH1-DNA-PKcs-STING signaling and indicate that activating ARIH1 is an effective strategy to improve the efficacy of cancer immunotherapy.",
+ "n_figs": 6,
+ "quote": "ARIH1 accumulates after treatment of 4T1 tumor models with a combination of cisplatin and anti-PD-L1 antibody.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "Combining two treatments shrinks tumors and boosts immune-cell infiltration, and this benefit tracks with induction of one protein that is required for the effect.",
+ "layout": "10 panels (a–j), top-to-bottom: growth, survival, staining, blot, then knockdown rescue",
+ "tags": [
+  "combination-therapy",
+  "mouse-tumor-model",
+  "immune-infiltration",
+  "candidate-protein-induction",
+  "knockdown-rescue"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "micrograph/photo",
+  "gel/blot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense ten-panel data figure with no schematic. The top row shows tumor growth curves, tumor weights and survival curves for four colour-coded groups (vehicle black, cisplatin red, anti-PD-L1 blue, combined magenta). Below are IHC micrographs of CD8 and GzmB staining across the four groups, with paired dot-bar plots quantifying them. A middle row shows ARIH1 IHC for vehicle vs cisplatin with a quantification plot, plus an immunoblot of ten tumor lysates with tubulin as loading control. The bottom row repeats the growth curve for control vs Arih1-knockdown tumors, with a photo of the excised tumors and a tumor weight plot. The eye goes first to the growth curves, where the combined group separates from the others.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10333294.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10333294.webp",
+ "img": "cc-by"
+}

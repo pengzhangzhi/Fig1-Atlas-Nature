@@ -1,0 +1,49 @@
+{
+ "id": "PMC13793257",
+ "pmcid": "PMC13793257",
+ "doi": "10.1038/s41467-026-79120-5",
+ "pmid": 43073347,
+ "title": "Programmable roll-to-roll laser processing for high value application of low-grade carbon fiber materials",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Oct 25;17:11945. doi: 10.1038/s41467-026-79120-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-79120-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13793257/",
+ "caption": "a Schematic diagram of self-developed equipment for roll-to-roll continuous production of LB-CFF composite film. Photos of three main procedures of the equipment, including b1 robot dispensing, b2 laser-induced carbonization and b3 Joule heating. The scale bar is 10 cm. The SEM images of pure carbon fiber felt (CFF) (c1) and LB-CFF (c2). d Schematic diagrams LB-CFF. e The statistical chart of conductivity and ultimate tensile strength for pure CFF and LB-CFF. (Data are shown as mean ± s.d. from n = 3 independent samples). f Large area LB-CFF film with width of 1 m. g The applications of LB-CFF composites film in aviation for electric heating de-icing and lightning strike protection.",
+ "caption_title": "Roll-to-roll laser processing of laser-induced graphene (LIG) bound carbon fiber felt films (LB-CFF).",
+ "abstract": "Growing production of carbon fibers generates substantial short-chopped fibers that are difficult for high-value use due to their structural discontinuity. Carbon fiber felts offer potential, yet weak inter-fiber bonding and poor conductivity limit the performance. We report a roll‑to‑roll laser processing strategy that uses a liquid precursor to form laser‑induced graphene at fiber‑fiber interfaces, creating conductive pathways and mechanical interconnections. This approach increases tensile strength from 4.1 to 32.2 MPa and electrical conductivity from 1224.0 to 15151.5 S/m. The resulting films demonstrate efficient electrothermal de‑icing and, after copper deposition, lightning strike protection with a damage area of 9657 mm² and depth of 0.4 mm, comparable to aluminum mesh but with 15% lower weight. A custom‑built laser platform enables scalable production. Here, we show the conversion of low‑grade carbon fibers into lightweight, functional films for aerospace applications via scalable laser processing.",
+ "n_figs": 5,
+ "quote": "Schematic diagram of self-developed equipment for roll-to-roll continuous production of LB-CFF composite film.",
+ "role": "tool-validation",
+ "role2": "headline-result",
+ "role_confidence": 0.55,
+ "claim": "A custom scalable production platform is built, and its output material shows large gains in conductivity and strength, enabling target applications.",
+ "layout": "7 panels: render top, build photos right, SEM/schematic/plot middle, product and applications bottom",
+ "tags": [
+  "roll-to-roll-manufacturing",
+  "scalable-process-platform",
+  "interface-bonding",
+  "performance-gain",
+  "application-preview"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "photo-real",
+  "data-dense"
+ ],
+ "description": "A large 3D render of a roll-to-roll machine fills the top. A yellow robot arm, laser units and a heating furnace sit in dashed boxes (blue, yellow, red) that link to three photos of the real stations on the right. Below are two SEM images comparing bare fibers, which only touch, with fibers joined by a crosslinked coating. Next to them are a cartoon of conductive paths through fiber junctions and a two-axis bar chart where the processed film far exceeds the untreated felt in conductivity and tensile strength. A photo of a person holding a 1 m wide sheet shows scale. A final illustrated panel shows an aircraft in a storm, with callouts for de-icing heating and lightning current spreading. The eye goes first to the colorful machine render.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13793257.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13793257.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "PMC12006544",
+ "pmcid": "PMC12006544",
+ "doi": "10.1038/s41467-025-58766-7",
+ "pmid": 40246813,
+ "title": "Anti-nucleocapsid and anti-spike antibody trajectories in people with post-covid condition versus acute-only infections: a nested longitudinal case-control study within the Virus Watch prospective cohort",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Apr 17;16:3686. doi: 10.1038/s41467-025-58766-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-58766-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12006544/",
+ "caption": "Note: Please see Supplementary Table 2 for raw frequencies of seropositivity over time and for odds ratios from the binary logistic regression models.",
+ "caption_title": "Predicted Probabilities with 95% Confidence Intervals for Detectable Anti-N Seropositivity in People with PCC versus Acute Infection Only, by Time Since Infection.",
+ "abstract": "People with Post-Covid Condition (PCC) may demonstrate aberrant immune responses post-infection; however, serological follow-up studies are limited. We aim to compare SARS-CoV-2 serological responses to infection and vaccination in people who develop PCC versus those with an acute infection only. Participants (n = 2010) are a sub-cohort of the Virus Watch community cohort in England who provided monthly finger-prick serological samples. We compare the likelihood of post-infection seroconversion using logistic mixed models and the trajectories of anti-nucleocapsid (anti-N) and anti-spike (anti-S) antibodies using linear mixed models. Participants who developed PCC (n = 394) have 1.8x the odds of post-infection seroconversion for anti-N antibodies compared to those with an acute infection only (n = 1616) (odds ratio= 1.81 (95% confidence interval (CI) 1.16-2.90); however, these results are moderated by vaccination status and variant – with differences observed in pre-Omicron, unvaccinated participants. Anti-N levels, however, were elevated within 200 days post-infection in people with PCC compared to those without, after accounting for variant and vaccination status. Vaccination response (anti-S) pre- or post-infection did not systematically differ between groups. People with PCC demonstrate persistently higher anti-N antibody levels following primary infection compared to those with an acute infection only. These findings extend emerging evidence around infection-related immune activation and PCC.",
+ "n_figs": 4,
+ "quote": "Predicted Probabilities with 95% Confidence Intervals for Detectable Anti-N Seropositivity in People with PCC versus Acute Infection Only, by Time Since Infection.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "The group with the condition of interest is more likely than the comparison group to show a detectable marker, with the gap widening as time since the triggering event grows.",
+ "layout": "Single grouped bar chart, time bins left-to-right, two colored bars per bin",
+ "tags": [
+  "longitudinal-case-control",
+  "antibody-seropositivity",
+  "model-predicted-probabilities",
+  "group-divergence-over-time",
+  "post-infection-follow-up"
+ ],
+ "panel_mix": [
+  "quantitative plot"
+ ],
+ "style": [
+  "minimal",
+  "colorful"
+ ],
+ "description": "A single grouped bar chart on a white background with no gridlines. The x-axis is time since infection, split into six bins from 0-29 days to 270+ days, and each bin label gives its sample size. The y-axis is the proportion testing positive for anti-N antibodies, running from 0 to about 0.9. Each bin has two adjacent bars with black 95% confidence-interval whiskers: salmon red for acute infection only and turquoise for post-covid condition (PCC). A legend titled PCC Status sits below the plot. The two groups are similar in the earliest bin. After that the turquoise bars stay high at about 0.82-0.89. The red bars fall steadily to about 0.5 by 270+ days. The eye goes first to the widening gap between the colors on the right.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12006544.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12006544.webp",
+ "img": "cc-by"
+}

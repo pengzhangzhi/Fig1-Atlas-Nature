@@ -1,0 +1,47 @@
+{
+ "id": "PMC11272930",
+ "pmcid": "PMC11272930",
+ "doi": "10.1038/s41467-024-50659-5",
+ "pmid": 39054318,
+ "title": "Efficacious human metapneumovirus vaccine based on AI-guided engineering of a closed prefusion trimer",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jul 25;15:6270. doi: 10.1038/s41467-024-50659-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-50659-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272930/",
+ "caption": "A WB after reduced SDS-PAGE of full-length hMPV F. Lanes contain cell lysate of HEK293 cells transfected with hMPV F or with hMPV F co-transfected with 20% furin or 20% TMPRSS2. B WB using F1-specific and C F2-specific sera with supernatants from hMPV infected hAECs, 4 days after infection. F1-specific blot shows soluble cleaved and uncleaved hMPV F as reference. F2-specific blot shows PNGase and untreated lanes. Experiments of A–C were performed twice, with similar results, a representative experiment is shown.",
+ "caption_title": "Analysis of hMPV F cleavage.",
+ "abstract": "The prefusion conformation of human metapneumovirus fusion protein (hMPV Pre-F) is critical for eliciting the most potent neutralizing antibodies and is the preferred immunogen for an efficacious vaccine against hMPV respiratory infections. Here we show that an additional cleavage event in the F protein allows closure and correct folding of the trimer. We therefore engineered the F protein to undergo double cleavage, which enabled screening for Pre-F stabilizing substitutions at the natively folded protomer interfaces. To identify these substitutions, we developed an AI convolutional classifier that successfully predicts complex polar interactions often overlooked by physics-based methods and visual inspection. The combination of additional processing, stabilization of interface regions and stabilization of the membrane-proximal stem, resulted in a Pre-F protein vaccine candidate without the need for a heterologous trimerization domain that exhibited high expression yields and thermostability. Cryo-EM analysis shows the complete ectodomain structure, including the stem, and a specific interaction of the newly identified cleaved C-terminus with the adjacent protomer. Importantly, the protein induces high and cross-neutralizing antibody responses resulting in near complete protection against hMPV challenge in cotton rats, making the highly stable, double-cleaved hMPV Pre-F trimer an attractive vaccine candidate.",
+ "n_figs": 7,
+ "quote": "B WB using F1-specific and C F2-specific sera with supernatants from hMPV infected hAECs, 4 days after infection.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.55,
+ "claim": "Western blots show that the target protein is only partly processed when expressed in cell lines, even with added enzymes. In primary airway cells it is fully cleaved, with smaller fragments than expected.",
+ "layout": "3 gel/blot panels side by side, left-to-right, labelled kDa ladders and band annotations",
+ "tags": [
+  "protease-cleavage-analysis",
+  "western-blot",
+  "viral-fusion-protein",
+  "processing-incomplete-in-cell-lines",
+  "motivates-engineering-redesign"
+ ],
+ "panel_mix": [
+  "gel/blot",
+  "quantitative plot"
+ ],
+ "style": [
+  "minimal",
+  "data-dense"
+ ],
+ "description": "Three grayscale western blot panels sit side by side, labelled A to C, each with a kDa molecular-weight ladder on the left and bold band labels on the right. Panel A compares lysates of cells expressing the full-length protein under three conditions: carrier, furin and TMPRSS2. It shows a precursor band (F0) and a smaller cleaved band (F1), with the cleaved band weaker with furin and stronger with TMPRSS2. Panel B shows infected primary airway-cell supernatant next to uncleaved and cleaved soluble reference proteins, with a single cleaved F1 band. Panel C shows the small F2 fragment with and without a deglycosylation enzyme, and the band shifts downward after treatment. The eye goes first to the dark bands in panel B and the F0/F1 labels. There is no colour and no schematic.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11272930.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11272930.webp",
+ "img": "cc-by"
+}

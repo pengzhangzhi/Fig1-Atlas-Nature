@@ -1,0 +1,47 @@
+{
+ "id": "PMC10874430",
+ "pmcid": "PMC10874430",
+ "doi": "10.1038/s41467-024-45722-0",
+ "pmid": 38368437,
+ "title": "Genetic control of thermomorphogenesis in tomato inflorescences",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Feb 17;15:1472. doi: 10.1038/s41467-024-45722-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-45722-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10874430/",
+ "caption": "a Fruit phenotypes (left) and fruit weight (right) of Solanum lycopersicum var. cerasiforme LA1310 (CC) and S. lycopersicum Moneymaker (MM) under normal temperature (NT) and high temperature (HT) conditions in the field. Scale bars, 1 cm. b Inflorescence branch number of CC and MM under NT and HT conditions. c Ratio of inflorescence branch number for CC and MM plants between HT and NT conditions. d Fruit number per truss of CC and MM plants under NT and HT conditions. e Inflorescence phenotypes (left) and quantification (right) of inflorescence branch number of ST082 and MM plants. Scale bars, 1 cm. f Ratio of inflorescence branch number of ST082 and MM plants between HT and NT conditions. g Detailed view of the SNP ratio on chromosome 2. h Inflorescence branch number of near-isogenic lines (NILs) under NT and HT conditions. NIL-MIB2ST082 and NIL-mib2MM harbor the ST082 and Moneymaker (MM) genotypes at MIB2, respectively. i Fruit weight of the NILs under NT and HT conditions. j Allele frequencies of qMIB2 in accessions classified as S. pimpinellifolium accessions (PIM), S. lycopersicum var. cerasiforme accessions (CER), and big-fruited S. lycopersicum accessions (BIG). N, number of accessions. k Fruit weight of big-fruited S. lycopersicum accessions with qMIB2ST082 or qmib2MM. Data in (a, c, d, f, i, k) were compared by two-tailed Student’s t-test, **, p < 0.01; n.s. no significant difference (p > 0.05). Values in (a, d) are means ± SEM. Box edges in (c, f, i, k) represent the 0.25 and 0.75 quantiles, and the bold lines indicate median values. Whiskers indicate 1.5 times the interquartile range, the bar ranges the minimum to maximum observations. n in (a, c, d, f, i, k) = number of plants. N in (b, e, h, j) = number of inflorescences. Source data are provided as a Source Data file.",
+ "caption_title": "Identification and characterization of qMIB2.",
+ "abstract": "Understanding how plants alter their development and architecture in response to ambient temperature is crucial for breeding resilient crops. Here, we identify the quantitative trait locus qMULTIPLE INFLORESCENCE BRANCH 2 (qMIB2), which modulates inflorescence branching in response to high ambient temperature in tomato (Solanum lycopersicum). The non-functional mib2 allele may have been selected in large-fruited varieties to ensure larger and more uniform fruits under varying temperatures. MIB2 gene encodes a homolog of the Arabidopsis thaliana transcription factor SPATULA; its expression is induced in meristems at high temperature. MIB2 directly binds to the promoter of its downstream gene CONSTANS-Like1 (SlCOL1) by recognizing the conserved G-box motif to activate SlCOL1 expression in reproductive meristems. Overexpressing SlCOL1 rescue the reduced inflorescence branching of mib2, suggesting how the MIB2–SlCOL1 module helps tomato inflorescences adapt to high temperature. Our findings reveal the molecular mechanism underlying inflorescence thermomorphogenesis and provide a target for breeding climate-resilient crops.",
+ "n_figs": 5,
+ "quote": "Allele frequencies of qMIB2 in accessions classified as S. pimpinellifolium accessions (PIM), S. lycopersicum var. cerasiforme accessions (CER), and big-fruited S. lycopersicum accessions (BIG)",
+ "role": "headline-result",
+ "role2": "discovery-screen",
+ "role_confidence": 0.6,
+ "claim": "A trait's environmental sensitivity differs between two genotypes, is mapped to a single locus, confirmed in near-isogenic lines, and linked to a variant selected during domestication.",
+ "layout": "11 panels (a–k), plots dominate, flows from phenotype comparison to mapping to allele frequency",
+ "tags": [
+  "environmental-response-qtl",
+  "genotype-by-environment",
+  "bulked-segregant-mapping",
+  "near-isogenic-validation",
+  "domestication-selection"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "micrograph/photo"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense multi-panel data figure labelled a–k. It opens with photographs of fruit trusses and inflorescences from two genotypes at normal and high temperature, beside bar and box plots of fruit weight, branch number and fruit count, each with p-values. The middle panels show a mapping step: a SNP-ratio line plot across one chromosome with a sharp peak labelled qMIB2. Near-isogenic line panels follow, using stacked bars of branch-number classes and violin plots of fruit weight for the two alleles under both temperatures. The last panels show allele frequency stacked bars across wild, intermediate and big-fruited accessions, and a violin plot of fruit weight by allele. Blue marks normal temperature and red marks high temperature. The eye goes first to the photos and the colourful stacked bars.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10874430.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10874430.webp",
+ "img": "cc-by"
+}

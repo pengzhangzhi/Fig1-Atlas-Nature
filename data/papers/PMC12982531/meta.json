@@ -1,0 +1,50 @@
+{
+ "id": "PMC12982531",
+ "pmcid": "PMC12982531",
+ "doi": "10.1038/s41467-026-68984-2",
+ "pmid": 41644560,
+ "title": "Stabilized real-time Brillouin microscopy reveals fractal organization of protein condensates in living cells",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Feb 5;17:2387. doi: 10.1038/s41467-026-68984-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-68984-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12982531/",
+ "caption": "A Left panel: Brillouin spectrum of a material, characterized by a frequency shift (νB, green dotted lines) and linewidth (ΓB, violet arrows). Right panel: Brillouin spectrum detected through a VIPA. ASN: Anti-Stokes Brillouin peak, dispersion order N; SN+1: Stokes Brillouin peak, dispersion order N + 1; FSR: Free Spectral Range. In a standard double-VIPA BM, Rayleigh signals are blocked (shaded blue rectangles) and only the Brillouin peaks are acquired. B Upper panel: SK-N-BE cell imaged with fluorescence (HOECHST-stained nucleus in blue, GFP tagged TDP-43 protein in green), brightfield and Brillouin microscopy. Brillouin spectra (right) show the presence of drifts that irremediably alter the data (red stripes in the image, i.e., yellow and orange Brillouin spectra on the right) and cause Rayleigh spillover, saturating camera signal. Scale bar = 5 µm. These experiments were repeated several times with consistent results. Lower panel: data acquisition workflow in a standard BM, based on frequent and manual realignments of the spectrometer20,23 every T ~ 10–30 min. C Upper panel: standard BM (blue) equipped with our EOM-BM insertions (red). Inputs to the EOM (element e) are the laser signal (a) and a microwave source (f); its output is an optical signal shifted in frequency and injected into the collection fiber together with sample Brillouin signal (from d). The setup is governed by an additional custom-developed software that governs EOM frequency, performs automatic pixel-GHz calibrations and executes the closed-loop feedback control. Right dotted insert: water spectra obtained with our EOM-BM. (B): Brillouin signals from the sample; (M): EOM Anti-Stokes and Stokes signals, at νEOM and FSR-νEOM respectively (here, νEOM = 13 GHz). EOM peaks act as a reference, replacing the Rayleigh signals and allowing to quantify temporal drifts (green and pink spectra, acquired at T = 5’ difference). Lower panel: data acquisition workflow of our EOM-BM setup: the system is calibrated with known frequencies given by the EOM; the EOM control loop automatically compensates for thermal drifts every T ~ 10–30 min, replacing manual adjustments. This ensured that Brillouin data remained stable for days in a user-independent workflow. Source data are provided as Source Data file.",
+ "caption_title": "Implementation of an Electro-Optic Modulator (EOM) source in an existing standard Brillouin Microscope (BM).",
+ "abstract": "Mechanical alterations of protein condensates are increasingly recognized in the etiology of several neurodegenerative diseases, yet their characterization remains technically challenging. Although Brillouin microscopy could offer a promising solution, its use is hindered by instrumental instabilities demanding frequent adjustments and manual calibrations with reference materials. Here, we present an enhanced Brillouin Microscope that incorporates an electro-optic modulator, serving simultaneously as frequency reference, spectrometer calibrator, and temporal stabilizer. This integration enables robust, real-time spectral stability over multiple days in a fully automated workflow. Using this system, we quantify Brillouin shifts of several protein condensates in living cells and validate our findings with FRAP. The correlation between techniques reveals a fractal internal architecture of the condensates, providing important insights into their physical nature while probing the mechanical behavior of entire compartments containing multiple protein species. Our method offers a unique framework for distinguishing physiological from pathological condensates, paving the way for long-term, user-independent, high-precision mechanical measurements in living cells.",
+ "n_figs": 7,
+ "quote": "EOM peaks act as a reference, replacing the Rayleigh signals and allowing to quantify temporal drifts",
+ "role": "tool-validation",
+ "role2": "gap-framing",
+ "role_confidence": 0.6,
+ "claim": "Adding a built-in frequency reference to a standard instrument turns a drift-prone, manually recalibrated workflow into an automated, closed-loop one that stays stable.",
+ "layout": "3 panels: spectra top-left, standard-workflow top-right, bottom instrument schematic with flowchart; blue vs red contrast",
+ "tags": [
+  "brillouin-microscopy",
+  "closed-loop-calibration",
+  "instrument-drift-correction",
+  "electro-optic-modulator",
+  "method-development"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "micrograph/photo",
+  "flow/consort diagram"
+ ],
+ "style": [
+  "colorful",
+  "data-dense",
+  "text-heavy"
+ ],
+ "description": "Three-part figure. Panel A shows two Brillouin spectra: the idealized Stokes and anti-Stokes peaks on either side of the Rayleigh peak, and the same signal as detected through a VIPA, with blue shaded bands marking the blocked Rayleigh orders. Panel B shows a cell in fluorescence, brightfield and a Brillouin shift map with red stripes where drift corrupts the data. A spectra plot marks the drift and camera saturation. Beneath it, a blue-outlined flowchart shows the standard workflow: manual alignment, manual calibration, acquisition, drift, and a loop back. Panel C is a red-and-blue optical layout of the added modulator components, with a water spectrum inset showing stable reference peaks. A red flowchart below shows the automated feedback loop. Blue stands for the standard setup and red for the new additions.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12982531.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12982531.webp",
+ "img": "cc-by"
+}

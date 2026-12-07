@@ -1,0 +1,48 @@
+{
+ "id": "PMC13590505",
+ "pmcid": "PMC13590505",
+ "doi": "10.1038/s41467-026-76928-z",
+ "pmid": 42764332,
+ "title": "TTC33 forms a complex with WDR61 and PHF5A to recruit factors relevant to genomic integrity",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Aug 21;17:9984. doi: 10.1038/s41467-026-76928-z",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-76928-z",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590505/",
+ "caption": "a Genomic alignment of the TTC33 and surrounding PRKAA1 and PTGER4 loci derived from various vertebrate species (displayed using the ECR Browser suite59). In the human genome the gene is located on chromosome 5 (the genome assembly and coordinates are indicated on the figure). b Assessment of evolutionary conservation of the human TTC33 protein sequence. At the bottom is shown an example of multiple sequence alignment of TTC33 proteins from twelve species representing various vertebrate classes. The top graph displays the evolutionary conservation of each amino acid in the human TTC33 protein sequence based on the analysis of 300 vertebrate sequences. The number of identical residues was calculated and expressed as a fraction of the total. The position of the putative NLS and structural TPR1-2-3-4 motifs is shown. c Schematic representation of 12 vertebrate TTC33 proteins shown in (b). TPR motifs were detected using TPRpred62–64, and are color-coded according to the p-value range, which indicates the likelihood of adopting a TPR fold. Nuclear localization signal (NLS) sequences were detected using NLS mapper60. Source data are provided as a Source Data file.",
+ "caption_title": "TTC33 is conserved in bony vertebrates.",
+ "abstract": "The functions of many human proteins remain unknown, highlighting major gaps in our understanding of cellular biology. TTC33 is an evolutionarily conserved tetratricopeptide repeat (TPR) protein expressed across human tissues, whose molecular role is not defined. Here we identify the TTC33 partners using comparative label-free mass spectrometry. The TTC33-associated network (TAN) comprises WDR61, CCDC97, UNG1/2, PP2A-B55α, PHF5A, and components of the SF3B U2 spliceosomal complex. Using a combination of biochemical assays, structural modeling and molecular dynamics we show that TTC33 directly recruits WDR61 and PHF5A to assemble into a trimeric core complex (TANC), which then forms distinct interactions with either UNG1/2 or SF3B–CCDC97. Somatic TTC33 mutations at key TANC interface residues reduce complex stability and weaken the interaction network. We further show that WDR61 stabilizes TTC33 by protecting it from proteolytic degradation. Loss of network components induces genomic instability and activates DNA damage markers, including γH2AX and p53 phosphorylation.",
+ "n_figs": 10,
+ "quote": "Assessment of evolutionary conservation of the human TTC33 protein sequence.",
+ "role": "system-qualification",
+ "role2": null,
+ "role_confidence": 0.6,
+ "claim": "The studied entity is evolutionarily conserved across vertebrates, with preserved gene structure, a repeat-domain architecture and localization signal, which justifies investigating its function.",
+ "layout": "3 stacked panels: genomic conservation tracks, sequence conservation plot with alignment, per-species domain schematic",
+ "tags": [
+  "evolutionary-conservation",
+  "orthologs-alignment",
+  "uncharacterized-protein",
+  "domain-architecture",
+  "motivating-function-study"
+ ],
+ "panel_mix": [
+  "sequence/alignment",
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Three stacked panels show that one gene and its protein are conserved across vertebrates. Panel a is a genome-browser comparison. A gene-model strip with three neighbouring loci sits above eleven species rows of conservation traces, shaded by element type (coding, UTR, intergenic, intronic, repeats). Conservation peaks line up with the exons, and the traces get noisier in mammals. Panel b has a per-residue conservation line plot over the protein length. Coloured boxes mark the repeat motifs and a localization signal. Below it is a red-and-white multiple sequence alignment of twelve species, with a consensus row. Panel c has twelve horizontal bars, one per species, with colour-coded repeat blocks and small cyan signal segments. A legend gives the p-value ranges. The eye goes first to the colourful conservation tracks at the top, then to the brick-red repeat blocks.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13590505.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13590505.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "PMC11053090",
+ "pmcid": "PMC11053090",
+ "doi": "10.1038/s41467-024-47885-2",
+ "pmid": 38670952,
+ "title": "Probing the surface charge of condensates using microelectrophoresis",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Apr 26;15:3564. doi: 10.1038/s41467-024-47885-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-47885-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11053090/",
+ "caption": "a Experimental design of the microelectrophoresis setup for coacervates, consisting of a µ-channel slide containing electrodes connected to a direct current power source. b Brightfield microscopy images of K10/D10 coacervates in an electric field of 3.84 V cm−1, the droplets move towards the cathode. c Displacement of K10/D10 coacervates over time, number at droplet trace indicates its radius in µm. d Average velocity of K10/D10 coacervates (n = 160 individual droplets) in an electric field of 3.84 V cm−1 plotted against their radius. The measured velocities were fitted to a linear equation. e ζ-potential distributions of K10/D10 coacervates determined by the Smoluchowski equation and Eq. 2. f A closer look at the ζ-potential distribution obtained from Eq. 2. g Electrophoretic mobility of K30/D30 coacervates at 0 M (n = 369 individual droplets) and 0.30 M (n = 314 individual droplets) sodium chloride. h ζ-potential distributions of K30/D30 droplets determined by Eq. 2. The following parameters were used for calculations: ηs = 0.89 mPa·s, ηd = 37 mPa·s and κ−1 = 1.4 nm for K10/D10, ηd = 130 mPa·s and κ−1 = 1.4 nm for K30/D30 coacervates, and ηd = 110 mPa·s and κ−1 = 0.5 nm for 0.30 M added NaCl. Coacervates consist of 5 mM Kn and Dn (monomer concentrations) in 50 mM Tris pH 7.4 buffer. Velocities (d, g) were fitted with a linear equation, and the slope was used to determine the ζ-potential, as described in the Supporting information. Distributions in (e, f, h) are fitted with a Gaussian probability density function, and the mean µ and standard deviation σ are shown in the plots. An overview of the fits, sample sizes and statistics can be found in Supplementary Table 3. Source data are provided as a Source Data file.",
+ "caption_title": "Microelectrophoresis of coacervates shows a size-dependent velocity.",
+ "abstract": "Biomolecular condensates play an important role in cellular organization. Coacervates are commonly used models that mimic the physicochemical properties of biomolecular condensates. The surface of condensates plays a key role in governing molecular exchange between condensates, accumulation of species at the interface, and the stability of condensates against coalescence. However, most important surface properties, including the surface charge and zeta potential, remain poorly characterized and understood. The zeta potential of coacervates is often measured using laser doppler electrophoresis, which assumes a size-independent electrophoretic mobility. Here, we show that this assumption is incorrect for liquid-like condensates and present an alternative method to study the electrophoretic mobility of coacervates and in vitro condensate models by microelectrophoresis and single-particle tracking. Coacervates have a size-dependent electrophoretic mobility, originating from their fluid nature, from which a well-defined zeta potential is calculated. Interestingly, microelectrophoresis measurements reveal that polylysine chains are enriched at the surface of polylysine/polyaspartic acid complex coacervates, which causes the negatively charged protein ɑ-synuclein to adsorb and accumulate at the interface. Addition of ATP inverts the surface charge, displaces ɑ-synuclein from the surface and may help to suppress its interface-catalyzed aggregation. Together, these findings show how condensate surface charge can be measured and altered, making this microelectrophoresis platform combined with automated single-particle tracking a promising characterization technique for both biomolecular condensates and coacervate protocells.",
+ "n_figs": 4,
+ "quote": "Microelectrophoresis of coacervates shows a size-dependent velocity.",
+ "role": "tool-validation",
+ "role2": "headline-result",
+ "role_confidence": 0.6,
+ "claim": "A new measurement setup works as designed, and tracking many individual objects reveals a size-dependent velocity that yields a well-defined, narrowly distributed surface property, unlike the prior standard method.",
+ "layout": "8 panels: setup schematic and image series on top, plots below, left-to-right",
+ "tags": [
+  "microelectrophoresis",
+  "single-particle-tracking",
+  "size-dependent-velocity",
+  "method-validation",
+  "surface-charge-measurement"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Panel a is a cyan-and-purple schematic of the setup. It shows a top view of a channel slide with electrodes and a field arrow E, a side view of the chamber, and a zoomed cartoon of one droplet. Panel b is a four-frame brightfield time series (0 to 1.5 s). Grey droplets carry blue circles marking their earlier positions and drift along the field. Panel c plots displacement against time as straight lines, one per droplet radius, in a blue gradient. Panel d shows velocity rising linearly with radius. Panel e compares two ζ-potential histograms: a broad one from the conventional equation and a sharp spike from the new equation. Panel f zooms in on the narrow peak. Panels g and h compare two salt conditions, with steeper lines and a lower ζ-potential at high salt. The purple and blue Gaussian fits and the data-dense plots draw the eye first.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11053090.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11053090.webp",
+ "img": "cc-by"
+}

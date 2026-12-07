@@ -1,0 +1,47 @@
+{
+ "id": "PMC10511404",
+ "pmcid": "PMC10511404",
+ "doi": "10.1038/s41467-023-41519-9",
+ "pmid": 37730757,
+ "title": "Glycerol contributes to tuberculosis susceptibility in male mice with type 2 diabetes",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Sep 20;14:5840. doi: 10.1038/s41467-023-41519-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-41519-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10511404/",
+ "caption": "a Mice were injected with streptozotocin (STZ, 150 mg/kg) 4 weeks after starting a high fat diet (HFD, 60% kcal % fat) and infected with ~100 CFU Mtb Erdman by aerosol 4 weeks after STZ treatment. Comparison was made with mice fed HFD or control diet (CD) without STZ treatment, and mice on control diet treated with STZ. Graphic created with BioRender.com. b Body weight was measured weekly during the experiment (n = 6 mice). c Body weight at the time of infection (n = 6 mice). d Non-fasting blood glucose was quantified biweekly (n = 15 mice). e Non-fasting blood glucose levels at the time of infection (n = 13 mice for STZ and n = 15 mice for the others). f Insulin levels in plasma 8 weeks p.i. (n = 12 mice for CD, n = 11 mice for STZ and HFD-STZ and n = 10 mice for HFD) g Glucose tolerance test (GTT) (n = 6 mice for CD and HFD and n = 7 mice for STZ and HFD-STZ) and (h) insulin tolerance test (ITT) (n = 13 mice for HFD, n = 12 mice for CD and HFD-STZ and n = 11 mice for STZ) were performed 6 weeks p.i. Area under the curve (AUC) was calculated for the first 30 min for ITT (middle) or for the total for both GTT and ITT (right). Data are expressed as mean ± SD. The experiments were repeated at least twice. Statistical analysis was performed by One-Way ANOVA, *P < 0.05, **P < 0.01 and ***P < 0.001 (p-value from left to right = (c): 0.0210, 0.0026, 0.0007; (e): all < 0.0001; (f): 0.0305, < 0.0001, < 0.0001; (g): all < 0.0001; (h): 0.0489). Source data are provided as a Source Data file.",
+ "caption_title": "Streptozotocin combined with high fat diet mirrors human type 2 diabetes.",
+ "abstract": "Diabetes mellitus increases risk for tuberculosis disease and adverse outcomes. Most people with both conditions have type 2 diabetes, but it is unknown if type 1 and type 2 diabetes have identical effects on tuberculosis susceptibility. Here we show that male mice receiving a high-fat diet and streptozotocin to model type 2 diabetes, have higher mortality, more lung pathology, and higher bacterial burden following Mycobacterium tuberculosis infection compared to mice treated with streptozotocin or high-fat diet alone. Type 2 diabetes model mice have elevated plasma glycerol, which is a preferred carbon source for M. tuberculosis. Infection studies with glycerol kinase mutant M. tuberculosis reveal that glycerol utilization contributes to the susceptibility of the type 2 diabetes mice. Hyperglycemia impairs protective immunity against M. tuberculosis in both forms of diabetes, but our data show that elevated glycerol contributes to an additional adverse effect uniquely relevant to type 2 diabetes.",
+ "n_figs": 5,
+ "quote": "Streptozotocin combined with high fat diet mirrors human type 2 diabetes.",
+ "role": "system-qualification",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "The experimental animal model reproduces the key physiological hallmarks of the target condition, so later infection results can be trusted.",
+ "layout": "8 panels, timeline schematic top-left, data plots in rows, group comparison throughout",
+ "tags": [
+  "mouse-model-validation",
+  "diet-plus-chemical-induction",
+  "metabolic-phenotyping",
+  "model-fidelity",
+  "infection-susceptibility"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Panel a is a horizontal timeline arrow marking high-fat diet start at -8 weeks, streptozotocin injection at -4 weeks, and aerosol bacterial infection at week 0 with a mouse icon, ending in harvest at 8 weeks. The remaining panels are quantitative plots comparing four colour-coded groups: control diet (black), STZ (blue), high-fat diet (green) and combined HFD-STZ (red). Line plots show body weight and blood glucose over weeks. Bar-and-dot plots show body weight, glucose and insulin at set time points. The bottom rows show glucose and insulin tolerance curves next to their area-under-the-curve bar charts. Significance brackets and asterisks mark group differences. The eye goes first to the timeline, then to the colourful scatter bars.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10511404.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10511404.webp",
+ "img": "cc-by"
+}

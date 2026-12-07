@@ -1,0 +1,47 @@
+{
+ "id": "PMC10786904",
+ "pmcid": "PMC10786904",
+ "doi": "10.1038/s41467-024-44775-5",
+ "pmid": 38216557,
+ "title": "Spatiotemporal imaging and shaping of electron wave functions using novel attoclock interferometry",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jan 12;15:497. doi: 10.1038/s41467-024-44775-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-44775-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10786904/",
+ "caption": "a Common attoclock geometry constructed by multicycle 400 nm circular fields. The time-dependent rotating barriers formed by 400 nm circular fields are depicted. The time-to-angle mapping is given. b Measured PMD of strong-field ionization of Ar atoms on x–z polarization plane in 400 nm attoclock geometry. The emission angle θ is defined as the angle between the direction of the final momentum p and +z axis. c Temporal evolution of the two-color field configuration in the novel attoclock geometry, where a weak linearly polarized field at 800 nm along z direction is added to perturb the attoclock established by 400 nm circular fields. For times separated by one 400 nm optical cycle T400, the perturbative 800 nm field points to opposite direction, thus leading to opposite modulation on the barrier, as depicted in the lower panel. Here, the barriers at times of t = 0 (T400) and t = 0.25T400 (1.25T400) which correspond to the situations of θ = 270° and θ = 0°, respectively, are exemplified. They are manipulated by the fundamental field in parallel and perpendicular directions, respectively. The black lines show the unperturbed potential curves along z direction, while the red and blue dashed lines represent the oppositely modulated potential curves by the fundamental field at times separated by one 400 nm cycle. Varying the relative phase between two colors, the polarization configuration remains unchanged, whereas the perturbative field strength at the ionization time changes. d Measured two-color phase-integrated PMD on x–z polarization plane in two-color attoclock geometry.",
+ "caption_title": "Schematic illustration of two-color attoclock interferometry.",
+ "abstract": "Electrons detached from atoms by photoionization carry valuable information about light-atom interactions. Characterizing and shaping the electron wave function on its natural timescale is of paramount importance for understanding and controlling ultrafast electron dynamics in atoms, molecules and condensed matter. Here we propose a novel attoclock interferometry to shape and image the electron wave function in atomic photoionization. Using a combination of a strong circularly polarized second harmonic and a weak linearly polarized fundamental field, we spatiotemporally modulate the atomic potential barrier and shape the electron wave functions, which are mapped into a temporal interferometry. By analyzing the two-color phase-resolved and angle-resolved photoelectron interference, we are able to reconstruct the spatiotemporal evolution of the shaping on the amplitude and phase of electron wave function in momentum space within the optical cycle, from which we identify the quantum nature of strong-field ionization and reveal the effect of the spatiotemporal properties of atomic potential on the departing electron. This study provides a new approach for spatiotemporal shaping and imaging of electron wave function in intense light-matter interactions and holds great potential for resolving ultrafast electronic dynamics in molecules, solids, and liquids.",
+ "n_figs": 5,
+ "quote": "a weak linearly polarized field at 800 nm along z direction is added to perturb the attoclock established by 400 nm circular fields",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "A weak perturbing field added to a rotating-field probe modulates a time-dependent barrier in opposite ways one cycle apart, creating an interferometer that maps time to angle.",
+ "layout": "4 panels: top timeline strip, 3D potential schematics below, two heatmaps right",
+ "tags": [
+  "attoclock-interferometry",
+  "two-color-fields",
+  "time-to-angle-mapping",
+  "electron-wave-function-shaping",
+  "strong-field-ionization"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Panel a is a horizontal timeline from 0 to 1.25 T400. Along it sit funnel-shaped 3D potential-barrier icons, red and blue, that tilt as time passes. Below each icon is a red emission angle (270°, 0°, 90°, 180°), and a bracket labelled 'Temporal interferometry' links two times one cycle apart. Panel b, top right, is a rainbow-coloured momentum-distribution map with concentric isotropic rings. It carries an angle θ arrow and a circular-rotation arrow. Panel c, bottom left, has two stacked time axes for the two relative phases, φ=0 and φ=0.5π, with red and blue arrows for the weak and strong fields. Beneath them, two 3D boxes show barrier funnels and potential curves for θ=270° and θ=0°. Panel d, bottom right, is a second momentum map with ring structure that is not uniform. The eye goes first to the colourful funnel icons and the rainbow ring maps.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10786904.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10786904.webp",
+ "img": "cc-by"
+}

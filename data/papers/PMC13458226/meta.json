@@ -1,0 +1,48 @@
+{
+ "id": "PMC13458226",
+ "pmcid": "PMC13458226",
+ "doi": "10.1038/s41467-026-74993-y",
+ "pmid": 42373672,
+ "title": "Transcriptome analysis in osteoarthritis primary tissues identifies high-confidence effector genes",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Jun 29;17:8128. doi: 10.1038/s41467-026-74993-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-74993-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13458226/",
+ "caption": "Violin plots and the regional association plot shown are schematic illustrations of cis-/trans-eQTL and colocalization analyses and do not represent real data. Created in BioRender. Katsoula, G. (2026) https://BioRender.com/e38p648.",
+ "caption_title": "Study design.",
+ "abstract": "Osteoarthritis, a whole-joint degenerative disorder, is a major public health burden that affects nearly 600 million individuals worldwide, with no disease-modifying treatment. Molecular profiling of relevant tissues is crucial for understanding the biology of disease development. Here, we generate a comprehensive map of cis- and trans- transcriptional regulation in disease-relevant primary tissues from knee osteoarthritis patients: macroscopically intact (low-grade, n = 261) and degenerated (high-grade, n = 212) cartilage, synovium (n = 277), and fat pad (n = 92). We identify 10,166 unique expression quantitative trait loci (eQTL)-associated genes, 61.1% of which have not been reported in previous osteoarthritis eQTL studies, and uncover cartilage grade-specific genetic regulation. Using the largest osteoarthritis genome-wide association study to date, we find colocalization evidence with 136 genes and prioritize 45 high-confidence effector genes. At colocalizing loci, osteoarthritis risk alleles are associated with increased expression of genes involved in chondrogenic and hypertrophic signaling and decreased expression of genes encoding regulatory and modulatory components of these pathways. By integrating the eQTL maps with functional data, we delineate regulatory architectures for osteoarthritis risk variants, including promoter-enhancer loops and transcription factor binding effects. Finally, we provide directional evidence highlighting drugs targeting LGALS3 and SMAD7 as repurposing opportunities for osteoarthritis treatment.",
+ "n_figs": 5,
+ "quote": "Violin plots and the regional association plot shown are schematic illustrations of cis-/trans-eQTL and colocalization analyses and do not represent real data.",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.93,
+ "claim": "A patient cohort is sampled across several disease-relevant tissues, then passed through a defined sequence of association mapping, integration and prioritization analyses to yield a short list of candidate genes.",
+ "layout": "3 panels: cohort and tissues on top, mapping bottom-left, integration pipeline bottom-right; flows downward",
+ "tags": [
+  "study-design",
+  "multi-tissue-cohort",
+  "eqtl-mapping",
+  "colocalization",
+  "effector-gene-prioritization"
+ ],
+ "panel_mix": [
+  "schematic",
+  "flow/consort diagram",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "A rounded-box overview in purple tones with three sections. The top section runs left to right. It starts with silhouettes of the patient cohort (N=320) and an arrow to a knee joint. The joint leads to boxed tissue types with sample sizes: low-grade and high-grade cartilage, synovium and fat pad. A large arrow then points to the sequencing assays, RNA-seq plus whole-genome sequencing. The bottom-left section explains cis- and trans-eQTL mapping. Each has a gene-arrangement diagram with a distance threshold and a schematic violin plot of expression by genotype. The bottom-right section is a flow. It starts with a colocalization analysis (a regional association plot) and branches to druggability analysis and drug repurposing. It also branches to effector gene prioritization, which draws on functional evidence icons (Hi-C map, mouse knockout, human disease) and a causal inference diagram. It ends at a highlighted '45 prioritized effector genes' box.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13458226.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13458226.webp",
+ "img": "cc-by"
+}

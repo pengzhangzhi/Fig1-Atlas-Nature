@@ -1,0 +1,48 @@
+{
+ "id": "PMC13812442",
+ "pmcid": "PMC13812442",
+ "doi": "10.1038/s41467-026-78938-3",
+ "pmid": 43099082,
+ "title": "CryoET imaging reveals that mitotic spindles are locally organized by microtubule density and Eg5 activity",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Oct 29;17:12051. doi: 10.1038/s41467-026-78938-3",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-78938-3",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812442/",
+ "caption": "A Reconstruction of microtubule trajectories from serial-section, resin-embedded electron tomography of a metaphase HeLa spindle (Kiewsiz et al. 2022). Microtubules are categorized by distance from either pole. Top: microtubules within 2 µm of the left (purple) or right (yellow) pole. Bottom: microtubules >2 µm from either pole (gray). B Density of microtubules within 2 µm of the left pole (purple), within 2 µm of the right pole (yellow), and more than 2 µm away from either pole (gray). C Cross-sections of microtubule reconstructions taken orthogonal to the spindle axis at (−3 µm, −1 µm, 1 µm, 3 µm) from the center of the two poles. D Comparison of bulk polarity measured by second harmonic with a model where the polarity of each microtubule in the plastic reconstructions is assigned to the nearest spindle pole. Left: Representative simultaneous images of GFP::α-tubulin and second harmonic signal in metaphase HeLa cells. Right: Bulk polarity in the spindle predicted by the nearest-pole-model (red) and calculated from the second harmonic data binned along the spindle axis (black), Polarity\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$=\\alpha \\sqrt{\\frac{{SHG}-\\beta {\\rho }_{{tub}}}{{\\rho }_{{tub}}^{2}}}$$\\end{document}=αSHG−βρtubρtub2, where \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\rho }_{{tub}}$$\\end{document}ρtub is the density of tubulin, SHG is the second harmonic intensity, and the αα and ββ constants are set by the spindle boundary conditions as previously described and validated68. N = 15 cells, Error Bars: Standard error of the mean.",
+ "caption_title": "A model assigning microtubule polarity by the nearest pole cannot explain the spatial distribution of spindle bulk polarity.",
+ "abstract": "When eukaryotic cells divide, a mitotic spindle, composed of microtubule filaments interacting with molecular motors, self-assembles and is responsible for aligning and segregating chromosomes to the opposite daughter cells. Recent structural studies revealed that spindles are composed of short microtubules that do not span the full pole-to-chromosome distance. It remains unclear how these short, disconnected microtubules collectively assemble a bipolar spindle. Using cryo-electron tomography to map microtubule polarity in human spindles, we find that microtubules organize with consistent 8 nm wall-to-wall spacing. Spacing scales inversely with local microtubule density, consistent with organization by density-driven steric interactions, analogous to liquid crystal ordering. We find that the Eg5 motor establishes local antiparallel overlap independently of spindle bipolarity, while a balance of Eg5 and dynein regulates microtubule density to maintain spindle architecture. Together, these findings reveal the mesoscale principles by which cells build complex, self-healing cellular architectures from nanoscale building blocks.",
+ "n_figs": 6,
+ "quote": "A model assigning microtubule polarity by the nearest pole cannot explain the spatial distribution of spindle bulk polarity.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.55,
+ "claim": "A simple rule assigning each filament's orientation by its nearest anchor point predicts a polarity profile that clearly mismatches measured bulk polarity, so the rule fails.",
+ "layout": "4 panels: reconstruction and density plot left, cross-sections right, model-vs-experiment plot bottom",
+ "tags": [
+  "electron-tomography",
+  "microtubule-polarity",
+  "model-falsification",
+  "spindle-architecture",
+  "second-harmonic-imaging"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Panel A shows two stacked 3D reconstructions of filament trajectories along a horizontal axis. The top reconstruction is coloured purple on the left and yellow on the right, for filaments near each of the two poles. The bottom one is dense gray, for filaments of unknown orientation. Four black planes mark the slice positions. Panel B plots filament count against axis position: purple and yellow peaks at the two ends, and a broad black two-humped curve in between. Panel C stacks four dot-cloud cross-sections, mostly gray, with purple dots dominating the left slices and yellow dots dominating the right. Panel D pairs a fluorescence image with a second-harmonic image of a cell. Beside them a plot compares a sigmoidal red model curve with black measured points with error bars, which decline gradually. A small inset cartoon shows the nearest-pole assignment.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13812442.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13812442.webp",
+ "img": "cc-by"
+}

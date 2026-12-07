@@ -1,0 +1,49 @@
+{
+ "id": "PMC13722698",
+ "pmcid": "PMC13722698",
+ "doi": "10.1038/s41467-026-79013-7",
+ "pmid": 42963376,
+ "title": "A multimeric pore complex in the poxvirus core revealed by integrative structural analysis",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Oct 30;17:11292. doi: 10.1038/s41467-026-79013-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-79013-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13722698/",
+ "caption": "Tomogram slices showing a central (a) and top (b) view of an intact VACV core during early transcription. c Tomogram slice showing a central view of a ruptured VACV core during early transcription, with filamentous density (beige arrowhead), possibly DNA, exiting the core. d STA maps of the palisade components. The top and middle rows show the STA structure of the pore complex, surrounded by six A10 trimers, with the top view on the left and the side view on the right. The STA map (top) shows central slices, while the iso-surface representation (middle) shows the full top view (left) and a side view cut through the center of the pore complex (right). The bottom row shows iso-surface representations of the STA structures of the pore complex (left) and the A10 trimer (right). The complex forms a portal-like structure approximately 15 nm in diameter and 20 nm in height. e A 3D view of the in vitro transcribing VACV core organization, showing the pore complex (dark orange) and A10 trimers (blue) forming the palisade layer, together with the segmented core wall (purple), inner layer (light blue), and internal genome (beige). The enlarged image in the top-left corner shows details of the pore complex surrounded by A10 trimers. Scale bars: 100 nm (a–c), 15 nm (d).",
+ "caption_title": "Organization of the VACV core during transcription in vitro, as revealed by tomography.",
+ "abstract": "It has long been known that poxviruses transcribe more than a hundred early mRNAs within their viral core, yet how these transcripts exit the core remains unknown. Here, we combine cryo-electron tomography with deep-learning-based particle picking, subtomogram averaging, cross-linking mass spectrometry, and AlphaFold3 modeling to resolve the molecular architecture of a long-sought pore within the poxvirus core. The pore is formed by a heteromeric assembly of the viral proteins E8, E6, and L3, which together create a hollow hexameric tube spanning both the core wall and the surface-exposed palisade layer. Within the pore channel, we observe a rod-like density consistent with the viral RNA helicase I8, which may contribute to the release of the newly synthesized viral mRNAs from the core. We further observe a state of the pore lacking the outer and basal rings under transcription conditions. Together, our findings identify the structure and dynamics of a candidate mRNA-release pore within the surface layer of a double-stranded DNA virus and suggest that it may form part of the poxvirus transcription machinery.",
+ "n_figs": 7,
+ "quote": "The complex forms a portal-like structure approximately 15 nm in diameter and 20 nm in height.",
+ "role": "headline-result",
+ "role2": "system-qualification",
+ "role_confidence": 0.6,
+ "claim": "Imaging an intact assembly under working conditions reveals a previously unresolved portal-like complex embedded in its surface lattice, resolved to molecular detail and placed in context.",
+ "layout": "5 panels: three image slices on top, averaged maps bottom-left, annotated 3D render bottom-right",
+ "tags": [
+  "cryo-electron-tomography",
+  "subtomogram-averaging",
+  "viral-core-pore",
+  "in-situ-architecture",
+  "structure-in-context"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "molecular structure",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "3d-render"
+ ],
+ "description": "Top row: three grayscale tomogram slices of a single brick-shaped particle. Panel a is a central view of an intact particle, panel b is a top view with a honeycomb-like surface lattice, and panel c is a ruptured particle with filaments leaking out. Coloured arrowheads mark the layers and components, and scale bars are included. Bottom left (d): subtomogram-average slices in top and side view, then orange and blue iso-surface renderings of a central hollow tube ringed by six blue trimers. These carry dimension arrows for 15, 20 and 30 nm. Bottom right (e): a large cutaway 3D render of the whole particle. Orange pore complexes are scattered across a dense blue palisade, over a purple wall, a cyan inner layer and a grey genome. An inset zooms on one pore, and a colour legend sits at the lower right. The eye goes first to the large orange-and-blue render.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13722698.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13722698.webp",
+ "img": "cc-by"
+}

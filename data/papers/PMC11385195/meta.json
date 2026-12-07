@@ -1,0 +1,49 @@
+{
+ "id": "PMC11385195",
+ "pmcid": "PMC11385195",
+ "doi": "10.1038/s41467-024-52215-7",
+ "pmid": 39251607,
+ "title": "Systematic identification of post-transcriptional regulatory modules",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Sep 9;15:7872. doi: 10.1038/s41467-024-52215-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-52215-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11385195/",
+ "caption": "A–C The results of BioID2, Perturb-seq, and publicly available ENCODE eCLIP assays were independently processed and normalized across RBPs. D The resulting Z-scores were used to estimate the cosine distance between all pairs of the tested RBPs and to calculate empirical left-tailed p-values for RBP-RBP similarities. For each pair of RBPs, the p-values from three assays were aggregated as in ref. 117 to obtain a single measure of similarity between RBPs across the feature spaces from the three modalities. The resulting matrix of pairwise similarities was defined as the Integrated Regulatory Interaction Map (IRIM) that simultaneously captures physical and functional interactions between RBPs.",
+ "caption_title": "Workflow overview: generating an integrated regulatory interaction map of RNA-binding proteins.",
+ "abstract": "In our cells, a limited number of RNA binding proteins (RBPs) are responsible for all aspects of RNA metabolism across the entire transcriptome. To accomplish this, RBPs form regulatory units that act on specific target regulons. However, the landscape of RBP combinatorial interactions remains poorly explored. Here, we perform a systematic annotation of RBP combinatorial interactions via multimodal data integration. We build a large-scale map of RBP protein neighborhoods by generating in vivo proximity-dependent biotinylation datasets of 50 human RBPs. In parallel, we use CRISPR interference with single-cell readout to capture transcriptomic changes upon RBP knockdowns. By combining these physical and functional interaction readouts, along with the atlas of RBP mRNA targets from eCLIP assays, we generate an integrated map of functional RBP interactions. We then use this map to match RBPs to their context-specific functions and validate the predicted functions biochemically for four RBPs. This study provides a detailed map of RBP interactions and deconvolves them into distinct regulatory modules with annotated functions and target regulons. This multimodal and integrative framework provides a principled approach for studying post-transcriptional regulatory processes and enriches our understanding of their underlying mechanisms.",
+ "n_figs": 6,
+ "quote": "The resulting matrix of pairwise similarities was defined as the Integrated Regulatory Interaction Map (IRIM) that simultaneously captures physical and functional interactions between RBPs.",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.72,
+ "claim": "Several independent data modalities are processed in parallel and merged through a shared normalization and distance pipeline into one integrated interaction map used by later analyses.",
+ "layout": "4 panels: three assay workflows stacked left, integration pipeline right, top-to-bottom flow with arrows",
+ "tags": [
+  "multimodal-data-integration",
+  "workflow-overview",
+  "pairwise-similarity-map",
+  "rna-binding-proteins",
+  "pipeline-schematic"
+ ],
+ "panel_mix": [
+  "schematic",
+  "table",
+  "flow/consort diagram"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "text-heavy"
+ ],
+ "description": "A four-panel workflow diagram with no plotted data. Panels A to C, stacked down the left side, show three experimental assays. Each is a numbered cartoon sequence: cloning and pulldown with mass spectrometry, pooled guide transduction with single-cell sequencing, and immunoprecipitation with sequencing. Labels use colour-coded headings, and small machine icons mark the readouts. Arrows run from each assay to the top right, where three coloured boxes (target-based, function-based, proximity-based data) feed panel D. Panel D, headed data integration, shows stacked colour-tinted matrices with scores, then a table of pairwise cosine distances for each assay. It ends in a purple heatmap of combined distances, with callouts and numbered steps down the left. The eye starts at the top-left cloning cartoon and follows arrows rightward and downward to the final heatmap.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11385195.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11385195.webp",
+ "img": "cc-by"
+}

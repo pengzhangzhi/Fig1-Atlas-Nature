@@ -1,0 +1,48 @@
+{
+ "id": "PMC10256712",
+ "pmcid": "PMC10256712",
+ "doi": "10.1038/s41467-023-39071-7",
+ "pmid": 37296149,
+ "title": "Long-wave infrared photothermoelectric detectors with ultrahigh polarization sensitivity",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jun 9;14:3421. doi: 10.1038/s41467-023-39071-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-39071-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10256712/",
+ "caption": "a Device architecture of the resonance photothermoelectric detector. E and k indicate the electric field and vector of the incident electromagnetic wave. b Full wave simulations of electric field distributions (top) normalized to incident electric field, and power absorption density (bottom) is calculated by Pabs = 1/2ωε'' | E | 2, and is normalized by P0, the incident power divided by the meta-molecule volume. c The linear polarization angle dependent absorption of the perfect plasmonic absorbers at the wavelength of 8 μm. Dots are simulated data and the line is fitting curve. d Simulated spectral absorption (blue) and temperature increase ΔT (red). The laser power is set to be 30 mW and the radius of laser spot is set to be 173 µm. e The thermal simulation of a typical device at peak absorption with input laser power of 30 mW, in the top view. Scale bar: 10 µm. f The corresponding temperature profile (blue) and potential profile (red) along the Te NR between drain and source electrodes.",
+ "caption_title": "Design of polarization-sensitive IR photothermoelectric detectors.",
+ "abstract": "Filter-free miniaturized polarization-sensitive photodetectors have important applications in the next-generation on-chip polarimeters. However, their polarization sensitivity is thus far limited by the intrinsic low diattenuation and inefficient photon-to-electron conversion. Here, we implement experimentally a miniaturized detector based on one-dimensional tellurium nanoribbon, which can significantly improve the photothermoelectric responses by translating the polarization-sensitive absorption into a large temperature gradient together with the finite-size effect of a perfect plasmonic absorber. Our devices exhibit a zero-bias responsivity of 410 V/W and an ultrahigh polarization ratio (2.5 × 104), as well as a peak polarization angle sensitivity of 7.10 V/W•degree, which is one order of magnitude higher than those reported in the literature. Full linear polarimetry detection is also achieved with the proposed device in a simple geometrical configuration. Polarization-coded communication and optical strain measurement are demonstrated showing the great potential of the proposed devices. Our work presents a feasible solution for miniaturized room-temperature infrared photodetectors with ultrahigh polarization sensitivity.",
+ "n_figs": 5,
+ "quote": "Simulated spectral absorption (blue) and temperature increase ΔT (red). The laser power is set to be 30 mW",
+ "role": "concept-schematic",
+ "role2": "tool-validation",
+ "role_confidence": 0.6,
+ "claim": "A proposed device design converts polarization-selective absorption into a large temperature gradient and voltage, as simulations predict.",
+ "layout": "6 panels: device schematic, field maps, polar plot, then three line plots, left-to-right",
+ "tags": [
+  "photothermoelectric-detector",
+  "design-by-simulation",
+  "polarization-sensitive-absorption",
+  "plasmonic-absorber",
+  "device-architecture"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "map"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Six panels. Panel a is a 3D cutaway schematic of the device. A red mid-IR beam with labelled E and k arrows falls on a gold microstructure array and a nanoribbon, over stacked Al2O3, Au and SiO2/Si layers. Panel b is a 2x2 grid of simulated heat maps, with field enhancement on top and absorption density below. Each has a 0° column that is dark and a 90° column that is bright, with rainbow colour bars. Panel c is a purple polar plot with a two-lobed figure-eight of absorption against polarization angle. Panel d is a dual-axis line plot with a sharp spectral peak at 8 μm in absorption (blue) and temperature rise (red). Panel e is a thermal top-view heat map with the gold microstructures and the drain and source electrodes labelled. Panel f is a pair of curves (blue temperature, red potential) along the ribbon. The eye goes first to the 3D device drawing in panel a.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10256712.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10256712.webp",
+ "img": "cc-by"
+}

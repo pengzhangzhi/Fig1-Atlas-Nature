@@ -1,0 +1,48 @@
+{
+ "id": "PMC13658235",
+ "pmcid": "PMC13658235",
+ "doi": "10.1038/s41467-026-78303-4",
+ "pmid": 42864343,
+ "title": "Sleep forms flexible context representations in toddlers",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Oct 12;17:10699. doi: 10.1038/s41467-026-78303-4",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-78303-4",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13658235/",
+ "caption": "a Each of 28 toddlers was tested on two conditions (sleep vs. wake) at two different locations in the city (lab A vs. lab B) following a within-subject cross-over design. Each condition started with a 30 min context familiarization period in which the participants were familiarized with 2 different rooms each decorated with toys according to a different theme (train station vs. zoo in one condition and teddy clinic vs. play kitchen in the other, see Supplementary Fig. 3 for photos). Context familiarization was followed by a ~ 90 min retention period filled with a nap or wakefulness. Then, performance on a spatial memory task was tested. b Memory task exemplified for lab B. In each room, 4 different containers were placed. The containers were the same across rooms but arranged differently in each room. The task comprised 4 trials of a hide-and-seek game. In each trial, the child hid a different puppet in one of the four containers, first in one room and then in the other, with the target container differing between the rooms. After a short 5-min delay, the toddler went back into the rooms to look for the puppets and to open the respective container. The room order at encoding and retrieval was counterbalanced across trials (same vs. different context sequence). c Retrieval performance was assessed (across all trials) by the number of correct trials (opening the container with the puppet), context errors (correct container choice but wrong context), and random errors (choice of one of the two containers not hiding a puppet in any of the rooms).",
+ "caption_title": "Experimental design, task and behavioral outcome measures.",
+ "abstract": "Sleep consolidates episodic memory through a hippocampus-dependent process in adults. Whether and how sleep supports memory consolidation during early life, when hippocampal function is immature, remains unclear. Here, we examined effects of sleep on the consolidation of spatial context, a core component of episodic memory, in toddlers aged 2–3 years. Toddlers were familiarized with two spatial contexts, followed by a ~ 90-min nap or equivalent wake period. Afterwards, using a hide-and-seek game we tested their ability to relocate toys within these contexts. Only after post-familiarization sleep, toddlers showed significant context memory and formed stronger associations between toys and specific contexts compared to wakefulness. Contextual memory was positively correlated with spindle density and slow oscillation–spindle phase-amplitude coupling during non-rapid eye movement sleep. Here, we show that, despite hippocampal immaturity, memory effects in the sleeping toddler’s brain are accompanied by thalamo-cortical oscillatory dynamics that are also implicated in adult memory consolidation.",
+ "n_figs": 4,
+ "quote": null,
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.93,
+ "claim": "A within-subject crossover protocol, with a timed encoding–delay–retrieval task and a defined scheme for scoring correct and error responses, lets later group comparisons be trusted.",
+ "layout": "3 panels: left vertical timeline, top-right task trial flow, bottom-right outcome scoring definitions",
+ "tags": [
+  "crossover-design",
+  "experimental-timeline",
+  "memory-task-protocol",
+  "outcome-measure-definitions",
+  "early-development"
+ ],
+ "panel_mix": [
+  "schematic",
+  "flow/consort diagram"
+ ],
+ "style": [
+  "icon-heavy",
+  "colorful",
+  "minimal"
+ ],
+ "description": "A three-panel icon-based schematic with no data plots. Panel a, on the left, is a vertical timeline with grey arrows. It runs from a 30-minute familiarization stage (two paired room themes) to a ~90-minute retention stage (wake or sleep, with an EEG electrode head icon) and then a ~60-minute hide-and-seek spatial memory task repeated four times. Panel b, top right, shows one trial left to right: encoding of a puppet hidden in a container in two contexts, a 5-minute delay marked by a star, then free recall with question marks. Panel c, bottom right, uses dashed boxes around the four containers in each context to label correct trial, context error and random error. Colourful flat cartoon icons on pale grey backgrounds; the eye goes first to the stage headings in panel a.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13658235.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13658235.webp",
+ "img": "cc-by"
+}

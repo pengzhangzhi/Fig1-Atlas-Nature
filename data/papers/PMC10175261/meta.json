@@ -1,0 +1,47 @@
+{
+ "id": "PMC10175261",
+ "pmcid": "PMC10175261",
+ "doi": "10.1038/s41467-023-38144-x",
+ "pmid": 37169801,
+ "title": "Replication fork binding triggers structural changes in the PriA helicase that govern DNA replication restart in E. coli",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 May 11;14:2725. doi: 10.1038/s41467-023-38144-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-38144-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10175261/",
+ "caption": "A A 3.2 Å resolution cryo-EM density map (surface, colored to reflect modeled PriA and PriB domain positions within the density) overlayed onto a map low-pass filtered to 5 Å resolution (mesh). The filtered map highlights the extended DNA regions which are not visible at higher sharpening due to their inherent flexibility and thus lower resolution. B Cryo-EM structure of PriA (surface, colored by domain), PriB (ribbons, cyan), and replication fork DNA (black). A schematic of PriA (3′BD − 3′-Binding Domain, WH – Winged-Helix, HD1 and 2 – Helicase Domains 1 and 2, CRR – Cysteine Rich Region, CTD – C-terminal domain), PriB, and the synthetic replication fork are shown. C Comparison of the PriA-CRR position in apo PriA24,27 (left) and the PriA/PriB/replication fork cryo-EM structure (right, PriB omitted). Arrow indicates rotation of the PriA-CRR in apo vs. DNA-bound structures. D Binding site of PriB on the rotated PriA-CRR. Inset shows close-up of ssDNA pore formed by PriA.",
+ "caption_title": "A cryo-EM structure of PriA/PriB/replication fork.",
+ "abstract": "Bacterial replisomes often dissociate from replication forks before chromosomal replication is complete. To avoid the lethal consequences of such situations, bacteria have evolved replication restart pathways that reload replisomes onto prematurely terminated replication forks. To understand how the primary replication restart pathway in E. coli (PriA-PriB) selectively acts on replication forks, we determined the cryogenic-electron microscopy structure of a PriA/PriB/replication fork complex. Replication fork specificity arises from extensive PriA interactions with each arm of the branched DNA. These interactions reshape the PriA protein to create a pore encircling single-stranded lagging-strand DNA while also exposing a surface of PriA onto which PriB docks. Together with supporting biochemical and genetic studies, the structure reveals a switch-like mechanism for replication restart initiation in which restructuring of PriA directly couples replication fork recognition to PriA/PriB complex formation to ensure robust and high-fidelity replication re-initiation.",
+ "n_figs": 7,
+ "quote": null,
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "A high-resolution structure of the complex bound to its DNA substrate shows a domain rotating to create a binding pore and partner docking site.",
+ "layout": "4 panels, density map and model on top, domain comparison and close-up below, left-to-right",
+ "tags": [
+  "cryo-em-structure",
+  "protein-dna-complex",
+  "conformational-switch",
+  "replication-restart",
+  "domain-rotation"
+ ],
+ "panel_mix": [
+  "molecular structure",
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Four-panel figure of a cryo-EM structure of a protein/protein/DNA complex. Panel A shows the density map as colored surface segments inside a grey mesh of a low-pass filtered map. The mesh reveals the flexible extended DNA arm. Panel B shows the atomic model. Domains are drawn as colored surfaces (red, orange, blue, pink, green, yellow), the partner protein as cyan ribbons, and DNA as a black helix. A domain-color bar and a small fork cartoon sit at upper right. Panel C compares the apo protein with the DNA-bound complex side by side. A curved arrow marks the pink domain's rotation. Panel D shows where the partner protein binds the rotated domain. An inset zooms in on the DNA-threading pore. The eye goes first to the large colored structure in A and B.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10175261.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10175261.webp",
+ "img": "cc-by"
+}

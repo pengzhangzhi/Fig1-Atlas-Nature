@@ -1,0 +1,48 @@
+{
+ "id": "PMC13759510",
+ "pmcid": "PMC13759510",
+ "doi": "10.1038/s41467-026-78287-1",
+ "pmid": 43020776,
+ "title": "Divergent asymmetric synthesis of (–)-ganocins A–C and (+)-cochlearol B via a non-biomimetic strategy",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Oct 15;17:11650. doi: 10.1038/s41467-026-78287-1",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-78287-1",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13759510/",
+ "caption": "a Representative Ganoderma meroterpenoids: ganocins A–C (1−3) and cochlearol B (4). b Proposed biosynthesis of (±)-ganocins A–C (1−3) and (±)-cochlearol B (4). c Retrosynthetic analysis of (–)-ganocins A–C (1−3) and (+)-cochlearol B (4).",
+ "caption_title": "Ganoderma meroterpenoid natural products.",
+ "abstract": "Natural products are of substantial value in drug discovery screening campaigns. Their three-dimensional structures exhibit high complementarity with target proteins, via a multimodal combination of hydrogen bonds, hydrophobic contacts, electrostatic interactions, and van der Waals interactions. Skeletal diversity directly determines the three-dimensional shape diversity of compound libraries. Therefore, the rapid access to distinct molecular skeletons significantly increases the odds of drug discovery. Ganocins A–C and cochlearol B, Ganoderma meroterpenoids, feature distinct skeletons and diverse bioactivities. Despite tremendous efforts by synthetic chemists, a unified asymmetric synthetic strategy towards all four members has remained elusive. Here, we report the unified, asymmetric total synthesis of (–)-ganocins A–C and (+)-cochlearol B via a non-biomimetic strategy, featuring diastereoselective oxa-Michael addition, acid-controlled divergent cascade aldol/etherification cyclization or aldol/dehydration, and SmI2-mediated 4-exo-trig reductive cross-coupling. This meticulously designed synthetic strategy establishes a general solution to a problem previously deemed intractable by biomimetic approaches.",
+ "n_figs": 3,
+ "quote": "Retrosynthetic analysis of (–)-ganocins A–C (1−3) and (+)-cochlearol B (4).",
+ "role": "concept-schematic",
+ "role2": "background-primer",
+ "role_confidence": 0.6,
+ "claim": "A family of related targets is first introduced and its proposed natural origin shown. A different, designed route then converges on one shared intermediate that branches to all targets.",
+ "layout": "3 stacked panels with grey headers; a-b are structure grids, c reads left-to-right",
+ "tags": [
+  "total-synthesis",
+  "divergent-branch-point",
+  "non-biomimetic-strategy",
+  "retrosynthesis",
+  "natural-product-family"
+ ],
+ "panel_mix": [
+  "molecular structure",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "text-heavy"
+ ],
+ "description": "Three stacked panels, each under a grey header bar. Panel a is a row of four line-drawn structures with blue dots marking stereocentres and an orange ring highlight, plus a rounded box listing the skeletal features the compounds share or that set them apart. Panel b is a dashed-arrow reaction network. It runs from a linear precursor through a cyclised intermediate, which is boxed and labelled with a yellow 'branch point of proposed biosynthesis' tag, to the four products. Key bonds are drawn in magenta and reaction names are in blue. Panel c is a retrosynthetic scheme with double arrows. Targets sit on the left on grey tiles with coloured ring labels, and the arrows lead right to a simple starting fragment. A yellow tag marks the 'branch point of planned chemical synthesis'. The eye goes first to the yellow tags and coloured highlights.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13759510.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13759510.webp",
+ "img": "cc-by"
+}

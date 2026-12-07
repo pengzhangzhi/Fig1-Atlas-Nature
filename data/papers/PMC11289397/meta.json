@@ -1,0 +1,47 @@
+{
+ "id": "PMC11289397",
+ "pmcid": "PMC11289397",
+ "doi": "10.1038/s41467-024-50147-w",
+ "pmid": 39079972,
+ "title": "Mechanical properties of rubble pile asteroids (Dimorphos, Itokawa, Ryugu, and Bennu) through surface boulder morphological analysis",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jul 30;15:6203. doi: 10.1038/s41467-024-50147-w",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-50147-w",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11289397/",
+ "caption": "a Dimorphos (208 × 160 × 133 m), the secondary of the (65803) binary system Didymos visited by the NASA DART mission39, (b) Asteroid (25143) Itokawa (607 × 287 × 264 m) visited by the JAXA Hayabusa mission52, (c) Asteroid (162173) Ryugu (1040 × 1020 × 880 m) visited by the JAXA Hayabusa-2 mission54, (d) Asteroid (101955) Bennu (565 × 535 × 508 m) visited by the NASA OSIRIS-REx mission55. The diamonds indicates the approximate geographical locations of the images that we used of these asteroids and the blue ones are the images displayed in Fig. 2. Images are not to scale.",
+ "caption_title": "Rubble pile asteroids visited by space missions.",
+ "abstract": "Planetary defense efforts rely on estimates of the mechanical properties of asteroids, which are difficult to constrain accurately from Earth. The mechanical properties of asteroid material are also important in the interpretation of the Double Asteroid Redirection Test (DART) impact. Here we perform a detailed morphological analysis of the surface boulders on Dimorphos using images, the primary data set available from the DART mission. We estimate the bulk angle of internal friction of the boulders to be 32.7 ± 2. 5° from our measurements of the roundness of the 34 best-resolved boulders ranging in size from 1.67–6.64 m. The elongated nature of the boulders around the DART impact site implies that they were likely formed through impact processing. Finally, we find striking similarities in the morphology of the boulders on Dimorphos with those on other rubble pile asteroids (Itokawa, Ryugu and Bennu). This leads to very similar internal friction angles across the four bodies and suggests that a common formation mechanism has shaped the boulders. Our results provide key inputs for understanding the DART impact and for improving our knowledge about the physical properties, the formation and the evolution of both near-Earth rubble-pile and binary asteroids.",
+ "n_figs": 5,
+ "quote": "The diamonds indicates the approximate geographical locations of the images that we used of these asteroids",
+ "role": "system-qualification",
+ "role2": "background-primer",
+ "role_confidence": 0.55,
+ "claim": "The comparison systems are introduced as real, visually similar bodies, with marked sites showing where the analysed images come from, so later comparisons rest on them.",
+ "layout": "4 labelled panels (a–d), stacked rows, single and paired images, yellow/cyan markers",
+ "tags": [
+  "rubble-pile-asteroids",
+  "surface-boulder-morphology",
+  "comparative-sampling",
+  "image-location-markers",
+  "system-introduction"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "map"
+ ],
+ "style": [
+  "photo-real",
+  "minimal"
+ ],
+ "description": "Four labelled panels (a–d) show spacecraft photographs of four rubble-pile asteroids on black backgrounds. Panel a is a single image of a rough, boulder-strewn ovoid body. Panel b is the peanut-shaped body, with a bright lobe on the right. Panels c and d each show two views of a rounded, diamond-shaped body in grey. Small yellow diamonds mark the approximate surface locations of the images analysed, and cyan diamonds mark the images shown in a later figure. The eye goes first to the textured, boulder-covered surfaces, then to the coloured markers. There are no axes, scale bars or quantitative data. The caption gives sizes and mission names.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11289397.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11289397.webp",
+ "img": "cc-by"
+}

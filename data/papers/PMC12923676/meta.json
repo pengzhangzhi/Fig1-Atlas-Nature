@@ -1,0 +1,48 @@
+{
+ "id": "PMC12923676",
+ "pmcid": "PMC12923676",
+ "doi": "10.1038/s41467-026-68611-0",
+ "pmid": 41565642,
+ "title": "Divergent aging of nulliparous and parous mammary glands reveals IL33+ hybrid epithelial cells",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Jan 21;17:1898. doi: 10.1038/s41467-026-68611-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-68611-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12923676/",
+ "caption": "a Schematic of flow cytometry analysis and 3D organoid cultures for 3-month nulliparous (3 M NP), 3-month parous (3 M P), 18-month nulliparous (18 M NP), and 18-month parous (18 M P) mammary glands. Created in BioRender. Olander, A. (2026) https://BioRender.com/q9uqee0. b Representative flow cytometry plots of DAPI-/CD45-/CD31-/Ter119- single cells from mouse mammary tissues. Basal (CD49fhigh/EPCAMmed/low) and luminal (CD49fmed/low/EPCAMhigh) cells are denoted by representative gates. c Quantification of flow cytometry data shown in (b). n = 15 mice/group (3 M NP); n = 5 mice/group (3 M P); n = 14 mice/group (18 M NP, 18 M P). d Representative flow cytometry plots of luminal cells from mouse mammary tissues. e Quantification of HRlow (CD14 +/CD133- ) and HRhigh (CD14-/CD133+) luminal cells shown in (d). n = 9 mice/group (3 M NP); n = 5 mice/group (3 M P); n = 8 mice/group (18 M NP, 18 M P). f Representative images of primary organoids derived from 3 M NP, 3 M P, 18 M NP, and 18 M P sorted basal (left) or luminal (right) cells. g Quantification of organoid colonies per well. n = 5 mice (3 M NP, 3 M P) or 4 mice (18 M NP, 18 M P) with 3 technical replicates per mouse. Statistical significance was determined by performing mixed-effects models with the Geisser-Greenhouse correction and Tukey’s multiple comparisons test (c, e) or two-way ANOVA with Tukey’s multiple comparisons test (g). Data are presented as mean values +/- S.D. (c, e, g). n.s. non-significant. Scale bar reflects 1000 µm. Source data are provided as a Source data file.",
+ "caption_title": "Pregnancy induces persistent changes in cell fate decisions and reduces organoid formation.",
+ "abstract": "Aging increases breast cancer risk while an early first pregnancy reduces a woman’s life-long risk. Several studies have explored the effect of either aging or pregnancy on mammary stem/progenitor cells, however, the combined effect of both remains unclear. Here, we interrogate the functional and transcriptomic changes at single-cell resolution in the mammary gland of aged nulliparous and parous mice to discover that pregnancy normalizes age-related imbalances in lineage composition, while also inducing a differentiated cell state. Importantly, we uncover a minority population of Il33-expressing epithelial cells that express both luminal and basal markers (i.e. hybrid), which accumulate in aged nulliparous mice but are significantly reduced in aged parous mice. Functionally, IL33 treatment of mammary epithelial cells from young mice phenocopies aged nulliparous epithelial cells, induces proliferation and promotes formation of organoids with Trp53 knockdown. Collectively, our study demonstrates that pregnancy blocks the age-associated imbalances in lineage integrity in the basal layer, including a decrease in Il33+ hybrid cells, that could potentially contribute to pregnancy-induced breast cancer protection.",
+ "n_figs": 7,
+ "quote": "Schematic of flow cytometry analysis and 3D organoid cultures for 3-month nulliparous (3 M NP), 3-month parous (3 M P)",
+ "role": "headline-result",
+ "role2": "system-qualification",
+ "role_confidence": 0.6,
+ "claim": "A physiological perturbation shifts lineage composition and progenitor activity in young and aged tissue, partly normalizing age-related imbalances, as shown by sorting and organoid assays.",
+ "layout": "7 panels; schematic top, then flow plots with quantification, organoid images and counts below; left-to-right",
+ "tags": [
+  "aging-vs-pregnancy",
+  "lineage-composition",
+  "flow-cytometry",
+  "organoid-formation",
+  "progenitor-activity"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "micrograph/photo"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Panel a is a schematic. Four mouse silhouettes, 3-month and 18-month, nulliparous and parous, sit on pink and blue bands. They lead to FACS sorting of luminal and basal cells and then to a 96-well plate with organoid icons. Panels b and d are rows of four FACS dot plots, one per group, with gates and percentages overlaid. Panels c and e are dot-and-error-bar plots with p-value brackets, coloured by group (grey, green, red, blue). Panel f is a grid of grayscale organoid well images, split by basal versus luminal, age and parity. Panel g is a dot plot of organoid counts. The eye lands first on the top schematic and then follows the dense plots downward.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12923676.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12923676.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PMC9894855",
+ "pmcid": "PMC9894855",
+ "doi": "10.1038/s41467-023-36088-w",
+ "pmid": 36732515,
+ "title": "Ambient temperature CO2 fixation to pyruvate and subsequently to citramalate over iron and nickel nanoparticles",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Feb 2;14:570. doi: 10.1038/s41467-023-36088-w",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-36088-w",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9894855/",
+ "caption": "HR-TEM images of Ni a, Ni3Fe b, Fe c nanoparticles, STEM-EDX mapping of Ni3Fe d. XRD patterns of Ni, Ni3Fe, and Fe e with the characteristic reflections of Ni (PDF: 004-0850), Fe (PDF: 006-0696). XRD diagrams and TEM micrographs confirm the formation of reduced Ni-Fe nanoparticles. STEM-EDX mapping of Ni3Fe shows that the ratio of Ni to Fe is as desired during the synthesis.",
+ "caption_title": "Structural characterization of Ni, Ni3Fe, and Fe nanoparticles.",
+ "abstract": "The chemical reactions that formed the building blocks of life at origins required catalysts, whereby the nature of those catalysts influenced the type of products that accumulated. Recent investigations have shown that at 100 °C awaruite, a Ni3Fe alloy that naturally occurs in serpentinizing systems, is an efficient catalyst for CO2 conversion to formate, acetate, and pyruvate. These products are identical with the intermediates and products of the acetyl-CoA pathway, the most ancient CO2 fixation pathway and the backbone of carbon metabolism in H2-dependent autotrophic microbes. Here, we show that Ni3Fe nanoparticles prepared via the hard-templating method catalyze the conversion of H2 and CO2 to formate, acetate and pyruvate at 25 °C under 25 bar. Furthermore, the 13C-labeled pyruvate can be further converted to acetate, parapyruvate, and citramalate over Ni, Fe, and Ni3Fe nanoparticles at room temperature within one hour. These findings strongly suggest that awaruite can catalyze both the formation of citramalate, the C5 product of pyruvate condensation with acetyl-CoA in microbial carbon metabolism, from pyruvate and the formation of pyruvate from CO2 at very moderate reaction conditions without organic catalysts. These results align well with theories for an autotrophic origin of microbial metabolism under hydrothermal vent conditions.",
+ "n_figs": 5,
+ "quote": "XRD diagrams and TEM micrographs confirm the formation of reduced Ni-Fe nanoparticles.",
+ "role": "system-qualification",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "The catalyst materials are crystalline, phase-pure and of the intended composition, confirmed by lattice-fringe imaging, elemental mapping and diffraction patterns matched to reference standards.",
+ "layout": "5 panels: three stacked micrographs left, four-tile elemental map top right, diffraction plot bottom right",
+ "tags": [
+  "nanoparticle-catalyst",
+  "material-characterization",
+  "lattice-fringes-xrd",
+  "composition-verification",
+  "system-qualification"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Five-panel characterization figure. Panels a–c on the left are stacked grayscale high-resolution electron micrographs of three nanoparticle samples. Each has yellow arrows and bars marking a lattice spacing, labelled with its crystal plane and distance in nanometres, plus a 5 nm scale bar. Panel d, top right, is a 2×2 grid. It holds a grayscale electron micrograph of an aggregate and three elemental maps in yellow, green and blue, each labelled with an element and a percentage, with 250 nm scale bars. Panel e, bottom right, shows three offset diffraction traces in red, teal and purple, with reference-pattern tick marks for two metals underneath. The bright coloured maps and the annotated lattice images draw the eye first.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC9894855.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC9894855.webp",
+ "img": "cc-by"
+}

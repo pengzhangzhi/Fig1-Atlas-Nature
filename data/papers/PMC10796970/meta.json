@@ -1,0 +1,48 @@
+{
+ "id": "PMC10796970",
+ "pmcid": "PMC10796970",
+ "doi": "10.1038/s41467-023-44384-8",
+ "pmid": 38238288,
+ "title": "Sox9 regulates alternative splicing and pancreatic beta cell function",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jan 18;15:588. doi: 10.1038/s41467-023-44384-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-44384-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10796970/",
+ "caption": "A Glucose tolerance test in Sox9 knockout (red, n = 10), Sox9 heterozygous (blue, n = 11), and Sox9 wild type (grey, n = 14) animals at 9-17 months of age shown and mean +/- SEM. The area under the curve (AUC), body weight, and fasted glucose levels are shown as mean +/- SEM. B RNAScope analysis of control or knockout animals (>10 months old) for Sox9 counterstained with Insulin and DAPI was carried out three independent times. n = 3 controls and 3 knockout pancreata. C Fat and lean mass quantification for control (n = 9) and knockout (n = 3) animals at 10-15 months of age. Data shown as mean +/- SEM. P values are indicated. D Circulating insulin in control (n = 9) and knockout (n = 3) animals at 12-17 months of age. Data shown as mean +/- SEM. E A glucose challenge in vivo to measure insulin secretion in control (n = 6) and knockout (n = 8) animals at >9 months of age. Stimulation index is shown in (F). G Strategy of infecting isolated Sox9fl/fl or Sox9fl/fl;mTmG islets with adenoviruses. Control samples were infected with Adeno-mCherry, while test samples were infected with Adeno-Cre. H Islets from adult Sox9fl/fl or Sox9fl/fl;mTmG animals were infected with adenoviruses encoding Adeno-Cre or Adeno-mCherry (inset) and imaged 6 days after infection. The infections were carried out in two independent experiments. I Sox9fl/fl or Sox9fl/fl;mTmG islets infected with adenoviruses encoding either mCherry (control, n = 6) or Cre recombinase (n = 6) for 6 days were processed for gene expression. J Glucose-stimulated insulin secretion in islets infected with either Adeno-mCherry (n = 6) or Adeno-Cre (n = 6). K Total insulin quantification from isolated islets infected with either Adeno-mCherry (n = 6) or Adeno-Cre (n = 6). Error bars represent S.E.M. Two-tailed Student’s t test was used for all statistical analyses. *p < 0.05, **p < 0.005. Source data are provided as a Source Data file.",
+ "caption_title": "Deletion of Sox9 affects beta cell function.",
+ "abstract": "Despite significant research, mechanisms underlying the failure of islet beta cells that result in type 2 diabetes (T2D) are still under investigation. Here, we report that Sox9, a transcriptional regulator of pancreas development, also functions in mature beta cells. Our results show that Sox9-depleted rodent beta cells have defective insulin secretion, and aging animals develop glucose intolerance, mimicking the progressive degeneration observed in T2D. Using genome editing in human stem cells, we show that beta cells lacking SOX9 have stunted first-phase insulin secretion. In human and rodent cells, loss of Sox9 disrupts alternative splicing and triggers accumulation of non-functional isoforms of genes with key roles in beta cell function. Sox9 depletion reduces expression of protein-coding splice variants of the serine-rich splicing factor arginine SRSF5, a major splicing enhancer that regulates alternative splicing. Our data highlight the role of SOX9 as a regulator of alternative splicing in mature beta cell function.",
+ "n_figs": 6,
+ "quote": "Glucose tolerance test in Sox9 knockout (red, n = 10), Sox9 heterozygous (blue, n = 11)",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.82,
+ "claim": "Removing a regulator from one cell type causes progressive, dose-dependent loss of whole-body metabolic control, and the same defect appears in isolated cells.",
+ "layout": "11 panels (A–K); whole-animal data first, then an ex vivo islet workflow and plots",
+ "tags": [
+  "conditional-knockout-phenotype",
+  "glucose-intolerance",
+  "dose-dependent-effect",
+  "ex-vivo-validation",
+  "secretion-defect"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "micrograph/photo",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense multi-panel data figure with a consistent colour code: grey for control, orange for knockout, and blue for heterozygous in the first panel. Panel A, at top left, is a time-course glucose tolerance curve with significance stars and three small inset bar plots for area under the curve, body weight and fasting glucose. Panel B shows two fluorescence islet micrographs, control and knockout, with green, red and blue channels, insets and a scale bar. Panels C to F are bar plots with individual points covering fat and lean mass, circulating insulin, and insulin secretion after a glucose challenge with its stimulation index. Panel G is a small cartoon of the islet isolation and viral infection strategy, ending in red versus green islets. Panel H is a green fluorescence islet image, with a red control inset. Panels I to K are bar plots of transcript levels, glucose-stimulated insulin secretion and total insulin content.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10796970.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10796970.webp",
+ "img": "cc-by"
+}

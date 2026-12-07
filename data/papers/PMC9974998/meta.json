@@ -1,0 +1,48 @@
+{
+ "id": "PMC9974998",
+ "pmcid": "PMC9974998",
+ "doi": "10.1038/s41467-023-36693-9",
+ "pmid": 36854761,
+ "title": "Structural mechanism for inhibition of PP2A-B56α and oncogenicity by CIP2A",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Feb 28;14:1143. doi: 10.1038/s41467-023-36693-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-36693-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974998/",
+ "caption": "A In red are indicated CIP2A(1-560) residues identified in inter-molecular cross-links to B56α using DSS and DMTMM cross-linkers. CIP2A 1-560 homodimer (PDB: 5UFL) monomers are shown either as ribbon or space filling models. In the space filling model 1-330 amino acids are in cyan including in purple the CIP2A head domain identified in this study. The 331-560 region including the dimerization domain is shown as turquoise. Due to high molecular flexibility of the N-terminal region of CIP2A, positions of residues K21 and E23 (indicated with*) had to be approximated using A24 position and K40 using position of R43. B Distribution of B56α (PDB: 6NTS) residues cross-linked to CIP2A by using DSS and DMTMM chemistries. Cross-linked amino acids are in red and roughly distributed to two distinct regions on B56α shown in two different B56α orientations. Insert shows the overall structural organization of PP2A-B56α trimer consisting of PP2A-A, PP2Ac, and B56α. C Overlap of the B56α cross-links identified for two different CIP2A fragments, 1-330 and 1-560. D Overlap of the CIP2A cross-links on B56α using CIP2A fragments, 1-330 and 1-560. D, E The indicated cross-link sites are combined from both the DSS and DMTMM experiments. E Zoom-into the CIP2A´s head domain, shown for one CIP2A monomer. CIP2A sites found in cross-links, with DSS and DMTMM, to B56α are in red, and the head domain (1-43 aa) is coloured in purple. Residue annotation is the same as in panel (A).",
+ "caption_title": "CIP2A interacts with B56α via its N-terminal head domain.",
+ "abstract": "The protein phosphatase 2A (PP2A) heterotrimer PP2A-B56α is a human tumour suppressor. However, the molecular mechanisms inhibiting PP2A-B56α in cancer are poorly understood. Here, we report molecular level details and structural mechanisms of PP2A-B56α inhibition by an oncoprotein CIP2A. Upon direct binding to PP2A-B56α trimer, CIP2A displaces the PP2A-A subunit and thereby hijacks both the B56α, and the catalytic PP2Ac subunit to form a CIP2A-B56α-PP2Ac pseudotrimer. Further, CIP2A competes with B56α substrate binding by blocking the LxxIxE-motif substrate binding pocket on B56α. Relevant to oncogenic activity of CIP2A across human cancers, the N-terminal head domain-mediated interaction with B56α stabilizes CIP2A protein. Functionally, CRISPR/Cas9-mediated single amino acid mutagenesis of the head domain blunted MYC expression and MEK phosphorylation, and abrogated triple-negative breast cancer in vivo tumour growth. Collectively, we discover a unique multi-step hijack and mute protein complex regulation mechanism resulting in tumour suppressor PP2A-B56α inhibition. Further, the results unfold a structural determinant for the oncogenic activity of CIP2A, potentially facilitating therapeutic modulation of CIP2A in cancer and other diseases.",
+ "n_figs": 6,
+ "quote": "CIP2A 1-560 homodimer (PDB: 5UFL) monomers are shown either as ribbon or space filling models.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.55,
+ "claim": "Mapping cross-linking mass-spectrometry contacts onto structures shows two partner proteins bind through a small, specific region of one partner, with fragment comparisons supporting that localisation.",
+ "layout": "5 panels: structures top row, two Venn diagrams bottom left, zoomed structure bottom right",
+ "tags": [
+  "cross-linking-mass-spectrometry",
+  "interaction-interface-mapping",
+  "protein-complex-structure",
+  "binding-domain-localisation",
+  "fragment-comparison"
+ ],
+ "panel_mix": [
+  "molecular structure",
+  "quantitative plot",
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Five panels (A–E). Panel A shows a dimeric protein in grey ribbon on the left and teal space-filling on the right, with a purple head domain. Red dots and labels mark residues found in cross-links to the binding partner, including K18, K21*, E23*, E34, K40* and K490. Panel B shows the partner's tan surface in two views rotated by 90 degrees. Red patches mark cross-linked residues in two regions, and an inset shows the heterotrimer in yellow, grey and tan. Panels C and D are two-circle Venn diagrams that compare cross-linked residues from the short fragment and the longer fragment. Residue numbers sit inside the overlaps, and the shared set is highlighted. Panel E zooms in on the purple head domain with red residues marked. The eye goes first to the large coloured structures and the red markers.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC9974998.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC9974998.webp",
+ "img": "cc-by"
+}

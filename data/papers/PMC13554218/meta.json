@@ -1,0 +1,50 @@
+{
+ "id": "PMC13554218",
+ "pmcid": "PMC13554218",
+ "doi": "10.1038/s41467-026-77173-0",
+ "pmid": 42711344,
+ "title": "Molecular basis of N2 fixation in a hyperthermophilic archaeon",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Sep 8;17:9602. doi: 10.1038/s41467-026-77173-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-77173-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13554218/",
+ "caption": "a Presentation of the nitrogenase catalytic cycle in which reduced NifH loaded with MgATP provokes the displacement of an electron from the P-cluster to the FeMoco following the electron-deficient mechanism previously proposed17. The P-cluster in its P1+ state switches back to its fully reduced PN state by uptaking the electron from NifH upon ATP hydrolysis. Phosphate release (Pi) has been shown to be the rate-limiting step of the cycle97. Different types of catalysts exist exhibiting different chemical properties98 (right panel): the FeMoco, FeVco, and FeFeco carried by NifDK, VnfDK, and AnfDK, respectively. P-cluster states are displayed in the bottom panel. The overall reaction model comes from ref. 99. b nif operon in M. infernus containing three putative genes of unknown function (unk38,). Amino acid lengths (a.a.) are indicated for the protein encoded by nifDKH, and their protein sequence identity (Id.) /coverage (Cover) is compared to homologues. Only methanogens and anaerobic methanotrophs are diazotrophs100 in Archaea. Therefore, they are not only key actors in the carbon cycle, generating or degrading approximately 1 Gt of methane annually101, but also contribute to the nitrogen cycle in specific niches31. Methanococcales depend exclusively on H2 and CO2 (or formate) to generate methane, a catabolism that has been described as at the thermodynamic limits of Life102. Despite these low energy yields, they can sustain the energetic toll of at least 16 ATP per fixed N2 thanks to the post-translational regulation system36 and reallocation of cellular resources37. nifB, critical for the FeMoco synthesis, is at a different position in the genome.",
+ "caption_title": "Overview of the nitrogenase cycle and sequence comparison between structural homologues and M. infernus nif system.",
+ "abstract": "Exploring the natural diversity of phylogenetically distant nitrogenases is crucial for gaining new insights into the mechanism of atmospheric N2 fixation and unlocking biotechnological developments in sustainable ammonia production. Here, we investigated the N2-fixing system of Methanocaldococcus infernus, a deep-sea hyperthermophilic archaeon growing diazotrophically at 92 °C. This natively isolated nitrogenase has a melting temperature close to the water boiling point, with an extrapolated specific activity superior to mesophilic homologues. The crystal structures obtained at near-atomic resolution present the most simplified known nitrogenase, harbouring strategic hot spots for thermostability. It combines the structural traits of all three known nitrogenase isoforms, reinforcing the proposal that ancestral nitrogenases were more similar to the archaeal enzyme than to the bacterial homologues. In contrast to structural homologues, the electron-transferring metallocofactor “P-cluster” is trapped in a rare state awaiting electron delivery, providing a detailed picture of the physiological state. The active site, harbouring the FeMo-cofactor catalyst, exhibits a mixture of the resting and “turnover” states, previously described solely in the bacterial vanadium and iron-only nitrogenases. Therefore, these results unify a mechanistic principle of all nitrogenases and highlight the advantages of the hyperthermostable nature of the archaeal enzyme, opening new avenues for further understanding of how nature splits the N2 triple bond.",
+ "n_figs": 5,
+ "quote": null,
+ "role": "background-primer",
+ "role2": "gap-framing",
+ "role_confidence": 0.6,
+ "claim": "The known catalytic cycle and cofactor variants of a protein family are laid out, along with sequence divergence of the studied homolog, to orient the reader before new data.",
+ "layout": "2 panels: large mechanism and structure montage on top, gene-operon map with identity table below",
+ "tags": [
+  "catalytic-cycle-primer",
+  "cofactor-isoform-comparison",
+  "operon-organization",
+  "sequence-identity-table",
+  "extremophile-enzyme"
+ ],
+ "panel_mix": [
+  "schematic",
+  "molecular structure",
+  "sequence/alignment",
+  "table"
+ ],
+ "style": [
+  "colorful",
+  "data-dense",
+  "icon-heavy"
+ ],
+ "description": "Panel a is a large composite. At upper left a cartoon of the enzyme cycle shows a red reductase carrying ATP/ADP and electron arrows feeding green two-subunit circles, with legend icons for the three metal clusters. A boxed row at upper right gives ball-and-stick models of three alternative active-site cofactors (Mo, V, Fe), each labelled with atoms, PDB codes and a balanced reaction equation. A brown-framed strip below shows three states of the electron-transfer cluster, with arrows marking the changed atoms. Panel b is a gene-arrow map of the operon, with colour-coded genes and sized boxes. Under it, a table of percent identity and coverage against homologs from other species is shaded to match the genes. The eye goes first to the cycle cartoon.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13554218.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13554218.webp",
+ "img": "cc-by"
+}

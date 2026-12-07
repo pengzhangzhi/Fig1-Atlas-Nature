@@ -1,0 +1,49 @@
+{
+ "id": "PMC12700901",
+ "pmcid": "PMC12700901",
+ "doi": "10.1038/s41467-025-66042-x",
+ "pmid": 41387403,
+ "title": "Imaging mitochondrial membrane potential via concentration-dependent fluorescence lifetime changes",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Dec 12;16:11088. doi: 10.1038/s41467-025-66042-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-66042-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700901/",
+ "caption": "a Schematic illustration of fluorescent dyes exhibits concentration-dependent fluorescence lifetime. b Fluorescence lifetime decay curves of PKMDR in DMSO solution at different concentrations. c, d Fluorescence intensity (orange dot) and lifetime (blue dot) of PKMDR (c) and TMRM (d) in DMSO at various concentrations showing a fluorescence lifetime decrease. e, f FLIM images of 1, 2 dioleoyl sn-glycero-3-phosphocholine (DOPC) GUVs stained with PKMDR (e) and Mitorotor-1 (f) at various dye concentrations. Scale bars, 10 μm. g–j Fluorescence lifetime plot of PKMDR (g), Mitorotor-1 (h), TMRM (i), TMRE (j) doped in DOPC giant unilamellar vesicles (GUVs) at various concentrations. Data were presented as the mean ± SEM, n = 6 liposomes. RET radiative energy transport, CIQ concentration-induced quenching.",
+ "caption_title": "Cationic dyes at high concentrations decreased the apparent fluorescence lifetime.",
+ "abstract": "Mitochondria are central to cellular metabolism. Various fluorescence tools have been developed for imaging the mitochondrial environment. Yet, new reporters and imaging methods for directly reading the mitochondrial status are needed for high spatial-temporal resolution imaging. Here, we introduce PK Mito Deep Red (PKMDR), a low-phototoxicity mitochondrial probe for time-lapse imaging, whose fluorescence lifetime serves as a sensitive indicator of mitochondrial membrane potential (Δψm). The positively charged PKMDR accumulates within mitochondria under a higher Δψm, leading to concentration-induced quenching and a measurable decrease in fluorescence lifetime. Since mitochondrial respiration primarily regulates Δψm, PKMDR’s fluorescence lifetime effectively reports on the status of oxidative phosphorylation. Using PKMDR with fluorescence lifetime imaging microscopy (FLIM), we visualize heterogeneous Δψm across individual cells, organoids, and tissues over time. This method reliably reveals the heterogeneity between metabolically active peripheral mitochondria and relatively inactive perinuclear mitochondria in various cell types. Overall, PKMDR-FLIM is a robust tool for directly visualizing Δψm with high spatiotemporal resolution.",
+ "n_figs": 6,
+ "quote": "Cationic dyes at high concentrations decreased the apparent fluorescence lifetime.",
+ "role": "tool-validation",
+ "role2": "concept-schematic",
+ "role_confidence": 0.55,
+ "claim": "A measurable physical readout (signal lifetime) shifts predictably with reporter concentration, shown in solution and membrane models and across several related reporters, which justifies using it as a sensor.",
+ "layout": "10 panels: schematic and decay curves top, titration plots middle, images and bar plots bottom",
+ "tags": [
+  "fluorescence-lifetime-imaging",
+  "concentration-dependent-quenching",
+  "probe-calibration",
+  "membrane-potential-sensing",
+  "mechanism-validation"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "micrograph/photo",
+  "molecular structure"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Panel a is a schematic comparing two vials: a dilute dye with isolated fluorophores, low intensity and long lifetime, and a concentrated dye with clustered molecules, high intensity, quenching and short lifetime. A rainbow bar maps lifetime from long (red) to short (blue). Panel b shows overlaid fluorescence decay curves in blue-to-orange shades for four concentrations, with lifetimes labelled. Panels c and d are dual-axis line plots of intensity (orange) and lifetime (blue) against concentration for two dyes. Green shading marks the RET and CIQ regimes, and an arrow marks the lifetime peak. Panels e and f are rows of FLIM images of vesicles, pseudo-coloured from red to blue as the dye concentration rises. Panels g to j pair chemical structures with bar plots showing lifetime falling as concentration rises for four dyes. The eye goes first to the vial cartoon, then to the colourful image strips.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12700901.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12700901.webp",
+ "img": "cc-by"
+}

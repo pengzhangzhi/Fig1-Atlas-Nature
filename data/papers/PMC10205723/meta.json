@@ -1,0 +1,50 @@
+{
+ "id": "PMC10205723",
+ "pmcid": "PMC10205723",
+ "doi": "10.1038/s41467-023-38565-8",
+ "pmid": 37221179,
+ "title": "Genetically encoded photocatalytic protein labeling enables spatially-resolved profiling of intracellular proteome",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 May 23;14:2978. doi: 10.1038/s41467-023-38565-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-38565-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10205723/",
+ "caption": "A Scheme of RinID workflow. B Western blot and SDS-PAGE (4–20% gradient) analysis of miniSOG-mediated photo-oxidation of the model protein, bovine serum albumin (BSA) with 20 mM Biotin-PEG-NH2 probe. Samples were illuminated with blue LED at 19 mW·cm−2 for 30 min. * miniSOG, ** BSA. C MS/MS spectra of a representative peptide with histidine residue oxidized to 5-hydroxy-1,5-dihydro-2-oxoimidazole (top) and 5-propargylamino-1,5-dihydro-2-oxoimidazole (bottom).",
+ "caption_title": "Experimental scheme and in vitro characterization of ROS-induced proximity-dependent protein labeling and identification (RinID).",
+ "abstract": "Mapping the subcellular organization of proteins is crucial for understanding their biological functions. Herein, we report a reactive oxygen species induced protein labeling and identification (RinID) method for profiling subcellular proteome in the context of living cells. Our method capitalizes on a genetically encoded photocatalyst, miniSOG, to locally generate singlet oxygen that reacts with proximal proteins. Labeled proteins are conjugated in situ with an exogenously supplied nucleophilic probe, which serves as a functional handle for subsequent affinity enrichment and mass spectrometry-based protein identification. From a panel of nucleophilic compounds, we identify biotin-conjugated aniline and propargyl amine as highly reactive probes. As a demonstration of the spatial specificity and depth of coverage in mammalian cells, we apply RinID in the mitochondrial matrix, capturing 477 mitochondrial proteins with 94% specificity. We further demonstrate the broad applicability of RinID in various subcellular compartments, including the nucleus and the endoplasmic reticulum (ER). The temporal control of RinID enables pulse-chase labeling of ER proteome in HeLa cells, which reveals substantially higher clearance rate for secreted proteins than ER resident proteins.",
+ "n_figs": 5,
+ "quote": "Western blot and SDS-PAGE (4–20% gradient) analysis of miniSOG-mediated photo-oxidation of the model protein, bovine serum albumin (BSA)",
+ "role": "tool-validation",
+ "role2": "concept-schematic",
+ "role_confidence": 0.72,
+ "claim": "A new labeling method works by a proximity mechanism, and a test on a model target confirms it modifies residues as designed.",
+ "layout": "3 panels: workflow schematic on top, blot and gel bottom-left, spectra bottom-right",
+ "tags": [
+  "proximity-labeling",
+  "method-development",
+  "in-vitro-validation",
+  "mass-spectrometry-proof",
+  "workflow-plus-benchmark"
+ ],
+ "panel_mix": [
+  "schematic",
+  "gel/blot",
+  "quantitative plot",
+  "molecular structure"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Panel A is a wide schematic across the top. A cell cartoon with highlighted organelles leads to a zoomed compartment containing a green light-activated enzyme. Blue light and a clickable probe produce a red glow and tagged proteins. Arrows then run through lysis, click chemistry and enrichment to a mass-spec bar plot. Below, a chemical reaction scheme shows an amino-acid ring being oxidized and then conjugated to the probe. Panel B, bottom left, pairs a streptavidin blot with a Coomassie-stained gel, with a +/- condition grid above the lanes. Only the lane with all components shows a strong band. Panel C, bottom right, has two annotated tandem mass spectra, each with peptide-fragment ladders and a structure of the modified residue. The eye goes first to the colourful workflow at top left.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10205723.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10205723.webp",
+ "img": "cc-by"
+}

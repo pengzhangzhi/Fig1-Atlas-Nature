@@ -1,0 +1,48 @@
+{
+ "id": "PMC10368747",
+ "pmcid": "PMC10368747",
+ "doi": "10.1038/s41467-023-40210-3",
+ "pmid": 37491363,
+ "title": "Zinc-finger BED domains drive the formation of the active Hermes transpososome by asymmetric DNA binding",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jul 25;14:4470. doi: 10.1038/s41467-023-40210-3",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-40210-3",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368747/",
+ "caption": "a The “cut-and-paste” transposition mechanism and Hermes transposon chemistry. The red arrows describe nucleophilic attacks on phosphate groups. TS target site. TSD target site duplication. b Schematic of the Hermes DNA transposon. The transposon has a left- and right-end (LE and RE, respectively) capped by two imperfect terminal inverted repeats (TIRs) that differ from one another by two swapped base pairs marked in italics. The ends flank the gene that encodes for the Hermes transposase (tnp). c Top: schematic of the domain organization of the Hermes transposase. DD dimerization domain. Bottom: octameric quaternary structure (tetramer of dimers) of BED-truncated (Δ-BED) Hermes in complex with the left-end terminal inverted repeat (LE-TIR) DNA (PDB: 4D1Q)11.",
+ "caption_title": "The eukaryotic Hermes transposon system.",
+ "abstract": "The Hermes DNA transposon is a member of the eukaryotic hAT superfamily, and its transposase forms a ring-shaped tetramer of dimers. Our investigation, combining biochemical, crystallography and cryo-electron microscopy, and in-cell assays, shows that the full-length Hermes octamer extensively interacts with its transposon left-end through multiple BED domains of three Hermes protomers contributed by three dimers explaining the role of the unusual higher-order assembly. By contrast, the right-end is bound to no BED domains at all. Thus, this work supports a model in which Hermes multimerizes to gather enough BED domains to find its left-end among the abundant genomic DNA, facilitating the subsequent interaction with the right-end.",
+ "n_figs": 8,
+ "quote": "octameric quaternary structure (tetramer of dimers) of BED-truncated (Δ-BED) Hermes in complex with the left-end terminal inverted repeat",
+ "role": "background-primer",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "The known mechanism, genetic layout and prior structure of the system are laid out so the reader can follow the new questions.",
+ "layout": "3 panels: mechanism flow top-left, element map bottom-left, domain map and structure right",
+ "tags": [
+  "transposition-mechanism",
+  "domain-architecture",
+  "prior-structure",
+  "system-orientation",
+  "background-primer"
+ ],
+ "panel_mix": [
+  "schematic",
+  "molecular structure",
+  "sequence/alignment"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Three panels. Panel a, top left, has a boxed flow diagram of cut-and-paste transposition (Locus 1 to excision to integration at a target, giving Locus 2). Next to it, a chemistry scheme uses blue triangles for terminal repeats, red curved arrows for nucleophilic attacks, and a hairpin intermediate. It ends with a target site duplication marked at each end. Panel b, bottom left, is a linear map of the transposon: left end, a transposase gene bar and right end, with base positions numbered. The 17-bp terminal repeat sequences sit below, with the two swapped base pairs in italics. Panel c, right, shows a colour-coded domain bar (BED, DD, RNase H-like, insertion) with 612 residues. A large arrow leads to a surface rendering of the ring-shaped octamer bound to DNA, with a dashed circle around one dimer.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10368747.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10368747.webp",
+ "img": "cc-by"
+}

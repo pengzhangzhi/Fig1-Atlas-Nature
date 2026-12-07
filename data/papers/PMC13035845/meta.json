@@ -1,0 +1,49 @@
+{
+ "id": "PMC13035845",
+ "pmcid": "PMC13035845",
+ "doi": "10.1038/s41467-026-69248-9",
+ "pmid": 41720771,
+ "title": "Reducing methylation of histone 3.3 lysine 4 in the medial ganglionic eminence and hypothalamus recapitulates neurodevelopmental disorder phenotypes",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Feb 20;17:2984. doi: 10.1038/s41467-026-69248-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-69248-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13035845/",
+ "caption": "A, B LSL-K4M transgene (A) and expression of both WT H3.3 and mutant H3.3K4M proteins in homozygous mice (B). C Upregulation of HA-tagged H3.3K4M protein in VZ, SVZ and postmitotic cells in the MGE (top) and hypothalamus (bottom) of E13.5 Nkx2.1-Cre;H3.3K4M;Ai9 WT and Hom mice. 3V = 3rd ventricle. D Decrease of H3K4me1, H3K4me2 and H3K4me3 (me1, me2, me3, respectively) in the MGE of H3.3K4M Hom mice. E Western blots from combined male & female mice of H3K4me3 levels in the E13.5 MGE (n = 5 for each genotype) and hypothalamus (n = 3 for each genotype) with quantification. Scale bars = 100 μm. Data are presented as mean values +/− SEM. All stats are one-way ANOVA followed by Tukey’s multiple comparison tests: * = p ≤ .05. Source data are provided as a Source Data file.",
+ "caption_title": "Downregulation of H3K4 methylation in the H3.3K4M mouse.",
+ "abstract": "Methylation of lysine 4 on histone H3 (H3K4) is enriched on active promoters and enhancers where it promotes gene activation. Disruption of H3K4 methylation is associated with numerous neurodevelopmental diseases (NDDs) that display intellectual disability and abnormal body growth. Here, we perturb H3K4 methylation in the medial ganglionic eminence (MGE) and hypothalamus, two brain regions associated with these disease phenotypes. These mutant mice have fewer forebrain interneurons, deficient network rhythmogenesis, and increased spontaneous seizures and seizure susceptibility. Mutant mice are significantly smaller than control littermates, but they eventually became obese due to striking changes in the genetic and cellular hypothalamus environment in these mice. Perturbation of H3K4 methylation in these cells produces deficits in numerous NDD-associated behaviors, with a bias for more severe phenotypes in female mice. Single nuclei sequencing reveals transcriptional changes in the embryonic and adult brain that underlie many of these phenotypes. In sum, our findings highlight the critical role of H3K4 methylation in regulating survival and cell-specific gene regulatory mechanisms in forebrain GABAergic and hypothalamic cells during neurodevelopment to control network excitability and body size homoeostasis.",
+ "n_figs": 10,
+ "quote": "Decrease of H3K4me1, H3K4me2 and H3K4me3 (me1, me2, me3, respectively) in the MGE of H3.3K4M Hom mice.",
+ "role": "system-qualification",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "The genetic manipulation is shown to work as designed: the transgene is expressed in target regions and lowers the intended molecular mark, so later phenotypes can be attributed to it.",
+ "layout": "5 panels: schematics top-left, micrograph grids right and middle, blots with bar plots bottom-right",
+ "tags": [
+  "conditional-transgene-validation",
+  "histone-methylation-reduction",
+  "mouse-model-qualification",
+  "target-region-expression",
+  "perturbation-confirmed"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "gel/blot",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "The figure opens with two schematics. Panel A is a construct diagram showing a Cre-removable stop cassette upstream of a tagged mutant histone gene. Panel B compares endogenous wild-type alleles with the exogenous mutant alleles, and a nucleosome cartoon shows the mutant residue blocking methylation. Panel C is a grid of green, red and merged fluorescence micrographs. It compares wild-type and homozygous tissue in two brain regions and shows strong tag expression in the mutant. Panel D uses the same green, red and merged layout for three methylation states. Green signal drops in the homozygous mutant. Panel E shows Western blots for control, heterozygous and homozygous samples in two tissues. Beside them are bar plots with individual points and significance asterisks, in green, blue and red. The eye goes first to the schematics, then to the dense fluorescence grids.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13035845.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13035845.webp",
+ "img": "cc-by"
+}

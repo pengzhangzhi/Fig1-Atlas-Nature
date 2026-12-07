@@ -1,0 +1,46 @@
+{
+ "id": "PMC10409769",
+ "pmcid": "PMC10409769",
+ "doi": "10.1038/s41467-023-40539-9",
+ "pmid": 37553405,
+ "title": "Spying on parahydrogen-induced polarization transfer using a half-tesla benchtop MRI and hyperpolarized imaging enabled by automation",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Aug 8;14:4774. doi: 10.1038/s41467-023-40539-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-40539-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10409769/",
+ "caption": "1H-NMR spectra of 50 mM vinyl acetate (VA) and 50 mM ethyl acetate (EA) dissolved in acetone-d6 measured with a 9.4 T high-resolution NMR spectrometer (a) and the 0.55 T MRI (b). The inhomogeneity of the magnetic field and its limited strength render detailed chemical analysis impossible.",
+ "caption_title": "Comparison between high-field, high-resolution, and low-field, low-resolution NMR spectra.",
+ "abstract": "Nuclear spin hyperpolarization is a quantum effect that enhances the nuclear magnetic resonance signal by several orders of magnitude and has enabled real-time metabolic imaging in humans. However, the translation of hyperpolarization technology into routine use in laboratories and medical centers is hampered by the lack of portable, cost-effective polarizers that are not commercially available. Here, we present a portable, automated polarizer based on parahydrogen-induced hyperpolarization (PHIP) at an intermediate magnetic field of 0.5 T (achieved by permanent magnets). With a footprint of 1 m2, we demonstrate semi-continuous, fully automated 1H hyperpolarization of ethyl acetate-d6 and ethyl pyruvate-d6 to P = 14.4% and 16.2%, respectively, and a 13C polarization of 1-13C-ethyl pyruvate-d6 of P = 7%. The duty cycle for preparing a dose is no more than 1 min. To reveal the full potential of 1H hyperpolarization in an inhomogeneous magnetic field, we convert the anti-phase PHIP signals into in-phase peaks, thereby increasing the SNR by a factor of 5. Using a spin-echo approach allowed us to observe the evolution of spin order distribution in real time while conserving the expensive reagents for reaction monitoring, imaging and potential in vivo usage. This compact polarizer will allow us to pursue the translation of hyperpolarized MRI towards in vivo applications further.",
+ "n_figs": 9,
+ "quote": "The inhomogeneity of the magnetic field and its limited strength render detailed chemical analysis impossible.",
+ "role": "system-qualification",
+ "role2": "gap-framing",
+ "role_confidence": 0.5,
+ "claim": "The measurement platform has coarse spectral resolution compared with a conventional instrument, a limitation the paper's later methods must work around.",
+ "layout": "2 stacked spectra sharing a ppm axis, sharp high-field above, broad low-field below",
+ "tags": [
+  "benchtop-mri",
+  "low-field-nmr",
+  "spectral-resolution-limitation",
+  "hyperpolarization",
+  "instrument-characterization"
+ ],
+ "panel_mix": [
+  "quantitative plot"
+ ],
+ "style": [
+  "minimal",
+  "data-dense"
+ ],
+ "description": "Two stacked line plots share one horizontal 1H chemical-shift axis running from 9 ppm on the left to 0 ppm on the right. The top panel, labelled B0 = 9.4 T, shows a flat baseline with narrow, sharp peaks. Each peak is annotated with a rotated label naming the proton group of vinyl acetate or ethyl acetate, plus the acetone solvent peak. The bottom panel, labelled B0 = 0.55 T, shows the same sample as one smooth, broad blue curve. It has a large hump near 2 ppm, a shoulder near 1 ppm and a weaker bump near 4.5 ppm. All the fine structure is gone. Both traces are a single blue colour on a white background with no gridlines. The eye goes first to the sharp labelled peaks and then to the blurred trace below.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10409769.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10409769.webp",
+ "img": "cc-by"
+}

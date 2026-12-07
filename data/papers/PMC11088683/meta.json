@@ -1,0 +1,48 @@
+{
+ "id": "PMC11088683",
+ "pmcid": "PMC11088683",
+ "doi": "10.1038/s41467-024-48464-1",
+ "pmid": 38734699,
+ "title": "Giant magneto-photoluminescence at ultralow field in organic microcrystal arrays for on-chip optical magnetometer",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 May 11;15:3995. doi: 10.1038/s41467-024-48464-1",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-48464-1",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11088683/",
+ "caption": "a Illustration for the spin conversion processes in rubrene film and RMCs. b X-ray diffraction patterns of rubrene film (black) and RMCs (red). The corresponding scanning electron microscopy images are shown in the inset. c Transmission electron microscopy image and corresponding selected area electron diffraction pattern (inset) of a single RMC. d Photograph of the experimental apparatus for MPL measurements on RMCs. e Typical MPL(B) curves measured from rubrene film (black) and RMCs (red) up to a field strength of 500 mT. The marked area indicates the MPL(B) curves at a low field <30 mT. f Optical images of a single RMC at zero field (left) and at 10 mT (right) under unfocused ultraviolet excitation. Source data are provided as a Source Data file.",
+ "caption_title": "Observation of giant MPL in RMCs.",
+ "abstract": "Optical detection of magnetic field is appealing for integrated photonics; however, the light-matter interaction is usually weak at low field. Here we observe that the photoluminescence (PL) decreases by > 40% at 10 mT in rubrene microcrystals (RMCs) prepared by a capillary-bridge assembly method. The giant magneto-PL (MPL) relies on the singlet-triplet conversion involving triplet-triplet pairs, through the processes of singlet fission (SF) and triplet fusion (TF) during radiative decay. Importantly, the size of RMCs is critical for maximizing MPL as it influences on the photophysical processes of spin state conversion. The SF/TF process is quantified by measuring the prompt/delayed PL with time-resolved spectroscopies, which shows that the geminate SF/TF associated with triplet-triplet pairs are responsible for the giant MPL. Furthermore, the RMC-based magnetometer is constructed on an optical chip, which takes advantages of remarkable low-field sensitivity over a broad range of frequencies, representing a prototype of emerging opto-spintronic molecular devices.",
+ "n_figs": 4,
+ "quote": "Typical MPL(B) curves measured from rubrene film (black) and RMCs (red) up to a field strength of 500 mT.",
+ "role": "headline-result",
+ "role2": "system-qualification",
+ "role_confidence": 0.6,
+ "claim": "A structured, single-crystalline material shows a far larger low-field magnetic response than its disordered counterpart, with the mechanism, structural proof and measurement setup shown.",
+ "layout": "6 panels in two rows; schematic, XRD, TEM top, apparatus photo, curve, optical images bottom, left-to-right",
+ "tags": [
+  "spin-conversion-mechanism",
+  "crystal-order-versus-film",
+  "low-field-response",
+  "structural-characterization",
+  "optical-magnetometer"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "micrograph/photo"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Six panels in two rows. Panel a is a cartoon comparing a polycrystalline film with an array of aligned microcrystal stripes. Zoomed insets show molecules, singlet and triplet states, and arrows for fission, fusion and light emission. Panel b shows X-ray diffraction traces, with the film in black and the crystals in red. The crystal trace has sharp, strong peaks. Insets are electron micrographs of each sample. Panel c is a transmission electron micrograph of one crystal, with a diffraction-spot inset and a growth-direction arrow. Panel d is a photo of a microscope, objective and electromagnet, with a sample inset. Panel e is the key plot of luminescence change against field. The red crystal curve dips by more than 40% near zero field, while the black film curve barely changes. A shaded band marks the low-field region. Panel f shows orange glowing crystal stripes at zero field and at 10 mT, the second visibly dimmer.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11088683.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11088683.webp",
+ "img": "cc-by"
+}

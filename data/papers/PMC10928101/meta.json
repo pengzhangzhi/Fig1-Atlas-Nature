@@ -1,0 +1,49 @@
+{
+ "id": "PMC10928101",
+ "pmcid": "PMC10928101",
+ "doi": "10.1038/s41467-024-46565-5",
+ "pmid": 38467648,
+ "title": "Lipoarabinomannan mediates localized cell wall integrity during division in mycobacteria",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Mar 11;15:2191. doi: 10.1038/s41467-024-46565-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-46565-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10928101/",
+ "caption": "a Proposed pathway for PIM, LM, and LAM biosynthesis. Bold text, enzymes. Ara-T, arabinosyltransferase; Man-T, mannosyltransferase. Cartoon made with BioRender. b Anti-MptA immunoblot of cell lysates prepared from WT, ∆mptA, ∆mptA L5::mptA (WT), and ∆mptA L5::mptA (D129A) cells. Blot is representative of two independent experiments with similar results. c Lipoglycans extracted from WT, ∆mptA, ∆mptA L5::mptA (WT), and ∆mptA L5::mptA (D129A) cells, visualized by glycan staining. Gel is representative of two independent experiments with similar results. d Representative example images comparing colony size between WT, ∆mptA, ∆mptA L5::mptA (WT), and ∆mptA L5::mptA (D129A) on Middlebrook 7H10 and LB solid agar media grown at 30 °C or 37 °C. e Quantification of colony area for each condition described in Fig. 1d. n = 8, 22, 14, 53 (7H10 30 °C); 15, 15, 21, 9 (7H10 37 °C); 7, 16, 23, 26 (LB 30 °C); 9, 34, 22, 32 (LB 37 °C) colonies for WT, ∆mptA, ∆mptA L5::mptA (WT), and ∆mptA L5::mptA (D129A), respectively. A box spanning the interquartile range (IQR) is drawn from the first quartile to the third quartile with a horizontal line indicating the median. The whiskers extend from the box to the farthest data point within 1.5x IQR from the box. Dots beyond the whiskers indicate potential outliers. Statistical significance was determined by one-way ANOVA and Tukey post-hoc test. f Cross-sectional imaging of microcolonies from WT and ∆mptA strains stained with SYTO9 (live, green) and propidium iodide (dead, red) grown as micro-aggregates in LB medium. Images are representative of results obtained from three independent experiments with similar results. Source data for panels b, c, and e are provided in the Source Data file. Colony image data for panels d and e are available at https://github.com/IanLairdSparks/Sparks_2023. Raw micro-aggregate data images for panel f can be accessed via 10.5061/dryad.1vhhmgr1w72.",
+ "caption_title": "Medium-dependent growth defects of ∆mptA.",
+ "abstract": "The growth and division of mycobacteria, which include clinically relevant pathogens, deviate from that of canonical bacterial models. Despite their Gram-positive ancestry, mycobacteria synthesize and elongate a diderm envelope asymmetrically from the poles, with the old pole elongating more robustly than the new pole. The phosphatidylinositol-anchored lipoglycans lipomannan (LM) and lipoarabinomannan (LAM) are cell envelope components critical for host-pathogen interactions, but their physiological functions in mycobacteria remained elusive. In this work, using biosynthetic mutants of these lipoglycans, we examine their roles in maintaining cell envelope integrity in Mycobacterium smegmatis and Mycobacterium tuberculosis. We find that mutants defective in producing mature LAM fail to maintain rod cell shape specifically at the new pole and para-septal regions whereas a mutant that produces a larger LAM becomes multi-septated. Therefore, LAM plays critical and distinct roles at subcellular locations associated with division in mycobacteria, including maintenance of local cell wall integrity and septal placement.",
+ "n_figs": 6,
+ "quote": "Representative example images comparing colony size between WT, ∆mptA, ∆mptA L5::mptA (WT), and ∆mptA L5::mptA (D129A)",
+ "role": "headline-result",
+ "role2": "background-primer",
+ "role_confidence": 0.5,
+ "claim": "Deleting one pathway enzyme abolishes its end products and causes a growth defect that depends on culture conditions, which a catalytically dead enzyme copy fails to rescue.",
+ "layout": "6 panels: pathway schematic top-left, blot and gel, colony photos, box plot, micrographs right",
+ "tags": [
+  "lipoglycan-biosynthesis",
+  "gene-deletion-phenotype",
+  "medium-dependent-growth-defect",
+  "catalytic-dead-complementation",
+  "mycobacteria"
+ ],
+ "panel_mix": [
+  "schematic",
+  "gel/blot",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "The top-left panel is a colored pathway cartoon on a membrane. Green mannose and arabinose beads build up from a PI anchor through PIM and LM to branched LAM, with enzymes in bold and a key in a box. To its right is an immunoblot of four strains: wild type, deletion, and the deletion rescued with a wild-type or catalytic-mutant copy. Below it, a glycan-stained gel shows the LAM and LM bands present in wild type and the wild-type rescue. They are absent in the deletion and the mutant rescue, which accumulates a small precursor. A grid of colony photos covers two media at two temperatures. Beneath it, a box plot of colony area has p-values above the boxes. On the right, two dark live/dead fluorescence images contrast a dense green wild-type aggregate with a sparse deletion aggregate that has red dead cells.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10928101.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10928101.webp",
+ "img": "cc-by"
+}

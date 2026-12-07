@@ -1,0 +1,47 @@
+{
+ "id": "PMC11237089",
+ "pmcid": "PMC11237089",
+ "doi": "10.1038/s41467-024-50111-8",
+ "pmid": 38987256,
+ "title": "Regulatory mechanism of cold-inducible diapause in Caenorhabditis elegans",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jul 10;15:5793. doi: 10.1038/s41467-024-50111-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-50111-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11237089/",
+ "caption": "a The lifespan of wild-type animals increased linearly due to a reduction in temperature, whereas the development speed decreased drastically between 10 °C and 15 °C. Red line indicates The bars indicate the mean ± standard error of the mean (SEM). Red line indicates mean lifespan and black line indicates mean generation time. Ageing experiments performed in 3 replicates with 120 animals and developmental analysis performed in 3 replicates with more than 100 worms at each temperature. b, c Cold environment (9 °C)-induced growth arrest in hsf-1(sy441) mutant animals at the L1 stage. c Graph representing the development profile. White indicates the relative worm population of L1-L2 larvae, grey that of L3-L4 larvae and black that of adult worms. d Microscopy images of the arrested hsf-1(sy441) mutant worms. An L1-arrested animal on day 21 (left panels). No P cells were detected around the bodies of neuronal cells (arrowheads) along the ventral midline, indicating that the migration of P cells was not initiated in this animal. (right) Migrated P cells (arrows) near neuronal cells (arrowheads) along the ventral nerve cord in an animal arrested on day 7. e The hsf-1(sy441) mutant worms were sensitive to starvation. L1 arrest was induced without a bacterial diet and recovered with a bacterial diet on day 5. White indicates the relative worm population of reproductive adults, grey that of sterile adults and black that of dead larvae. f, g hsf-1(sy441) mutant worms have the potential to resume development in response to a temperature shift from 9 °C to 20 °C after 20, 40, and 60 days of cold exposure. g Recovery experiments were repeated five times with more than 100 animals. Each dot indicates the day reproductive adults appeared on plates. The bars indicate the mean ± standard deviation (SD). n ≥ 3 biological replicates with more than 50 animals (c, e). Graphs represent one of the biological replicates (c, e, g). Scale bars, 1 mm (b, f) and 10 μm (d). Black arrows indicate arrested worms (b, f). Source data are provided as a Source Data file.",
+ "caption_title": "hsf-1 triggers entry into cold-induced developmental arrest.",
+ "abstract": "Temperature is a critical environmental cue that controls the development and lifespan of many animal species; however, mechanisms underlying low-temperature adaptation are poorly understood. Here, we describe cold-inducible diapause (CID), another type of diapause induced by low temperatures in Caenorhabditis elegans. A premature stop codon in heat shock factor 1 (hsf-1) triggers entry into CID at 9 °C, whereas wild-type animals enter CID at 4 °C. Furthermore, both wild-type and hsf-1(sy441) mutant animals undergoing CID can survive for weeks, and resume growth at 20 °C. Using epistasis analysis, we demonstrate that neural signalling pathways, namely tyraminergic and neuromedin U signalling, regulate entry into CID of the hsf-1 mutant. Overexpression of anti-ageing genes, such as hsf-1, XBP1/xbp-1, FOXO/daf-16, Nrf2/skn-1, and TFEB/hlh-30, also inhibits CID entry of the hsf-1 mutant. Based on these findings, we hypothesise that regulators of the hsf-1 mutant CID may impact longevity, and successfully isolate 16 long-lived mutants among 49 non-CID mutants via genetic screening. Furthermore, we demonstrate that the nonsense mutation of MED23/sur-2 prevents CID entry of the hsf-1(sy441) mutant and extends lifespan. Thus, CID is a powerful model to investigate neural networks involving cold acclimation and to explore new ageing mechanisms.",
+ "n_figs": 9,
+ "quote": "hsf-1(sy441) mutant worms have the potential to resume development in response to a temperature shift from 9 °C to 20 °C",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "A single genetic perturbation switches animals into a reversible, long-lived arrested state under a stress condition where normal animals keep developing, and the arrest can be recovered.",
+ "layout": "7 panels, lettered a–g, data plots plus micrographs, top-to-bottom, recovery time series at bottom",
+ "tags": [
+  "cold-induced-diapause",
+  "mutant-vs-wild-type",
+  "reversible-growth-arrest",
+  "temperature-dependence",
+  "recovery-after-stress"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "micrograph/photo"
+ ],
+ "style": [
+  "data-dense",
+  "minimal"
+ ],
+ "description": "A seven-panel data figure in grayscale microscopy with red and black plotting accents. Panel a is a dual-axis line plot of generation time and lifespan at 10, 15 and 20 °C. Panel b shows three differential-interference-contrast plate images: wild-type worms at day 14 are active and grown, while mutant worms at days 14 and 20 are small and arrested, marked by black arrows. Panel c is a stacked bar chart of developmental stage, and panel e is a stacked bar chart of survival after arrest. Panel d is a high-magnification image of an arrested larva with arrowheads marking cell positions. Panel f is a series of three boxed time-lapse rows showing recovery after 20, 40 and 60 days of cold exposure. Panel g is a red dot plot of recovery time with recovered/total counts above each group.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11237089.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11237089.webp",
+ "img": "cc-by"
+}

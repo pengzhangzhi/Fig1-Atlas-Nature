@@ -1,0 +1,47 @@
+{
+ "id": "PMC13183951",
+ "pmcid": "PMC13183951",
+ "doi": "10.1038/s41467-026-71175-8",
+ "pmid": 41888510,
+ "title": "Genetic nurture in intergenerational transmission of substance use",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Mar 26;17:4446. doi: 10.1038/s41467-026-71175-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-71175-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13183951/",
+ "caption": "Solid lines indicate significant pathways, and dashed lines represent non-significant pathways. Double-headed gray arrows indicate covariances between parental polygenic scores and phenotypes, reflecting assortative mating. Reported effects are standardized estimates with bootstrapped 95% CI. Bold indicates a significant mediation effect. A Cigarettes per day. Total effect of maternal transmitted: βtotal = 0.122, SE = 0.012, 95% CI [0.098, 0.145] and non-transmitted: βtotal = 0.038, SE = 0.015, 95% CI [0.008, 0.067]. Total effect of paternal transmitted: βtotal = 0.150, SE = 0.012, 95% CI [0.127, 0.172] and non-transmitted: βtotal = 0.033, SE = 0.018, 95% CI [−0.003, 0.068]. B Pack-years. Total effect of maternal transmitted: βtotal = 0.081, SE = 0.011, 95% CI [0.060, 0.102] and non-transmitted: βtotal = 0.023, SE = 0.013, 95% CI [−0.003, 0.048]; Total effect of paternal transmitted: βtotal = 0.102, SE = 0.011, 95% CI [0.082, 0.124] and non-transmitted: βtotal = 0.031, SE = 0.017, 95% CI [−0.002, 0.063]. No adjustments were made for multiple comparisons, as all mediation parameters were estimated with bootstrapping.",
+ "caption_title": "Mediation analysis using structural equation modeling: maternal and paternal smoking quantity as mediators of the associations between transmitted (PGST) and non-transmitted (PGSNT) polygenic scores and offspring smoking outcomes. All models adjust for offspring sex and age.",
+ "abstract": "Substance use runs in families. Beyond genetic transmission, parental genetics can indirectly influence offspring substance use through the rearing environment, known as genetic nurture. This study utilizes transmitted and non-transmitted polygenic scores to investigate genetic nurture on tobacco, alcohol, and cannabis use in up to 15,863 adults with at least one genotyped parent from Lifelines, a population-based cohort study. Genetic nurture significantly influences cigarettes per day (CPD, β = 0.037, pFDR = 0.020) and pack-years (β = 0.028, pFDR = 0.035), accounting for 22–26% of direct genetic transmission effects. Longitudinal analysis reveals that genetic nurture on current CPD persists across adulthood, whereas direct genetic transmission effects attenuate with age. Maternal and paternal genetic nurture are similar in magnitude. Mediation analyses indicate that genetic nurture partially operates through both parents’ smoking quantity, with a stronger mediated effect through maternal smoking, particularly among daughters. These findings highlight genetic nurture as a persistent mechanism in the intergenerational transmission of smoking, operating through parental smoking behaviors.",
+ "n_figs": 1,
+ "quote": "Solid lines indicate significant pathways, and dashed lines represent non-significant pathways.",
+ "role": "headline-result",
+ "role2": "concept-schematic",
+ "role_confidence": 0.6,
+ "claim": "An indirect pathway through an intermediate variable carries part of the effect of an inherited factor, with standardized estimates and confidence intervals shown for each route.",
+ "layout": "2 stacked path-diagram panels (A, B), top-down flow, solid vs dashed arrows, mediation results beneath",
+ "tags": [
+  "structural-equation-modeling",
+  "mediation-analysis",
+  "genetic-nurture",
+  "path-diagram",
+  "intergenerational-transmission"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "minimal"
+ ],
+ "description": "Two stacked path diagrams, A (cigarettes per day) and B (pack-years), share one structure. Four grey boxes sit across the top: maternal and paternal transmitted and non-transmitted polygenic scores. Below them are two mediator boxes, maternal and paternal smoking, and below those a single offspring outcome box. Straight arrows carry standardized coefficients with bracketed 95% confidence intervals. Bold solid arrows mark significant paths and thin dashed arrows mark non-significant ones. Large curved arrows on the left and right edges run from the transmitted scores directly to the outcome. Thin dotted grey double-headed arcs across the top give covariances between scores, and a horizontal grey double arrow links the two parental mediators. Text blocks under each diagram list the mediation effects for each parent. The figure is black and white with grey boxes and has no colour. The eye goes to the central network of boxes and arrows.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13183951.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13183951.webp",
+ "img": "cc-by"
+}

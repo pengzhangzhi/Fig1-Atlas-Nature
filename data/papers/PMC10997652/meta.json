@@ -1,0 +1,47 @@
+{
+ "id": "PMC10997652",
+ "pmcid": "PMC10997652",
+ "doi": "10.1038/s41467-024-47311-7",
+ "pmid": 38580631,
+ "title": "Compensatory growth and recovery of cartilage cytoarchitecture after transient cell death in fetal mouse limbs",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Apr 5;15:2940. doi: 10.1038/s41467-024-47311-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-47311-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10997652/",
+ "caption": "a Schematic of a fetal skeletal element undergoing endochondral ossification. b–b” Potential outcomes of mosaic cell ablation (red diagonal lines) in the fetal cartilage. Chondrocyte progenitors can either be immediately recruited into the proliferative population (b’), using up their potential faster (eventually failing to catch-up). Alternatively, chondroprogenitors first self-renew (b”), as shown by Oichi et al.28, and then continue proliferating, leading to catch-up after a delay.",
+ "caption_title": "Model and approach to study fetal cartilage repair.",
+ "abstract": "A major question in developmental and regenerative biology is how organ size and architecture are controlled by progenitor cells. While limb bones exhibit catch-up growth (recovery of a normal growth trajectory after transient developmental perturbation), it is unclear how this emerges from the behaviour of chondroprogenitors, the cells sustaining the cartilage anlagen that are progressively replaced by bone. Here we show that transient sparse cell death in the mouse fetal cartilage is repaired postnatally, via a two-step process. During injury, progression of chondroprogenitors towards more differentiated states is delayed, leading to altered cartilage cytoarchitecture and impaired bone growth. Then, once cell death is over, chondroprogenitor differentiation is accelerated and cartilage structure recovered, including partial rescue of bone growth. At the molecular level, ectopic activation of mTORC1 correlates with, and is necessary for, part of the recovery, revealing a specific candidate to be explored during normal growth and in future therapies.",
+ "n_figs": 8,
+ "quote": "Potential outcomes of mosaic cell ablation (red diagonal lines) in the fetal cartilage.",
+ "role": "concept-schematic",
+ "role2": "background-primer",
+ "role_confidence": 0.8,
+ "claim": "Two competing hypotheses for how progenitors respond to partial cell loss are drawn, each with a different predicted growth curve, to frame the experiment.",
+ "layout": "3 sections: anatomy schematic left, branching hypotheses middle, two predicted growth curves right",
+ "tags": [
+  "compensatory-growth",
+  "competing-hypotheses",
+  "progenitor-recruitment",
+  "cartilage-injury-model",
+  "catch-up-prediction"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "The figure has three parts. On the left (a), a labelled anatomy diagram of a developing skeletal element. Yellow cells fill a bone-shaped outline, with a central ossification centre, red blood vessels and a blue perimeter layer. Brackets mark the resting, proliferative and hypertrophic zones. In the middle (b), cartoon cells in orange with yellow nuclei are crossed out with red slashes. They progress down a vertical lineage from round progenitors to stacked cells to enlarged cells. A question mark and two black arrows split this into two alternative outcomes, b' (hastened recruitment) and b'' (self-renewal). On the right, two sketch growth curves plot size against time. They compare normal growth in grey with an injury segment in magenta. One curve falls short of normal and the other recovers through a catch-up phase in green. A colour legend sits at the far right.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10997652.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10997652.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "PMC10782004",
+ "pmcid": "PMC10782004",
+ "doi": "10.1038/s41467-023-44583-3",
+ "pmid": 38199989,
+ "title": "Cobalt-free composite-structured cathodes with lithium-stoichiometry control for sustainable lithium-ion batteries",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jan 10;15:430. doi: 10.1038/s41467-023-44583-3",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-44583-3",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10782004/",
+ "caption": "a Composition-property correlation in the Li-Ni-Mn-(Co) space, highlighting the performance merits in terms of capacity, cycling stability and safety, which, however, may be compromised by the unavoidable Li/Ni mixing (inset), arising from the low energy barrier (ΔE) for Ni migration to Li sites within octahedra of the layered framework in the absence of Co (Red: Oxygen, Green: Li, Gray: Ni/Mn). b Morphological tuning via Li stoichiometry, demonstrated by the abrupt difference in particle size and shape of calcined LixNi0.95Mn0.05O2 at x = 0.95 (left) and x = 1.05 (right) from the same hydroxide precursor (Ni0.95Mn0.05(OH)2; middle). Top: cartoons; Bottom: scanning electron microscopy (SEM) images. Scale bars: 5 µm in Fig. 1b and 1 µm in the insets, respectively.",
+ "caption_title": "Li stoichiometry as a tuning handle for the structural and morphological control during synthesis of Ni/Mn-based CAMs.",
+ "abstract": "Lithium-ion batteries play a crucial role in decarbonizing transportation and power grids, but their reliance on high-cost, earth-scarce cobalt in the commonly employed high-energy layered Li(NiMnCo)O2 cathodes raises supply-chain and sustainability concerns. Despite numerous attempts to address this challenge, eliminating Co from Li(NiMnCo)O2 remains elusive, as doing so detrimentally affects its layering and cycling stability. Here, we report on the rational stoichiometry control in synthesizing Li-deficient composite-structured LiNi0.95Mn0.05O2, comprising intergrown layered and rocksalt phases, which outperforms traditional layered counterparts. Through multiscale-correlated experimental characterization and computational modeling on the calcination process, we unveil the role of Li-deficiency in suppressing the rocksalt-to-layered phase transformation and crystal growth, leading to small-sized composites with the desired low anisotropic lattice expansion/contraction during charging and discharging. As a consequence, Li-deficient LiNi0.95Mn0.05O2 delivers 90% first-cycle Coulombic efficiency, 90% capacity retention, and close-to-zero voltage fade for 100 deep cycles, showing its potential as a Co-free cathode for sustainable Li-ion batteries.",
+ "n_figs": 5,
+ "quote": "Morphological tuning via Li stoichiometry, demonstrated by the abrupt difference in particle size and shape of calcined",
+ "role": "concept-schematic",
+ "role2": "headline-result",
+ "role_confidence": 0.6,
+ "claim": "A single synthesis variable steers both the property trade-off and the particle morphology, so tuning it should unlock a previously unattainable design.",
+ "layout": "2 panels: composition triangle with inset on top, three-step cartoon-over-micrograph row below",
+ "tags": [
+  "stoichiometry-control",
+  "composition-property-tradeoff",
+  "morphology-tuning",
+  "cobalt-free-cathode",
+  "precursor-to-product"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "molecular structure"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Panel a is a blue-gradient ternary triangle with Ni at the top and Co and Mn at the bottom corners. A red dot marks Li. Red arrows labelled Capacity (toward Ni) and Stability/safety (toward Mn) show the property gains. A dashed circle marks the target composition and links to a dashed oval inset. The inset is a ball-and-stick layered crystal (red oxygen, green Li, gray Ni/Mn) with a curved arrow and the label ΔE for Ni migration into Li sites. Panel b is a row of three green spherical particle cartoons: rod-covered at left (x<1.0 Li), a fine-needle hydroxide precursor in the middle, and blocky-faceted at right (x≥1.0 Li). Large blue arrows point outward from 'precursor'. Below each cartoon is a matching SEM image with a red-bordered zoom inset and scale bars.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10782004.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10782004.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "PMC10762032",
+ "pmcid": "PMC10762032",
+ "doi": "10.1038/s41467-023-44479-2",
+ "pmid": 38168102,
+ "title": "Competition between inside-out unfolding and pathogenic aggregation in an amyloid-forming β-propeller",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Jan 2;15:155. doi: 10.1038/s41467-023-44479-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-44479-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10762032/",
+ "caption": "Cartoon representation of OLFWT (PDB code 4WXS, [10.2210/pdb4WXS/pdb] from N (blue) to C (red terminus). Ca2+, grey sphere. Na+, pink sphere. P1, P2, and P3 are predicted APRs, of which isolated peptides comprising P1 and P3 sequences form amyloid. *, positions of mutations (D380, I499) described in the manuscript.",
+ "caption_title": "The OLFWT propeller structure and key regions of interest for amyloid formation.",
+ "abstract": "Studies of folded-to-misfolded transitions using model protein systems reveal a range of unfolding needed for exposure of amyloid-prone regions for subsequent fibrillization. Here, we probe the relationship between unfolding and aggregation for glaucoma-associated myocilin. Mutations within the olfactomedin domain of myocilin (OLF) cause a gain-of-function, namely cytotoxic intracellular aggregation, which hastens disease progression. Aggregation by wild-type OLF (OLFWT) competes with its chemical unfolding, but only below the threshold where OLF loses tertiary structure. Representative moderate (OLFD380A) and severe (OLFI499F) disease variants aggregate differently, with rates comparable to OLFWT in initial stages of unfolding, and variants adopt distinct partially folded structures seen along the OLFWT urea-unfolding pathway. Whether initiated with mutation or chemical perturbation, unfolding propagates outward to the propeller surface. In sum, for this large protein prone to amyloid formation, the requirement for a conformational change to promote amyloid fibrillization leads to direct competition between unfolding and aggregation.",
+ "n_figs": 7,
+ "quote": "P1, P2, and P3 are predicted APRs, of which isolated peptides comprising P1 and P3 sequences form amyloid.",
+ "role": "background-primer",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "A known protein architecture is redrawn to mark the regions and mutation sites the paper will examine for their role in aggregation.",
+ "layout": "Single panel: large structure at left, circular zoom inset at right, labels around",
+ "tags": [
+  "beta-propeller-structure",
+  "amyloid-prone-regions",
+  "protein-misfolding",
+  "mutation-site-mapping",
+  "structure-orientation"
+ ],
+ "panel_mix": [
+  "molecular structure",
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "3d-render",
+  "minimal"
+ ],
+ "description": "A single composite panel shows a rainbow-coloured cartoon of a five-bladed β-propeller, running from blue at the N-terminus to red at the C-terminus. Blades are labelled A to E in grey. Bold black labels mark the long loop, side helix, molecular clasp, a cation-π interaction and the N terminus. Three aggregation-prone regions, P1, P2 and P3, sit in grey boxes on the blades. Asterisks mark the two mutation sites, D380 and I499. A central ion pair of Ca (grey sphere) and Na (pink sphere) is circled. A thin line connects the circle to a large inset titled Metal center. The inset shows stick-model residues coordinating the ions. The eye goes first to the central ion circle and the inset.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10762032.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10762032.webp",
+ "img": "cc-by"
+}

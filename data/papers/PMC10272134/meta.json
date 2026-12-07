@@ -1,0 +1,48 @@
+{
+ "id": "PMC10272134",
+ "pmcid": "PMC10272134",
+ "doi": "10.1038/s41467-023-39228-4",
+ "pmid": 37322015,
+ "title": "Dynamic active-site induced by host-guest interactions boost the Fenton-like reaction for organic wastewater treatment",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jun 15;14:3538. doi: 10.1038/s41467-023-39228-4",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-39228-4",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272134/",
+ "caption": "a XRD patterns of as-prepared catalysts. b Co K-edge EXAFS spectra of STC and STLC. c Normalized Co K-edge XANES spectra of STC and STLC samples and the standard Co foil and CoO as reference. d FT k3χ(R) Co K-edge EXAFS of STC and STLC. Inset, schematics of the compositions in the STC and STLC. e Raman spectrum of as-prepared catalysts. f HRTEM images of ST and STLC. g EPR spectra of as-prepared catalysts.",
+ "caption_title": "Structural characterizations.",
+ "abstract": "In heterogeneous catalysis, uncovering the dynamic evolution of active sites in the working conditions is crucial to realizing increased activity and enhanced stability of catalyst in Fenton-like activation. Herein, we capture the dynamic changes in the unit cell of Co/La-SrTiO3 catalyst during the exemplary peroxymonosulfate activation process using X-ray absorption spectroscopy and in situ Raman spectroscopy, revealing the substrate tuned its structural evolution, which is the reversible stretching vibration of O-Sr-O and Co/Ti-O bonds in different orientations. This process effectively promotes the generation of key SO5* intermediates, which is beneficial to the formation of 1O2 and SO4•− from persulfate on the Co active site. Density functional theory and X-ray absorption spectroscopy show that the optimized structural distortion enhanced the metal-oxygen bond strength by tuning the eg orbitals and increased the number of transferred electrons to peroxymonosulfate by about 3-fold, achieving excellent efficiency and stability in removing organic pollutants.",
+ "n_figs": 5,
+ "quote": "Co K-edge EXAFS spectra of STC and STLC. c Normalized Co K-edge XANES spectra of STC and STLC",
+ "role": "system-qualification",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "Multi-technique characterization confirms the engineered material has the intended phase, lattice distortion, oxidation state and defect structure needed for later experiments.",
+ "layout": "7 panels in a grid, spectra and plots with inset schematics, plus two micrographs",
+ "tags": [
+  "structural-characterization",
+  "catalyst-doping",
+  "x-ray-absorption-spectroscopy",
+  "lattice-distortion",
+  "material-qualification"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "micrograph/photo",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense seven-panel figure of characterization data for a family of doped perovskite catalysts, with colour-coded samples (yellow, cyan, blue, red) across panels. Panel a, top left, shows stacked XRD patterns with indexed peaks, an inset zoom of the main peak, and small octahedral cluster drawings of the metal-oxygen units. Panels b and c show EXAFS oscillations and XANES edge spectra for two samples and reference standards, with isobetic points circled and a derivative inset. Panel d, top right, plots Fourier-transformed radial distance. Cartoon insets contrast contraction with support/balance, and dashed lines mark peaks I to III. The bottom row has Raman spectra, two lattice-fringe HRTEM images with yellow arrows and d-spacings, and EPR spectra.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10272134.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10272134.webp",
+ "img": "cc-by"
+}

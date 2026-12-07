@@ -1,0 +1,47 @@
+{
+ "id": "PMC10382490",
+ "pmcid": "PMC10382490",
+ "doi": "10.1038/s41467-023-40188-y",
+ "pmid": 37507362,
+ "title": "Unusual nuclear exchange within a germanium-containing aromatic ring that results in germanium atom transfer",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jul 28;14:4519. doi: 10.1038/s41467-023-40188-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-40188-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382490/",
+ "caption": "a Low-valent compounds exhibiting single-atom transfer reactions. b Reaction of potassium germabenzenide 1 with dibromodigermene 2-Ge which affords germabenzene 3-Ge and molecular germanium clusters via Ge atom transfer.",
+ "caption_title": "Atomic synthons of group 14 elements.",
+ "abstract": "The delivery of single atoms is highly desirable for the straightforward synthesis of complex molecules, however this approach is limited by a lack of suitable atomic transfer reagents. Here, we report a germanium atom transfer reaction employing a germanium analogue of the phenyl anion. The reaction yields a germanium-substituted benzene, along with a germanium atom which can be transferred to other chemical species. The transfer of atomic germanium is demonstrated by the formation of well-defined germanium doped molecules. Furthermore, computational studies reveal that the reaction mechanism proceeds via the first example of an aromatic-to-aromatic nuclear germanium replacement reaction on the germabenzene ring. This unusual reaction pathway was further probed by the reaction of our aromatic germanium anion with a molecular silicon species, which selectively yielded the corresponding silicon-substituted benzene derivative.",
+ "n_figs": 6,
+ "quote": "Reaction of potassium germabenzenide 1 with dibromodigermene 2-Ge which affords germabenzene 3-Ge and molecular germanium clusters via Ge atom transfer.",
+ "role": "gap-framing",
+ "role2": "headline-result",
+ "role_confidence": 0.5,
+ "claim": "Prior reagents deliver single atoms from low-valent species; this work shows a new aromatic anion that transfers one via an unusual exchange.",
+ "layout": "2 panels: four-part prior-art reaction schemes on top, 'This work' branching reaction below",
+ "tags": [
+  "atom-transfer",
+  "prior-art-survey",
+  "single-atom-synthon",
+  "reaction-scheme",
+  "main-group-chemistry"
+ ],
+ "panel_mix": [
+  "schematic",
+  "molecular structure"
+ ],
+ "style": [
+  "data-dense",
+  "minimal"
+ ],
+ "description": "Panel a is a grid of four numbered reaction schemes (I-IV) showing earlier low-valent compounds that donate a single silicon, germanium or lead atom. Each scheme has reactants on the left, an arrow with reagents in the middle and products on the right. Coloured dots and atom labels (purple Si, blue Ge, green Pb) mark the transferred atom. A key of bulky substituent groups sits at the lower right. Panel b, headed 'This work', starts with potassium germabenzenide 1 plus dibromodigermene 2-Ge. Two arrows branch by stoichiometry and solvent (X = 0.5 in THF, X = 1.25 in hexane). They lead to a germanium cluster (5-1 or 7) plus germabenzene 3-Ge. Orange and blue colouring marks the transferred Ge atoms. Captions below the products read 'Ge atom transfer' and 'aromatic to aromatic nuclear exchange'. The eye goes first to the dense top panel, then to the branching scheme below it.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10382490.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10382490.webp",
+ "img": "cc-by"
+}

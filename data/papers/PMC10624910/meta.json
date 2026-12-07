@@ -1,0 +1,47 @@
+{
+ "id": "PMC10624910",
+ "pmcid": "PMC10624910",
+ "doi": "10.1038/s41467-023-42930-y",
+ "pmid": 37923799,
+ "title": "Cathepsin-facilitated invasion of BMI1-high hepatocellular carcinoma cells drives bile duct tumor thrombi formation",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Nov 3;14:7033. doi: 10.1038/s41467-023-42930-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-42930-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10624910/",
+ "caption": "a Association between BMI1 expression and overall survival in patients with hepatocellular carcinoma (n = 194 patients, our cohort). b Correlation studies between BMI1 expression and tumor size in HCC patients (n = 194 patients, our cohort). c Association between BMI1 expression and HCC cancer stages in TCGA (phs000178.v11.p8) (n = 350 patients). d Kaplan–Meier overall survival study of HCC patients with or without BDTT (n = 194 HCC patients, our cohort). e Correlation between BMI1 expression and overall survival in HCC patients with or without BDTT (n = 194 HCC patients, our cohort). f In HCC patients, high BMI1 expression associated with increased incidence of BDTT. Representative pictures of H&E and BMI1 immunohistochemical staining in tumors derived from each group are given. Arrow indicates the position of bile duct. Magnified pictures from each group are given. g, h The relationship between TIC-related protein signature (including CD44/CD133/SOX9) and BMI1 expression in HCC patients. Dotted lines indicate the borders between tumor (T) and the non-tumor compartments (NTC). i, j Correlation studies between TIC-related protein signature expression and BDTT incidence/overall survival in HCC patients (n = 194 patients, our cohort). k Association between TIC-related gene signature expression and HCC patient overall survival in TCGA (phs000178.v11.p8) (n = 364 patients). l Elevated expression of the TIC-related protein signature along with BMI1 was associated with a more unfavorable patient survival outcome when contrasted with patients exhibiting low TIC-related gene signature and BMI1 expression. However, no distinction in overall survival emerged between HCC patients with either low TIC-related gene signature and high BMI1 expression or those displaying high TIC-related gene signature and low BMI1 expression (n = 194 HCC patients, our cohort). m Kaplan–Meier survival study of TIC-related gene signature and BMI1 expression in HCC patients from TCGA (phs000178.v11.p8) (n = 364 patients). a, d, e, j, k–m Log-rank (Mantel-Cox) test. b, c Unpaired two-tailed t test. h Two-sided Pearson correlation test. f, i Two-sided Chi-square test. Scale bars in (a, f, g) 100 μm. Source data are provided in a Source data file.",
+ "caption_title": "In HCC, high BMI1 expression correlates with enhanced TIC-related gene signature expression, increased incidence of BDTT and worse overall survival.",
+ "abstract": "Bile duct tumor thrombosis (BDTT) is a complication mostly observed in patients with advanced hepatocellular carcinoma (HCC), causing jaundice and associated with poor clinical outcome. However, its underlying molecular mechanism is unclear. Here, we develop spontaneous preclinical HCC animal models with BDTT to identify the role of BMI1 expressing tumor initiating cells (BMI1high TICs) in inducing BDTT. BMI1 overexpression transforms liver progenitor cells into BMI1high TICs, which possess strong tumorigenicity and increased trans-intrahepatic biliary epithelial migration ability by secreting lysosomal cathepsin B (CTSB). Orthotopic liver implantation of BMI1high TICs into mice generates tumors and triggers CTSB mediated bile duct invasion to form tumor thrombus, while CTSB inhibitor treatment prohibits BDTT and extends mouse survival. Clinically, the elevated serum CTSB level determines BDTT incidence in HCC patients. Mechanistically, BMI1 epigenetically up-regulates CTSB secretion in TICs by repressing miR-218-1-3p expression. These findings identify a potential diagnostic and therapeutic target for HCC patients with BDTT.",
+ "n_figs": 7,
+ "quote": "high BMI1 expression correlates with enhanced TIC-related gene signature expression, increased incidence of BDTT and worse overall survival",
+ "role": "clinical-motivation",
+ "role2": null,
+ "role_confidence": 0.93,
+ "claim": "In patient cohorts, high expression of a candidate factor and its associated marker signature track with an adverse complication and worse survival.",
+ "layout": "13 panels (a–m) in a dense grid; survival curves dominate, with IHC micrographs and bar plots interspersed",
+ "tags": [
+  "patient-cohort-survival",
+  "biomarker-expression-association",
+  "kaplan-meier-analysis",
+  "complication-incidence",
+  "observational-motivation"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "micrograph/photo"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense 13-panel figure of patient-cohort data, with two-colour comparisons throughout (blue for low expression, red for high). Panel a pairs H&E and BMI1 immunostaining micrographs of low-expression and high-expression tumours with a Kaplan–Meier survival curve. Panels b and c are violin plots comparing tumour size and disease stage between the two groups. Panels d and e are survival curves split by presence of the bile duct complication (BDTT) and by expression level. Panel f has H&E and BMI1 micrographs with magnified insets and arrows marking the bile duct, plus a bar chart of complication incidence. Panel g is a grid of immunostained tumour and non-tumour regions for the BMI1 and stem-like markers CD44, CD133 and SOX9. Panel h is a scatter plot with a correlation fit. Panel i is a bar chart of complication incidence. Panels j–m are further survival curves, using the marker signature and two cohorts: the authors' own and TCGA. Every panel reports a p-value. The eye goes first to the red and blue survival curves.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10624910.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10624910.webp",
+ "img": "cc-by"
+}

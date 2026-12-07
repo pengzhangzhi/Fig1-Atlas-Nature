@@ -1,0 +1,47 @@
+{
+ "id": "PMC12603277",
+ "pmcid": "PMC12603277",
+ "doi": "10.1038/s41467-025-65676-1",
+ "pmid": 41213938,
+ "title": "Tumour sampling conditions perturb the metabolic landscape of clear cell renal cell carcinoma",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Nov 10;16:9896. doi: 10.1038/s41467-025-65676-1",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-65676-1",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12603277/",
+ "caption": "See also Supplementary Fig. 1. A Schematic of in vivo patient tissue sampling during surgery (intraoperative) and the planned multiomics analyses. B Principal Component Analysis (PCA) plot on metabolomics data from ccRCC tumours (pink) and kidneys (black). n = 5 patients (symbol shape) with 1- 3 multiregional samples per patient tissue, see Supplementary Table 1. C Heatmap of metabolite fold change (ccRCC vs kidney) for all matched patient (ID colour) tumour samples (n = 12 tumour samples taken from 5 patients). Cluster (Cluster colour) was assigned based on hierarchal clustering and metabolites are grouped by metabolite type (Metabolite type colour). D Violin plot of urea cycle metabolite Log2FC (ccRCC vs kidney) showing the assigned clusters from (C) with cluster 1 (black) and cluster 2 (grey). Violin plots display the median, 1st and 3rd quartiles. p = 0.002 (arginine), p = 0.003 (ornithine), p = 0.006 (citrulline), p = 0.003 (aspartate), p = 0.003 (proline), p = 0.013 (glutamate), and p = 0.003 (N-acetylputrescine). E Correlation plot comparing protein and RNA normalised enrichment scores (NES) for Hallmarks Gene Set Enrichment Analysis (GSEA) (ccRCC vs kidney). Symbol colour denotes significant NES scores (black) and non-significant scores (grey). F Volcano plot of protein NES for metabolic gene signature sets (MGSS) GSEA (ccRCC vs kidney). Symbol colour denotes significantly up (red), significantly down (blue), and non-significant scores (grey). *p < 0.05, **p < 0.01 by two-sided Student’s t-test using Benjamini-Hochberg correction (D). Correlation coefficients calculated using two-sided Spearman’s method with LOESS regression line fitted (E). Source data are provided as a Source Data file. (A) created in BioRender. Burge, S. (2025) https://BioRender.com/n43g446.",
+ "caption_title": "Multimodal characterisation of clear cell renal cell carcinoma (ccRCC) tumours in vivo.",
+ "abstract": "Human isotopic tracer studies are key for in vivo studies of cancer metabolism. Yet, the effects of sampling conditions on the tissue metabolome remain understudied. Here, we perform a 13C-glucose study coupled with metabolomic, transcriptomic, and proteomic profiling in patients with clear cell renal cell carcinoma (ccRCC) to assess the impact of ischaemia on tissues sampled intraoperatively and post-surgical resection, where tissues are exposed to varying degrees of warm ischaemia. Although several metabolic features were preserved, including suppressed TCA cycle activity, ischaemia masked other metabolic phenotypes of ccRCC, such as suppressed gluconeogenesis. Notably, normal kidneys were more metabolically susceptible to ischaemia than the ccRCC tumours. Despite their overall stability, ischaemia caused subtle changes in the proteome and transcriptome. Using orthotopic ccRCC-derived xenografts, we evidenced that prolonged ischaemia disrupted the tissue metabolome stability. Overall, minimising tissue ischaemia is pivotal in accurately profiling cancer metabolism in patient studies.",
+ "n_figs": 4,
+ "quote": "Schematic of in vivo patient tissue sampling during surgery (intraoperative) and the planned multiomics analyses.",
+ "role": "headline-result",
+ "role2": "system-qualification",
+ "role_confidence": 0.5,
+ "claim": "Matched tumour and normal tissue sampled in vivo show distinct, heterogeneous molecular profiles across metabolome, proteome and transcriptome, establishing the baseline phenotype that later perturbations are compared against.",
+ "layout": "6 panels in 3 rows: schematic and PCA on top, heatmap and violins in the middle, two omics plots below",
+ "tags": [
+  "multi-omics-profiling",
+  "in-vivo-sampling",
+  "tumour-vs-normal",
+  "metabolic-heterogeneity",
+  "baseline-phenotype"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Six panels, A to F. Panel A is a BioRender-style cartoon of a patient on the operating table. It shows a 13C-glucose infusion on one side and multiregional kidney sampling on the other. A boxed list reads Metabolomics, Proteomics, Transcriptomics. Panel B is a PCA scatter in which pink tumour points separate from black kidney points. Symbol shape marks each of five patients. Panel C is a large clustered heatmap of metabolite fold changes. Coloured side bars mark patient ID, cluster and metabolite class, and a dendrogram sits above. Panel D shows violin plots of urea-cycle metabolites, split by the two clusters. Panel E is a scatter of protein against RNA enrichment scores for Hallmark gene sets, with labelled hypoxia and glycolysis sets and a fitted curve. Panel F is a volcano plot of metabolic gene sets, mostly down in tumour, with blue and red highlights and boxed labels.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12603277.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12603277.webp",
+ "img": "cc-by"
+}

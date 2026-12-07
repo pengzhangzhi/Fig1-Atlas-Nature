@@ -1,0 +1,6 @@
+I'm writing a paper and need a Figure 1.
+My draft: examples/lactate-sensor/draft.md
+
+Use Fig1 Atlas (Nature family) to design it: clone https://github.com/pengzhangzhi/Fig1-Atlas-Nature
+and follow its SKILL.md. Show me 3 to 5 Figure 1s from published papers that make the same kind of
+argument as mine, recommend one, and map my content onto its panels. After I pick, draft the figure.

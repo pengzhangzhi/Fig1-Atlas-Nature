@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.cache/
+*.tmp
+/pipeline/.env
+/_site/
+/data/vectors.bin.tmp

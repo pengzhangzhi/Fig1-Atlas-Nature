@@ -1,0 +1,49 @@
+{
+ "id": "PMC11779865",
+ "pmcid": "PMC11779865",
+ "doi": "10.1038/s41467-025-56441-5",
+ "pmid": 39880824,
+ "title": "Gemistocytic tumor cells programmed for glial scarring characterize T cell confinement in IDH-mutant astrocytoma",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Jan 29;16:1156. doi: 10.1038/s41467-025-56441-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-56441-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11779865/",
+ "caption": "a Flowchart of study setup and methods. b Venn diagram of the sample n for each analysis modality. c Heatmap of log-transformed cell counts and inter-cell distance z-scores (n = 1293 ROIs; n = 75 samples). Columns are ordered by ROI T cell count, top annotations show patient and ROI characteristics. For distance data, blue indicates a negative z-score and higher cell clustering than expected. Red indicates a positive z-score and higher cell dispersion than expected. d Representative images from multiplex IF stainings of three tissue phenotypes based on T cell quantity and location; T cells in the perivascular space (T cell cuff), T cells in the stroma and T cells absent regions. e Representative IF image of CD3 (T cells) and LAMA2 (parenchymal basement membrane) for a T cell cuff. f Cell distance to nearest CD31+ vessel structure. The red area indicates the median cuff radius of T cell cuffs containing three or more T cells. Kolmogorov–Smirnov test, two-sided (n = 11; p < 2.2 × 10−16). g Area-adjusted T cell counts for cuff area and stromal area. Wilcoxon rank sum test, two-sided (n = 13; p = 0.0002). h Count values for all cell subsets separated for ROI tissue phenotype (n = 667 T cells absent, n = 184 T cells PS, n = 359 T cells in S). Wilcoxon rank sum test, two-sided, fdr corrected (p values from top to bottom per header: Total cells: 2.57 × 10⁻⁸, 3.38 × 10⁻¹⁵; Tumor cells: 0.021; TAMs: 3.55 × 10⁻¹⁰, 1.23 × 10⁻²¹; CD4 T cells: 5.09 × 10⁻¹²², 1.62 × 10⁻¹², 2.90 × 10⁻¹⁶⁷; CD8 T cells: 2.44 × 10⁻¹⁰⁴, 5.13 × 10⁻¹², 1.99 × 10⁻⁸⁹; B cells: 1.54 × 10⁻⁵¹, 9.41 × 10⁻²¹, 3.68 × 10⁻⁷). i Inter-cell distance z-scores for immune cell subsets in tissue phenotypes. Boxplots display distance between cell types indicated in the plot title (from) and x-axis annotations (to). Wilcoxon rank sum test, two-sided, fdr corrected (n for all ROI groups are shown in Supplementary Data 15; p values from left to right per header: B cell: 2.53 × 10⁻¹⁰, 8.81 × 10⁻²⁵, 4.68 × 10⁻²⁵, 0.0011; CD8 T cell: 2.50 × 10⁻⁹, 1.23 × 10⁻²⁴, 2.98 × 10⁻⁵⁰, 0.0972; CD4 T cell: 2.21 × 10⁻⁵, 2.40 × 10⁻⁷⁸, 2.19×10⁻¹¹, 0.1477; TAM: 7.55 × 10⁻⁵, 9.29 × 10⁻³⁹, 8.11 × 10⁻¹⁶, 1.96 × 10⁻⁶). Scale bars in (d, e) show 100 µm. S stroma, PS perivascular space, TAM tumor associated macrophage, ROI region of interest, CNV copy number variation, ns not significant. Boxplots in (g–i) show the hinges at the first and third quartiles with the median as the center. The whiskers show min and max value until 1.5 times the interquartile range.",
+ "caption_title": "T cell distributions show distinct spatial tissue phenotypes in IDHmt astrocytoma.",
+ "abstract": "Isocitrate dehydrogenase 1/2 mutant (IDHmt) astrocytoma is considered a T cell-deprived tumor, yet little is known regarding the phenotypes underlying T cell exclusion. Using bulk, single nucleus and spatial RNA and protein profiling, we demonstrate that a distinct spatial organization underlies T cell confinement to the perivascular space (T cell cuff) in IDHmt astrocytoma. T cell cuffs are uniquely characterized by a high abundance of gemistocytic tumor cells (GTC) in the surrounding stroma. Integrative analysis shows that GTC-high tumors are enriched for lymphocytes and tumor associated macrophages (TAM) and express immune cell migration and activation programs. Specifically, GTCs constitute a distinct sub-cluster of the astrocyte-like tumor cell state that co-localizes with immune reactive TAMs. Neighboring GTCs and TAMs express receptor-ligand pairs characteristic of reactive astrogliosis and glial scarring, such as SPP1/CD44 and IL-1β/IL1R1. Collectively, we reveal that T cell confinement in IDHmt astrocytomas associates with GTC-TAM networks that mimic glial scarring mechanisms.",
+ "n_figs": 5,
+ "quote": "Representative images from multiplex IF stainings of three tissue phenotypes based on T cell quantity and location",
+ "role": "study-design",
+ "role2": "headline-result",
+ "role_confidence": 0.6,
+ "claim": "A multimodal cohort setup is laid out, then spatial quantification shows a key cell type confined to a specific tissue compartment, defining distinct tissue phenotypes.",
+ "layout": "9 panels: cohort flowchart and Venn on top, heatmap, images, then plots below",
+ "tags": [
+  "multimodal-cohort",
+  "spatial-profiling",
+  "immune-cell-localization",
+  "tissue-phenotypes",
+  "perivascular-confinement"
+ ],
+ "panel_mix": [
+  "flow/consort diagram",
+  "micrograph/photo",
+  "quantitative plot",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "The top row has a cohort flowchart. It splits one patient cohort into four assay arms plus a validation set, with sample and patient counts in boxes. Beside it is a four-set Venn diagram of sample overlap between assays, shaded in teal. Below, a wide annotated heatmap fills the page. Columns are regions of interest ordered by T cell count, with colored annotation bars above and clustered rows for cell counts and inter-cell distances. The next row has dark-background multiplex fluorescence images of three tissue phenotypes: T cells around vessels, T cells in stroma and T cells absent. A four-channel image strip follows, with a density curve of distance to vessels and a cuff-versus-stroma box plot beside it. The bottom has a grid of boxplots comparing cell counts and inter-cell distance z-scores across the three phenotypes, with significance stars. Green and teal shades distinguish groups.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11779865.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11779865.webp",
+ "img": "cc-by"
+}

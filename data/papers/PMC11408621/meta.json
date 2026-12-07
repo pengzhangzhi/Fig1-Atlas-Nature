@@ -1,0 +1,49 @@
+{
+ "id": "PMC11408621",
+ "pmcid": "PMC11408621",
+ "doi": "10.1038/s41467-024-52296-4",
+ "pmid": 39289357,
+ "title": "Identifying genetic variants associated with chromatin looping and genome function",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Sep 18;15:8174. doi: 10.1038/s41467-024-52296-4",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-52296-4",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11408621/",
+ "caption": "A Schematic of the cohort, cell type, and data used in iQTL analysis. B Workflow of iQTL derivation from donor-wise HiChIP data together with genotype and ChIP-seq peak information. Union of HiChIP loops (derived from FitHiChIP) together with the donor-wise genotype information are used to run RASQUAL analysis. Final set of iQTLs (and associated HiChIP loops) are derived by combining outputs from three RASQUAL models and the paired t-test analysis of allele-specific reads. These iQTLs are further characterized and categorized with respect to their overlap with reference eQTLs, hQTLs, fine-mapped GWAS SNPs, colocalized SNPs (between eQTL and GWAS statistics), TF binding motif annotations, regulatory regions (e.g., ChIP-seq peaks) as well as reference SNP annotations. C Schematic of SNPs tested for association with one HiChIP loop. For each loop between two 5kb anchors, SNPs within the 15 kb region surrounding each anchor (+/−1 bin from the anchor) are tested for association with the HiChIP loop. QC quality control, CC HiChIP contact counts, VCF variant calling format, eQTL expression quantitative trait loci, hQTL histone quantitative trait loci.",
+ "caption_title": "Workflow of iQTL derivation.",
+ "abstract": "Here we present a comprehensive HiChIP dataset on naïve CD4 T cells (nCD4) from 30 donors and identify QTLs that associate with genotype-dependent and/or allele-specific variation of HiChIP contacts defining loops between active regulatory regions (iQTLs). We observe a substantial overlap between iQTLs and previously defined eQTLs and histone QTLs, and an enrichment for fine-mapped QTLs and GWAS variants. Furthermore, we describe a distinct subset of nCD4 iQTLs, for which the significant variation of chromatin contacts in nCD4 are translated into significant eQTL trends in CD4 T cell memory subsets. Finally, we define connectivity-QTLs as iQTLs that are significantly associated with concordant genotype-dependent changes in chromatin contacts over a broad genomic region (e.g., GWAS SNP in the RNASET2 locus). Our results demonstrate the importance of chromatin contacts as a complementary modality for QTL mapping and their power in identifying previously uncharacterized QTLs linked to cell-specific gene expression and connectivity.",
+ "n_figs": 6,
+ "quote": "Final set of iQTLs (and associated HiChIP loops) are derived by combining outputs from three RASQUAL models and the paired t-test",
+ "role": "tool-validation",
+ "role2": "study-design",
+ "role_confidence": 0.5,
+ "claim": "A multi-stage analysis pipeline, from donor cohort and raw assays through statistical inference to downstream annotation, is laid out so the derived association set can be trusted.",
+ "layout": "3 panels; cohort schematic top, large colour-banded pipeline flowchart below, small inset top-right",
+ "tags": [
+  "analysis-workflow",
+  "variant-association-mapping",
+  "pipeline-overview",
+  "cohort-design",
+  "multi-model-inference"
+ ],
+ "panel_mix": [
+  "schematic",
+  "flow/consort diagram",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "data-dense",
+  "icon-heavy"
+ ],
+ "description": "Panel A, top left, shows a row of grey human silhouettes labelled as a cohort of 30. An arrow leads through cell sorting to a blue cell icon, then to a boxed arc-contact map shown for several donors. A genotype bit-matrix and a blue peak track sit below it. Panel C, top right, is a line diagram of two anchors, each with a flanking variant window. Panel B fills the lower two thirds as a vertical flowchart in three colour-bordered bands: purple pre-processing, orange inference, green validation. Boxes in pastel purple, yellow and salmon are linked by thick blue arrows. The inference band holds two small plots: a dot-and-box plot by genotype, and an allele-specific read plot. Four statistical model boxes converge into one final output box. Green-band annotation boxes branch below it.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11408621.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11408621.webp",
+ "img": "cc-by"
+}

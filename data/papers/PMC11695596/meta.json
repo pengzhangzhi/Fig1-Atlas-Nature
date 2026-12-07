@@ -1,0 +1,49 @@
+{
+ "id": "PMC11695596",
+ "pmcid": "PMC11695596",
+ "doi": "10.1038/s41467-024-55368-7",
+ "pmid": 39747868,
+ "title": "Evidence for saddle point-driven charge density wave on the surface of heavily hole-doped iron arsenide superconductors",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Jan 2;16:253. doi: 10.1038/s41467-024-55368-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-55368-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11695596/",
+ "caption": "a Crystal structure of Ba1−xKxFe2As2 (x ≈ 0.77). b Its two possible cleaved surfaces: Ba/K- and As- terminated surfaces (side view). c STM topographic image obtained from the disordered Ba/K terminated surface [(V, I) = (80 mV, 80 pA), image size: (100 nm)2]. d Differential conductance (dI/dV) as a function of bias voltage (V) and position (x) spectra measured along the red arrowed line in c [spectroscopic set-point (Vs, Is) = 15 mV, 200 pA; amplitude of bias modulation used \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${V}_{{{{{\\rm{mod}}}}}}=0.25\\,{{{{\\rm{mV}}}}}$$\\end{document}Vmod=0.25mV]. Spectra were obtained at a temperature of 4.2 K. Spectra are vertically offset for clarity. e Histogram of the superconducting gap sizes (ΔSC), calculated by measuring the separation distance between the coherence peaks. f Large-scale topographic image of As-terminated surface obtained after the displacement of the Ba/K atoms to the edges of the imaged region [(V, I) = (80 mV, 100 pA), image size: (110 nm)2]. g Atomically-resolved topographic image obtained from the central part of f [(V, I) = ( − 10 mV, 300 pA), image size: (40 nm)2]. The image shows that the As-terminated surface exhibits (1 × 1) As- unit cell, and \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$(\\sqrt{2}\\times \\sqrt{2})$$\\end{document}(2×2) spatial periodicity originating from surface reconstruction. h Fast Fourier transform of g, where black circles mark the (1 × 1) unit cell Bragg peaks, blue circles mark the peaks associated with the \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$(\\sqrt{2}\\times \\sqrt{2})$$\\end{document}(2×2) surface reconstruction, and red squares mark the additional ordering peaks.",
+ "caption_title": "Identification of surface terminations of Ba1−xKxFe2As2 (x ≈ 0.77).",
+ "abstract": "Unconventional superconductivity is known for its intertwining with other correlated states, making exploration of the intertwined orders important for understanding its pairing mechanism. In particular, spin and nematic orders are widely observed in iron-based superconductors; however, the presence of charge order is uncommon. Using scanning tunnelling microscopy, and through expanding the phase diagram of iron-arsenide superconductor Ba1−xKxFe2As2 to the hole-doping regime beyond KFe2As2 by surface doping, we demonstrate the formation of a charge density wave (CDW) on the arsenide surface of heavily hole-doped Ba1−xKxFe2As2. Its emergence suppresses superconductivity completely, indicating their direct competition. Notably, the CDW emerges when the saddle points approach the Fermi level, where its wavevector matches with those linking the saddle points, suggesting saddle-point nesting as its most probable formation mechanism. Our findings offer insights into superconductivity and intertwined orders, and a platform for studying them in iron-based superconductors close to the half-filled configuration.",
+ "n_figs": 4,
+ "quote": "Ba/K- and As- terminated surfaces (side view)",
+ "role": "system-qualification",
+ "role2": "background-primer",
+ "role_confidence": 0.6,
+ "claim": "The material under study is shown to cleave into two distinct surface types, and the clean, ordered one is identified and characterized as the stage for later experiments.",
+ "layout": "8 panels in two rows; structure schematics left, STM images and spectra center, FFT right",
+ "tags": [
+  "scanning-probe-microscopy",
+  "surface-termination",
+  "sample-characterization",
+  "cleaved-surface-identification",
+  "superconductor-surface"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot",
+  "map"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Eight panels, a to h. Panel a is a 3D crystal-structure ball-and-stick model with colored atoms (blue Ba/K, orange Fe, green As) and axes. Panel b is a side-view cleavage diagram with two labelled surfaces, Ba/K and As. Panel c is a blue-white speckled STM topograph of the disordered Ba/K surface, with a red arrow along a line cut. Panel d is a stack of offset dI/dV spectra along that arrow, showing gap-like dips. Panel e is a lollipop histogram of superconducting gap sizes, with a mean of 5.1 meV. Panel f is a large dark-blue topograph of the As surface, with Ba/K adatoms piled at the right edge. Panel g is an atomically resolved zoom of that surface. Panel h is a Fourier transform with black, red and blue dashed circles marking the Bragg peaks and the two superlattice peak sets. The eye goes first to the crystal model, then to the blue STM images.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11695596.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11695596.webp",
+ "img": "cc-by"
+}

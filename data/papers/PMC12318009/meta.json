@@ -1,0 +1,48 @@
+{
+ "id": "PMC12318009",
+ "pmcid": "PMC12318009",
+ "doi": "10.1038/s41467-025-62331-7",
+ "pmid": 40753079,
+ "title": "Observation of the anomalous Nernst effect in altermagnetic candidate Mn5Si3",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Aug 2;16:7111. doi: 10.1038/s41467-025-62331-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-62331-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12318009/",
+ "caption": "a Schematic illustration of the experiment: A longitudinal temperature gradient ∇ T induces a spontaneous transverse voltage Vy. b A cross-section of a typical sample, i.e., substrate/MnSi buffer layer/Mn5Si3 layer, captured by scanning transmission electron microscopy, including crystal structure models in the left panel. c Transverse Nernst signal Syx as a function of applied magnetic field for a sample temperature of 216 K. The figure also includes the field dependence of the anomalous Hall conductivity for comparison. d Ab initio calculations of the band structure of Mn5Si3 (the left panel) including the calculated anomalous Nernst conductivities at 58 K and 216 K (the right panel).",
+ "caption_title": "The anomalous Nernst effect in Mn5Si3.",
+ "abstract": "The anomalous Nernst effect generates a voltage transverse to an applied thermal gradient in some magnetically ordered systems. While the effect was considered excluded in compensated magnetic materials with collinear ordering, in the recently identified symmetry-class of altermagnets, the anomalous Nernst effect is possible despite the compensated collinear spin arrangement. In this work, we show that epitaxial Mn5Si3 thin films grown on Si manifest an anomalous Nernst effect with a finite spontaneous signal at zero magnetic field despite the vanishing spontaneous magnetization. We attribute this to the previously theoretically predicted and experimentally corroborated altermagnetism of epitaxial Mn5Si3 thin films grown on Si. The observed spontaneous anomalous Nernst coefficient reaches the value of 0.26 μV/K with the corresponding spontaneous Nernst conductivity of 0.22 A/(K ⋅ m). To complement our measurements, we perform density-functional theory calculations of the momentum-resolved anomalous Nernst conductivity, highlighting the contributions of altermagnetic pseudonodal surfaces and ladder transitions to the Berry curvature. Our results illustrate the value of unconventional d-wave wave altermagnets composed of abundant and non-toxic light elements for thermo-electrics and spin-caloritronics.",
+ "n_figs": 5,
+ "quote": "A longitudinal temperature gradient ∇ T induces a spontaneous transverse voltage Vy.",
+ "role": "headline-result",
+ "role2": "concept-schematic",
+ "role_confidence": 0.5,
+ "claim": "A compensated magnet that should lack the effect shows a spontaneous transverse thermoelectric signal at zero field, matched by its Hall response and by first-principles calculations.",
+ "layout": "4 panels in 2x2 grid: setup schematic, micrograph, hysteresis plot, band structure",
+ "tags": [
+  "anomalous-nernst-effect",
+  "compensated-magnet-signal",
+  "hysteresis-loop-at-zero-field",
+  "epitaxial-film-characterization",
+  "theory-experiment-agreement"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Four panels in a 2x2 grid. Panel a is a 3D cartoon of a layered film slab with a temperature-gradient arrow (yellow to purple), two voltage contacts wired to a voltmeter Vy, and a crystal motif of purple Mn and teal Si atoms on top. It also has a small Brillouin-zone inset and axes labels. Panel b has three atomic-resolution STEM insets, with overlaid atom models for Mn5Si3, the MnSi buffer and the Si substrate. Next to them is a large lattice cross-section image with a 5 nm scale bar. Panel c plots a noisy orange Nernst signal against magnetic field, showing a hysteresis loop. A black anomalous Hall curve is overlaid on it. Panel d shows a band structure coloured red to blue by spin, with a side plot of calculated Nernst conductivity at two temperatures. The eye goes first to the 3D schematic and then to the loop.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12318009.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12318009.webp",
+ "img": "cc-by"
+}

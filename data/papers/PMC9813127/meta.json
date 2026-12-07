@@ -1,0 +1,48 @@
+{
+ "id": "PMC9813127",
+ "pmcid": "PMC9813127",
+ "doi": "10.1038/s41467-022-35688-2",
+ "pmid": 36599820,
+ "title": "Ligand-controlled stereodivergent alkenylation of alkynes to access functionalized trans- and cis-1,3-dienes",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jan 4;14:55. doi: 10.1038/s41467-022-35688-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-022-35688-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9813127/",
+ "caption": "a Previous work: photocatalyst-controlled stereodivergent sulfonylarylation of alkynes. b This work: ligand-controlled stereodivergent alkenylation of alkynes to access functionalized 1,3-dienes. PC photocatalyst, EnT energy transfer, dppf 1,1-bis(diphenylphosphino)ferrocene, phen 1,10-phenanthroline.",
+ "caption_title": "Background and recent work of carbosulfonylation of alkynes.",
+ "abstract": "Precise stereocontrol of functionalized alkenes represents a long-standing research topic in organic synthesis. Nevertheless, the development of a catalytic, easily tunable synthetic approach for the stereodivergent synthesis of both E-selective and even more challenging Z-selective highly substituted 1,3-dienes from common substrates remains underexploited. Here, we report a photoredox and nickel dual catalytic strategy for the stereodivergent sulfonylalkenylation of terminal alkynes with vinyl triflates and sodium sulfinates under mild conditions. With a judicious choice of simple nickel catalyst and ligand, this method enables efficient and divergent access to both Z- and E-sulfonyl-1,3-dienes from the same set of simple starting materials. This method features broad substrate scope, good functional compatibility, and excellent chemo-, regio-, and stereoselectivity. Experimental and DFT mechanistic studies offer insights into the observed divergent stereoselectivity controlled by ligands.",
+ "n_figs": 6,
+ "quote": "b This work: ligand-controlled stereodivergent alkenylation of alkynes to access functionalized 1,3-dienes.",
+ "role": "gap-framing",
+ "role2": "concept-schematic",
+ "role_confidence": 0.8,
+ "claim": "A prior method achieves divergent outcomes with a costly, product-dependent control element; this work reaches the same divergence with a simple, tunable ligand switch from shared starting materials.",
+ "layout": "2 stacked panels, prior work above, this work below, left-to-right reaction schemes",
+ "tags": [
+  "stereodivergent-synthesis",
+  "ligand-controlled-selectivity",
+  "photoredox-nickel-catalysis",
+  "prior-vs-this-work",
+  "divergent-catalysis"
+ ],
+ "panel_mix": [
+  "schematic",
+  "molecular structure"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "minimal"
+ ],
+ "description": "Two stacked, boxed panels. Panel a (grey border) shows the previous work as a left-to-right reaction scheme: alkyne, aryl halide and sulfinate salt react under blue LED with a Ni/photocatalyst pair, giving one stereoisomeric product (Ru-PC, pink box). An energy-transfer arrow then leads to the opposite isomer (Ir-PC, green box). Two bullet limitations sit at the bottom. Panel b (blue border) shows this work. Alkyne, vinyl triflate and sulfinate feed a fork. The purple branch (terpyridine, Ni(I) pathway) gives the E-selective 1,3-diene in red. The blue branch (dppf/phen, Ni(0) pathway) gives the Z-selective diene in blue. Ligand structures are drawn in boxes at right. A row of blue bullet advantages runs along the bottom. Colour-coded branches draw the eye first.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC9813127.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC9813127.webp",
+ "img": "cc-by"
+}

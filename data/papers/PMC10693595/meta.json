@@ -1,0 +1,49 @@
+{
+ "id": "PMC10693595",
+ "pmcid": "PMC10693595",
+ "doi": "10.1038/s41467-023-43011-w",
+ "pmid": 38042814,
+ "title": "Targeted mutagenesis of the herpesvirus fusogen central helix captures transition states",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Dec 2;14:7958. doi: 10.1038/s41467-023-43011-w",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-43011-w",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10693595/",
+ "caption": "a A diagram of the linear structure for VZV gB highlighting the location of the DIII central helix. The signal sequence is depicted by the crossed white box. Colored regions (residues 115–736) correspond to domains in the cryo-EM structure; DI (cyan), DII (green), DIII (yellow), DIV (orange), DV (red) and linker regions (hot pink). Amino acids 526EHV528 (bold) were targeted for mutagenesis. b and c Trimer and monomer models for VZV gB prefusion (b) by SWISS Model20 and postfusion (c) from the 2.8 Å cryo-EM structure3. The inset shows the 526EHV528 site in the DIII central helix. d Single plane views of representative tomographic reconstructions (see Supplementary Table 1) from cryo-ET of EVs produced by BHK-21 cells transfected with gB[H527P] or WT gB expression vectors. Upper and lower panels are different planes from the same tomogram to show side and top views of gB[H527P] or WT gB expressed on EVs. Boxes with dashed lines are magnified areas shown in the insets. Scale bars shown are for each panel and inset.",
+ "caption_title": "The point mutation H527P constrains VZV gB in a prefusion conformation.",
+ "abstract": "Herpesviruses remain a burden for animal and human health, including the medically important varicella-zoster virus (VZV). Membrane fusion mediated by conserved core glycoproteins, the fusogen gB and the heterodimer gH-gL, enables herpesvirus cell entry. The ectodomain of gB orthologs has five domains and is proposed to transition from a prefusion to postfusion conformation but the functional relevance of the domains for this transition remains poorly defined. Here we describe structure-function studies of the VZV gB DIII central helix targeting residues 526EHV528. Critically, a H527P mutation captures gB in a prefusion conformation as determined by cryo-EM, a loss of membrane fusion in a virus free assay, and failure of recombinant VZV to spread in cell monolayers. Importantly, two predominant cryo-EM structures of gB[H527P] are identified by 3D classification and focused refinement, suggesting they represented gB conformations in transition. These studies reveal gB DIII as a critical element for herpesvirus gB fusion function.",
+ "n_figs": 5,
+ "quote": "The point mutation H527P constrains VZV gB in a prefusion conformation.",
+ "role": "headline-result",
+ "role2": "background-primer",
+ "role_confidence": 0.5,
+ "claim": "A single targeted point mutation locks a molecular machine in its pre-transition form, shown by structural models and direct imaging versus the wild-type's relaxed end-state form.",
+ "layout": "4 sections: domain bar top, two structural models middle, 2x2 tomogram grid with insets bottom",
+ "tags": [
+  "point-mutation",
+  "conformational-state-trapping",
+  "cryo-electron-tomography",
+  "protein-domain-map",
+  "prefusion-vs-postfusion"
+ ],
+ "panel_mix": [
+  "schematic",
+  "molecular structure",
+  "micrograph/photo",
+  "sequence/alignment"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "A top linear domain bar, numbered by residue, shows five colour-coded domains. A zoom-out line points to the amino-acid sequence of the targeted central helix, with the three mutated residues in bold. Below, two paired ribbon-model panels show the protein as a trimer and as a single monomer: a compact prefusion form and an elongated postfusion form. Both use the same domain colours. Boxed insets rotate 90° to show the targeted residues as sticks on a yellow helix. The bottom half is a 2x2 grid of grayscale cryo-electron tomogram slices. The mutant is on the left and wild type on the right, with dashed boxes and magnified insets showing the protein on vesicle surfaces. Scale bars give size.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10693595.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10693595.webp",
+ "img": "cc-by"
+}

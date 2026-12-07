@@ -1,0 +1,47 @@
+{
+ "id": "PMC10319884",
+ "pmcid": "PMC10319884",
+ "doi": "10.1038/s41467-023-39628-6",
+ "pmid": 37402722,
+ "title": "High-speed scanless entire bandwidth mid-infrared chemical imaging",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jul 4;14:3929. doi: 10.1038/s41467-023-39628-6",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-39628-6",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10319884/",
+ "caption": "a Conceptual illustration of high-speed scanless mid-infrared (MIR) hyperspectral chemical imaging. b Mid-infrared hyperspectral chemical imaging setup. M1, M2, M3, and M4: mirrors (high reflection for ωF), BS: beam splitter with 70% transmittance and 30% reflectance. BBO: β-BaB2O4 (type-I, cut angle 29˚, thickness 100 µm). CM1: dielectric concave mirror (high reflection for ωF and ωSHG, radius of curvature: 1.5 m), CM2: aluminium-coated concave mirror (radius of curvature: 0.5 m) with a hole of 7 mm diameter, CM3, CM4, and CM5: gold-coated concave mirrors (radius of curvature, CM3: 0.5 m, CM4: 0.4 m and CM5: 0.3 m), CR: corner reflector with two mirrors (high reflection for ωF), LPF: long pass filter (Semrock FF01-776/LP-25, cut-on wavelength: 783 nm), SPF: short pass filter (Semrock FF01-770/SP-25, cut-on wavelength: 752 nm), Lens: achromatic lens (focal length 200 mm), M5 and M6: aluminium-coated mirrors, BPF: tunerable bandpass filter set (Semrock TBP01-704/13-25x36 and TBP01-790/12-25x36), HSI: hyperspectral imaging unit (EBA JAPAN, SIS-H-0.45nm, number of effective pixels: 640 × 480), II-HSC: a high-speed gated image intensifier unit (Hamamatsu, 10880-13F) and a high-speed camera (Phantom, VEO 410L).",
+ "caption_title": "Concept and setup of the high-speed scanless mid-infrared hyperspectral chemical imaging.",
+ "abstract": "Mid-infrared spectroscopy probes molecular vibrations to identify chemical species and functional groups. Therefore, mid-infrared hyperspectral imaging is one of the most powerful and promising candidates for chemical imaging using optical methods. Yet high-speed and entire bandwidth mid-infrared hyperspectral imaging has not been realized. Here we report a mid-infrared hyperspectral chemical imaging technique that uses chirped pulse upconversion of sub-cycle pulses at the image plane. This technique offers a lateral resolution of 15 µm, and the field of view is adjustable between 800 µm × 600 µm to 12 mm × 9 mm. The hyperspectral imaging produces a 640 × 480 pixel image in 8 s, which covers a spectral range of 640–3015 cm–1, comprising 1069 wavelength points and offering a wavenumber resolution of 2.6–3.7 cm–1. For discrete frequency mid-infrared imaging, the measurement speed reaches a frame rate of 5 kHz, the repetition rate of the laser. As a demonstration, we effectively identified and mapped different components in a microfluidic device, plant cell, and mouse embryo section. The great capacity and latent force of this technique in chemical imaging promise to be applied to many fields such as chemical analysis, biology, and medicine.",
+ "n_figs": 6,
+ "quote": "Conceptual illustration of high-speed scanless mid-infrared (MIR) hyperspectral chemical imaging. b Mid-infrared hyperspectral chemical imaging setup.",
+ "role": "tool-validation",
+ "role2": "concept-schematic",
+ "role_confidence": 0.6,
+ "claim": "A new instrument is conceived as a global-excitation, upconversion-and-detect pipeline, then laid out as a buildable optical system.",
+ "layout": "2 panels: concept flow strip on top, full optical setup diagram below, left-to-right",
+ "tags": [
+  "instrument-design",
+  "optical-setup-schematic",
+  "signal-conversion-pipeline",
+  "hyperspectral-imaging",
+  "method-concept"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "text-heavy"
+ ],
+ "description": "Two stacked schematic panels with no data plots. Panel a is a left-to-right flow strip. A gridded sample is hit by a red pulse (13.6 fs, 3–30 µm), and inset pulse waveforms (chirped pulse, free induction decay) follow. Block arrows lead through up conversion, an image plane, spectroscopy and mapping. Pixel grids change from blue to multicoloured to a final chemical map, ending in a green 'chemical imaging' cloud. Panel b is a dense optical layout. Thick red beam paths run between labelled mirrors, a beam splitter, a grating pair and concave mirrors. A yellow mid-infrared beam passes through the sample. Cyan and blue beams reach the detectors, HSI and II-HSC, at the right. Equations label each stage of the conversion. The eye goes first to the red and yellow beam paths and the top flow arrows.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10319884.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10319884.webp",
+ "img": "cc-by"
+}

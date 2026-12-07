@@ -1,0 +1,46 @@
+{
+ "id": "PMC11087505",
+ "pmcid": "PMC11087505",
+ "doi": "10.1038/s41467-024-48282-5",
+ "pmid": 38729950,
+ "title": "Multiplexed bulk and single-cell RNA-seq hybrid enables cost-efficient disease modeling with chimeric organoids",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 May 10;15:3946. doi: 10.1038/s41467-024-48282-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-48282-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11087505/",
+ "caption": "a A schematic illustration of the experimental pipeline as applied to chimeric organoids. b The computational model Vireo-bulk for demultiplexing mixed donors in bulk RNA-Seq by using expressed allelic reads and the known genotypes. c The illustration of detecting differentially expressed genes by a likelihood ratio test. It compares the null model that the donors have the same expression by using the global donor abundance to fit the data, and the alternative model that donors have different abundance by fitting a gene-specific allelic abundance. Image created with BioRender.com and inkscape, with permission.",
+ "caption_title": "Vireo-bulk: demultiplexing bulk RNA-seq data via natural genetic barcodes.",
+ "abstract": "Disease modeling with isogenic Induced Pluripotent Stem Cell (iPSC)-differentiated organoids serves as a powerful technique for studying disease mechanisms. Multiplexed coculture is crucial to mitigate batch effects when studying the genetic effects of disease-causing variants in differentiated iPSCs or organoids, and demultiplexing at the single-cell level can be conveniently achieved by assessing natural genetic barcodes. Here, to enable cost-efficient time-series experimental designs via multiplexed bulk and single-cell RNA-seq of hybrids, we introduce a computational method in our Vireo Suite, Vireo-bulk, to effectively deconvolve pooled bulk RNA-seq data by genotype reference, and thereby quantify donor abundance over the course of differentiation and identify differentially expressed genes among donors. Furthermore, with multiplexed scRNA-seq and bulk RNA-seq, we demonstrate the usefulness and necessity of a pooled design to reveal donor iPSC line heterogeneity during macrophage cell differentiation and to model rare WT1 mutation-driven kidney disease with chimeric organoids. Our work provides an experimental and analytic pipeline for dissecting disease mechanisms with chimeric organoids.",
+ "n_figs": 5,
+ "quote": "The computational model Vireo-bulk for demultiplexing mixed donors in bulk RNA-Seq by using expressed allelic reads and the known genotypes.",
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "A new computational method lets pooled mixtures of genetically distinct samples be deconvolved from natural genetic barcodes, enabling cheaper multiplexed time-series designs and per-donor differential expression.",
+ "layout": "3 panels: large pipeline schematic on top, two model diagrams below, left-to-right flow",
+ "tags": [
+  "multiplexed-pooled-design",
+  "computational-deconvolution",
+  "genetic-barcodes",
+  "likelihood-ratio-test",
+  "method-concept"
+ ],
+ "panel_mix": [
+  "schematic"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "A three-panel schematic figure with no raw data. Panel a, the largest, shows two donors being reprogrammed into stem-cell cultures, mixed in one dish, then differentiated into chimeric organoids. Numbered arrows split the organoids into bulk RNA-seq (a clustered heatmap icon) and single-cell RNA-seq (a UMAP-style scatter). DNA helices with a highlighted SNP represent natural donor barcodes. A large grey arrow leads to donor composition and a per-donor expression heatmap across four time points, with blue and orange blocks. Panel b, bottom left, depicts the model: blue allele-count columns (ALT, REF) approximate a genotype matrix (red, yellow, white) multiplied by a donor-composition vector. Panel c, bottom right, shows gene-level and global donor-abundance models feeding a likelihood ratio test for differentially expressed genes, with green boxes for the models and a yellow box for the test. The eye goes first to the donors and dishes at top left.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11087505.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11087505.webp",
+ "img": "cc-by"
+}

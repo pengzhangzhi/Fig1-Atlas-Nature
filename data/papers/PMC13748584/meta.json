@@ -1,0 +1,48 @@
+{
+ "id": "PMC13748584",
+ "pmcid": "PMC13748584",
+ "doi": "10.1038/s41467-026-77651-5",
+ "pmid": 43003833,
+ "title": "Single-cell machine learning uncovers genetically anchored, cell-type specific programs of Alzheimer’s disease",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Nov 9;17:11124. doi: 10.1038/s41467-026-77651-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-77651-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13748584/",
+ "caption": "A Outline of the predictive modeling component of our TriSCOPE approach. Including cell-specific disease classification and downstream feature importance analysis. Created in BioRender. M, A. https://BioRender.com/xvqsmfa. B Outline of the pseudotime modeling component of TriSCOPE. We choose cells based on healthy phenotype: no Amyloid pathology (CERAD), and no cognitive impairment (COGDX). Setting the transcriptional state of this healthy cell as our root, we then trace the transcriptional progression away from this cell in order to map the progression of disease. We perform this at the cell subcluster level to avoid confounding with transcriptional differences between cell types. Created in BioRender. M, A. https://BioRender.com/4tdsbmf. C A predictive classifier trained across five splits on a global scale, no cell type differentiation, on Demographics and APOE data. The second curve shows a predictive classifier trained across five splits on a global scale, no cell type differentiation, on Demographics, APOE, and Gene Expression data. D Circle plot summarizing a high-confidence set of gene features jointly supported across the three branches of the TriSCOPE framework. Genes shown were selected based on concordant evidence from predictive modeling, donor-aware differential expression, and pseudotime analysis: specifically, genes that were (i) predictive in at least two independent model splits, (ii) differentially expressed with FDR-adjusted P < 0.05 and |log₂ fold change | > 0.25, and (iii) ranked within the top 1% of trajectory-associated genes based on pseudotime influence. Genes are displayed by major brain cell type, including Microglia (Mic), Astrocytes (Ast), Excitatory Neurons (Exc), Inhibitory Neurons (Inh), Oligodendrocytes (Oli), and Oligodendrocyte Progenitor Cells (Opc), highlighting convergent molecular candidates implicated in Alzheimer’s disease vulnerability. No statistical test was applied to the intersection itself; genes were selected by jointly applying the three criteria above. Differential expression significance was determined using a donor-aware Poisson generalized linear mixed model (two-sided Wald test, Benjamini–Hochberg corrected). Created in BioRender. M, A. (https://BioRender.com/gsdej2o). Source data are provided as a Source Data file.",
+ "caption_title": "Overview of the TriSCOPE framework for integrative single-cell predictive and trajectory analysis in Alzheimer’s disease.",
+ "abstract": "Univariate differential expression analysis dominates single-cell transcriptomic studies of Alzheimer’s disease, yet marginal testing alone cannot resolve multivariate disease-associated structure or distinguish clinical from neuropathological signatures. Here we introduce TriSCOPE, a framework integrating multivariate predictive modeling, donor-aware differential expression, and pseudotime inference, applied to six Alzheimer’s disease snRNA-seq datasets comprising ~4.2 million nuclei from 627 donors. Across six major brain cell types and 41 subclusters, we identify cell-type-specific predictively expressed genes that are largely non-overlapping with differentially expressed genes, revealing disease-relevant signals invisible to univariate approaches. Conditional GWAS–eQTL colocalization anchors a subset of these predictively expressed genes to inherited Alzheimer’s disease risk loci, including 27 genetically supported gene–cell type pairs (among them ARL17B, JAZF1) with no significant differential expression. Integration across all three analytical branches nominates high-confidence convergent programs including astrocytic stress markers (such as GFAP, MT2A), neuronal signaling genes (like RASGEF1B, LINGO1, NRG1), and microglial and oligodendrocyte regulators (including SYTL3, SPP1, APOD). Comparison of clinical and neuropathological models reveals cell-type-specific divergence between cognitive and pathological Alzheimer’s disease signatures. Key predictively expressed genes including ARL17B, LINGO1, and APOE replicate across independent cohorts, with cross-cohort generalizability confirmed across all three analytical branches of TriSCOPE.",
+ "n_figs": 5,
+ "quote": "Overview of the TriSCOPE framework for integrative single-cell predictive and trajectory analysis in Alzheimer’s disease.",
+ "role": "concept-schematic",
+ "role2": "headline-result",
+ "role_confidence": 0.55,
+ "claim": "A three-branch analysis pipeline (multivariate prediction, trajectory tracing, and their intersection) is proposed, with a weak baseline classifier motivating richer features and a convergent gene set as output.",
+ "layout": "4 panels: pipeline schematics on top, trajectory cartoon, ROC plot and gene wheel below",
+ "tags": [
+  "analysis-framework-overview",
+  "predictive-modeling",
+  "pseudotime-trajectory",
+  "multi-branch-convergence",
+  "single-cell-disease-programs"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "flow/consort diagram"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Four panels. Panel A is a left-to-right cartoon pipeline: a brain and nuclei sampled as global or cell-type-specific sets, a colored gene-expression heatmap per cell, a brain slice, and a monitor showing miniature output plots. Below it, five boxed text steps linked by arrows run from data to classification to downstream analyses. Panel B is a second schematic. A healthy and a diseased brain hemisphere lead to a tissue cartoon with arrows from healthy to pre-clinical to Alzheimer's cells, then to a colored UMAP scatter with a healthy root cell and a terminal diseased cell. Panel C is a ROC plot with two near-diagonal curves and faint per-split lines. Panel D is a circular wheel split into six cell-type sectors around a brain icon, each listing gene names. The eye goes first to the colorful pipeline in A.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13748584.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13748584.webp",
+ "img": "cc-by"
+}

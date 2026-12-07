@@ -1,0 +1,47 @@
+{
+ "id": "PMC13111634",
+ "pmcid": "PMC13111634",
+ "doi": "10.1038/s41467-026-70527-8",
+ "pmid": 41807451,
+ "title": "Lifestyle change accelerates epigenetic ageing in King penguins",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Mar 11;17:3795. doi: 10.1038/s41467-026-70527-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-70527-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13111634/",
+ "caption": "A Comparison of epigenetic age versus calendar age between wild and zoo-housed King penguins, linear regression with best-fit line and 95% confidence intervals. Data points represent raw age predictions derived from CpG methylation levels. B Distribution of age acceleration in wild (N = 34) and zoo-housed (N = 30) King penguins (center line, median; box limits, upper and lower quartiles; whiskers, 1.5x interquartile range; points, outliers). C Scaled average methylation level at aDMS sites, linear regression with best-fit line and 95% confidence intervals, regressed against log(calendar age). D Distribution of residuals in wild (N = 34) and zoo-housed (N = 30) King penguins (center line, median; box limits, upper and lower quartiles; whiskers, 1.5x interquartile range; points, outliers). E Cox proportional hazard (Cox-PH) model illustrating survival probabilities for wild and zoo-housed male King penguins. Error bands figure the 95% confidence interval bounds for the hazard ratio for each stratum. F Survival quantiles (median, quartiles and minimum-maximum values) from the Cox-PH model for 34 wild and 30 zoo-housed King penguins. Source data are provided as a Source data file.",
+ "caption_title": "Epigenetic age acceleration and survival in wild and zoo-housed King penguins. In green, wild birds, in tan, zoo birds; boxplots provide color reference.",
+ "abstract": "A growing body of evidence supports the role of nutrient sensing and metabolism pathways in regulating ageing rate and healthspan, but the diversity of human lifestyles challenges our ability to identify the mechanisms of this age acceleration. Here, we examine how the transition of wild King penguins to zoo husbandry can closely mimic the shift to a Western lifestyle in humans, and shed light on conserved epigenetic changes in responses to sedentary conditions. We show that, just like modern humans, zoo-housed male King penguins experience an extended lifespan, but this comes at the cost of accelerated epigenetic ageing throughout life. This accelerated ageing is associated with differential methylation in key growth and maintenance pathways, including the mTOR and PI3K/Akt networks. Our results demonstrate the conserved link between lifestyle and age acceleration. Such evolutionary evidence may help us to improve risk detection and, ultimately, therapeutics for lifestyle-induced age acceleration in humans.",
+ "n_figs": 2,
+ "quote": "Comparison of epigenetic age versus calendar age between wild and zoo-housed King penguins, linear regression with best-fit line and 95% confidence intervals",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "The treated group shows accelerated biological ageing relative to the baseline group, yet survives longer, so the two outcomes are decoupled.",
+ "layout": "6 panels; three rows of scatter or curve plus boxplot, left-to-right",
+ "tags": [
+  "epigenetic-clock",
+  "age-acceleration",
+  "lifestyle-contrast",
+  "survival-analysis",
+  "wild-vs-captive"
+ ],
+ "panel_mix": [
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "minimal"
+ ],
+ "description": "A six-panel figure of pure quantitative plots, with two consistent colours throughout: teal for the wild group and tan for the zoo group. Three rows each pair a wide plot on the left with a narrow boxplot on the right. Row one: a scatter of epigenetic age against calendar age, with two parallel regression lines and shaded confidence bands, the tan line sitting well above the teal. Its boxplot shows acceleration centred near 0 for wild and about 6 for zoo. Row two: scaled mean methylation at age-associated sites against log age, again two parallel offset lines, with a residual boxplot beside it. Row three: survival curves where the tan curve decays much more slowly than the teal, with shaded bands and a survival-quantile boxplot. The eye goes first to the vertical gap between the two colour-coded lines.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13111634.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13111634.webp",
+ "img": "cc-by"
+}

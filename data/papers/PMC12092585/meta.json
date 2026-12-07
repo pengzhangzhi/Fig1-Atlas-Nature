@@ -1,0 +1,49 @@
+{
+ "id": "PMC12092585",
+ "pmcid": "PMC12092585",
+ "doi": "10.1038/s41467-025-59381-2",
+ "pmid": 40394007,
+ "title": "Histone methyltransferase ASH1L primes metastases and metabolic reprogramming of macrophages in the bone niche",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 May 20;16:4681. doi: 10.1038/s41467-025-59381-2",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-59381-2",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12092585/",
+ "caption": "a The percentages of genetic alterations of ASH1L in human localized (TCGA) and metastatic (SU2C) PCa samples. b Correlation of ASH1L protein expression with Gleason grade in human prostate tumors. The staining intensity of nuclear ASH1L was scored from 0 to 2. The Pearson correlation coefficient (r) and two-tailed P value are shown. c IHC staining of ASH1L in primary and lymph node (LN) metastatic tumors derived from Pb-Cre; PtenL/L; Trp53L/L; Smad4L/L; mTmG (PbPPS) mice. Scale bar = 20 μm. d Western blot analysis of the indicated proteins in control and ASH1L-depleted PC-3M cells. Two sgRNAs were used for CRISPR-Cas9-mediated ASH1L knockout. The samples were derived from the same experiment, but different gels for ASH1L and Actin, another for H3, another for H3K4me3, and another for H3K36me3 were processed in parallel. e 3D sphere invasion assays of control and ASH1L-depleted PC-3M cells (n = 3 biological replicates/group). Scale bar = 100 μm. f Control and ASH1L-depleted PC-3M cells expressing firefly luciferase and RFP were intracardially injected into male nude mice. In vivo bioluminescence images of mice over time are shown. g Kaplan–Meier analysis of the overall survival of mice. The log-rank (Mantel-Cox) test was used for statistical analysis. n = 12, 7, and 9 mice per group, as indicated. h H&E staining of bone tissues from mice transplanted with control and ASH1L-depletion PC-3M cells. Scale bar = 2 mm (upper), and 300 μm (bottom). T Tumor, B Bone. i Western blot analysis of indicated histone marks in LNCaP cells overexpressing HA-tagged ASH1L-F3. The samples were derived from the same experiment, but different gels for HA, another for H3, another for H3K4me3, another for H3K36me2, and another for H3K36me3 were processed in parallel. j Control and ASH1L-F3-overexpressed LNCaP cells (Luc-RFP+) were injected into the tibias of one leg of nude male mice at 6 weeks of age. Bioluminescence images and BLI intensity quantification of bone tumors over time are shown (n = 6 mice per group). k Kaplan–Meier analysis of overall survival of mice. The log-rank (Mantel-Cox) test was used for statistical analysis. Statistical significance was determined by unpaired two-tailed T-test (j) or one-way ANOVA with Tukey’s post hoc test (e). Data in e, j represent the mean ± standard deviation. The experiments in d, i were repeated independently three times, yielding similar results. Source data are provided as a Source Data file.",
+ "caption_title": "ASH1L promotes cancer invasiveness and bone metastasis.",
+ "abstract": "Bone metastasis is a major cause of cancer death; however, the epigenetic determinants driving this process remain elusive. Here, we report that histone methyltransferase ASH1L is genetically amplified and is required for bone metastasis in men with prostate cancer. ASH1L rewires histone methylations and cooperates with HIF-1α to induce pro-metastatic transcriptome in invading cancer cells, resulting in monocyte differentiation into lipid-associated macrophage (LA-TAM) and enhancing their pro-tumoral phenotype in the metastatic bone niche. We identified IGF-2 as a direct target of ASH1L/HIF-1α and mediates LA-TAMs’ differentiation and phenotypic changes by reprogramming oxidative phosphorylation. Pharmacologic inhibition of the ASH1L-HIF-1α-macrophages axis elicits robust anti-metastasis responses in preclinical models. Our study demonstrates epigenetic alterations in cancer cells reprogram metabolism and features of myeloid components, facilitating metastatic outgrowth. It establishes ASH1L as an epigenetic driver priming metastasis and macrophage plasticity in the bone niche, providing a bona fide therapeutic target in metastatic malignancies.",
+ "n_figs": 8,
+ "quote": "Control and ASH1L-depleted PC-3M cells expressing firefly luciferase and RFP were intracardially injected into male nude mice.",
+ "role": "headline-result",
+ "role2": "clinical-motivation",
+ "role_confidence": 0.72,
+ "claim": "A candidate driver is amplified and enriched in advanced human disease, and removing or adding it respectively reduces or increases invasion and distant colonization in vivo.",
+ "layout": "11 panels (a–k), dense grid; patient data first, then loss- and gain-of-function",
+ "tags": [
+  "epigenetic-driver",
+  "gene-amplification",
+  "loss-and-gain-of-function",
+  "metastasis-mouse-model",
+  "patient-to-mouse-validation"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "gel/blot",
+  "micrograph/photo",
+  "table"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense grid of eleven data panels. The top row has two donut charts with a percentage table comparing genetic alterations in localized and metastatic tumors. Next to them are a stacked bar chart of staining score by tumor grade and paired immunohistochemistry micrographs of primary tumor and metastasis. Below are western blots after gene knockout, 3D invasion images with a dot-and-bar plot, and in vivo bioluminescence images of mice over time, with rainbow heat-scale colour bars. Survival curves and low- and high-magnification H&E bone sections follow. The final row repeats the logic with overexpression: a blot, bioluminescence images with a growth curve, and a survival curve. Colour contrasts control (grey or black) against perturbation (red, orange or pink). The eye lands first on the donut charts, then moves down to the mouse images.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12092585.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12092585.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "PMC9992513",
+ "pmcid": "PMC9992513",
+ "doi": "10.1038/s41467-023-36931-0",
+ "pmid": 36882406,
+ "title": "Optical control of PIEZO1 channels",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Mar 7;14:1269. doi: 10.1038/s41467-023-36931-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-36931-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9992513/",
+ "caption": "a–c Design of photochemical activation of mP1. a Side view of a cartoon model of mP1 structure (PDB ID: 5Z10)14 showing the trimer with featured domains (top) and one of the three subunits with selected residues for cysteine mutation in TM37 and TM38 (bottom). The approximate position of the membrane and pore axis is indicated. b, c Range similarity (within an order of magnitude) between ΔGO and ΔGcis–trans. ΔGO is the energy difference between a flat, presumably open conformation, and a curved, presumably closed conformation of mP1, in the absence of mechanical force22. ΔGcis–trans is the energy difference between cis and trans configurations of the azobenzene24. Molecular models (displayed as spheres) of trans-MAT and cis-MAT showing different moieties of the photoswitch (TMA, trimethylammonium). Carbon atoms are color-coded according to irradiation wavelengths. d Representative traces of inward currents in the whole-cell configuration in response to light or poking stimulations of MAT-treated HEK-P1KO cells expressing the indicated cysteine mutants or mP1. Each cell, held at a holding potential of −80 mV, was first irradiated with LED at the indicated wavelengths (365 nm violet, 530 nm green) and then mechanically stimulated (cell poking) by a series of downward movements of a blunt pipette (red arrow in inset) at a velocity of 1 μm ms−1 (only one trace is shown, see Supplementary Fig. 3b for full protocol). e Average light- (violet) and poking-evoked (black) current densities (mean ± s.e.m., number of cells is indicated in parentheses) obtained for each construct. Current noise limit (2σ) is indicated for each stimulus. Kruskal-Wallis followed by Dunn’s post-test comparing to control mP1 data. P values (from top to bottom): *= 0.0147, ****<0.0001, ****<0.0001, *= 0.028, ****<0.0001. ***= 0.0002, and *= 0.0160. NT, non-transfected cells treated with MAT. Source data are provided as a Source Data file.",
+ "caption_title": "Engineering light-gated PIEZO1 channels.",
+ "abstract": "PIEZO proteins are unusually large, mechanically-activated trimeric ion channels. The central pore features structural similarities with the pore of other trimeric ion channels, including purinergic P2X receptors, for which optical control of channel gating has been previously achieved with photoswitchable azobenzenes. Extension of these chemical optogenetics methods to mechanically-activated ion channels would provide tools for specific manipulation of pore activity alternative to non-specific mechanical stimulations. Here we report a light-gated mouse PIEZO1 channel, in which an azobenzene-based photoswitch covalently tethered to an engineered cysteine, Y2464C, localized at the extracellular apex of the transmembrane helix 38, rapidly triggers channel gating upon 365-nm-light irradiation. We provide evidence that this light-gated channel recapitulates mechanically-activated PIEZO1 functional properties, and show that light-induced molecular motions are similar to those evoked mechanically. These results push the limits of azobenzene-based methods to unusually large ion channels and provide a simple stimulation means to specifically interrogate PIEZO1 function.",
+ "n_figs": 6,
+ "quote": "Range similarity (within an order of magnitude) between ΔGO and ΔGcis–trans.",
+ "role": "headline-result",
+ "role2": "concept-schematic",
+ "role_confidence": 0.55,
+ "claim": "A design rationale (matching the energy of a small photoswitch to the energy of a large protein's gating motion) is tested by screening attachment sites, and only one site gives light-evoked activity.",
+ "layout": "5 panels: structure and energy schematics top, current traces bottom-left, bar plot bottom-right",
+ "tags": [
+  "photoswitch-engineering",
+  "ion-channel-gating",
+  "site-screening",
+  "energy-matching-rationale",
+  "light-control"
+ ],
+ "panel_mix": [
+  "molecular structure",
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Top row holds three design panels. Panel a shows a teal cartoon of a trimeric protein, side view, with membrane, cap and blade labels. Below it is one subunit with candidate cysteine residues marked in yellow and red near the pore axis. Panel b is a navy blob cartoon of a closed and an open state, with an energy-difference estimate between the arrows. Panel c shows space-filling models of a photoswitch in its trans and cis forms, with violet 365 nm and green 530 nm arrows and a smaller energy estimate. The bottom half has electrophysiology traces for four constructs, with violet and green shaded light windows and red poking markers. A horizontal bar plot on the right compares light-evoked and poking-evoked current densities across mutants. Stars mark significance, and one purple bar stands out for the mutant that responds to light.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC9992513.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC9992513.webp",
+ "img": "cc-by"
+}

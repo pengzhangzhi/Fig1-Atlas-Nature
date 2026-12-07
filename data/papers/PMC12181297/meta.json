@@ -1,0 +1,47 @@
+{
+ "id": "PMC12181297",
+ "pmcid": "PMC12181297",
+ "doi": "10.1038/s41467-025-60204-7",
+ "pmid": 40541943,
+ "title": "Iron deficiency causes aspartate-sensitive dysfunction in CD8+ T cells",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Jun 20;16:5355. doi: 10.1038/s41467-025-60204-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-60204-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12181297/",
+ "caption": "a CD8+ OT-I T cells isolated from mice were activated with 5 µg/mL plate-bound α-CD3, 1 µg/mL α-CD28 and 50 U/mL IL-2 for 48 h in a titration of holotransferrin conditions. Naïve T cells were collected on day 0. Where comparisons between high and low iron conditions are made, the holotransferrin concentrations used are 0.625 (high) and 0.001 (low) mg/mL. b, c Division assessed using cell trace violet (CTV), n = 5. d CD25, e CD44, f TFR1/CD71, g CD98, h IL-2, i TNF and j IFN-γ mean fluorescence intensity (MFI), n = 4 except for (g) where n = 5. k Volcano plot with the significance thresholds of log2|fold change (FC)| > 0.585, p value < 0.05, n = 4. No correction for multiple testing was applied. l Correlation plot of the log2|FC| between high and low iron conditions by RNA-seq and protein-mass spectrometry (protein-MS), n = 4. m Hallmark gene set enrichment analysis (GSEA) for the protein-MS, n = 4. A Benjamini-Hochberg adjustment was used to correct for multiple testing. n p53 induces CDKN1A expression which inhibits the G1-S phase transition. Cdkn1a o mRNA and p protein expression and q percentage viable cells, n = 4. Data are mean ± standard error of the mean (SEM), where each datapoint per condition denotes cells from independent donor mice. Statistics are: (b, d–j, o–q) sampled matched one-way ANOVAs with the Geisser-Greenhouse correction; l two-sided Pearson correlation R2 value. Source data are provided as a Source Data file.",
+ "caption_title": "Iron deficiency induces changes to metabolic processes at the RNA and protein levels.",
+ "abstract": "Iron is an irreplaceable co-factor for metabolism. Iron deficiency affects >1 billion people and decreased iron availability impairs immunity. Nevertheless, how iron deprivation impacts immune cell function remains poorly characterised. We interrogate how physiologically low iron availability affects CD8+ T cell metabolism and function, using multi-omic and metabolic labelling approaches. Iron limitation does not substantially alter initial post-activation increases in cell size and CD25 upregulation. However, low iron profoundly stalls proliferation (without influencing cell viability), alters histone methylation status, gene expression, and disrupts mitochondrial membrane potential. Glucose and glutamine metabolism in the TCA cycle is limited and partially reverses to a reductive trajectory. Previous studies identified mitochondria-derived aspartate as crucial for proliferation of transformed cells. Despite aberrant TCA cycling, aspartate is increased in stalled iron deficient CD8+ T cells but is not utilised for nucleotide synthesis, likely due to trapping within depolarised mitochondria. Exogenous aspartate markedly rescues expansion and some functions of severely iron-deficient CD8+ T cells. Overall, iron scarcity creates a mitochondrial-located metabolic bottleneck, which is bypassed by supplying inhibited biochemical processes with aspartate. These findings reveal molecular consequences of iron deficiency for CD8+ T cell function, providing mechanistic insight into the basis for immune impairment during iron deficiency.",
+ "n_figs": 6,
+ "quote": "Iron deficiency induces changes to metabolic processes at the RNA and protein levels.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "Lowering a key nutrient's availability stalls cell proliferation and partly alters activation, while multi-omic profiling points to affected metabolic and cell-cycle programs.",
+ "layout": "17 panels, small design schematic top-left, dose-response plots, omics panels, left-to-right rows",
+ "tags": [
+  "nutrient-titration",
+  "dose-response",
+  "multi-omics",
+  "proliferation-arrest",
+  "t-cell-activation"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "minimal"
+ ],
+ "description": "A dense multi-row figure. Panel a, a small cartoon, shows mouse-derived CD8+ T cells activated for 48 h across a gradient of holotransferrin (a red-to-yellow wedge). The cells then go to RNA-seq and protein mass spectrometry. Panels b to j are dot-and-whisker plots across the concentration series. They show the percentage of cells divided, stacked CTV histograms in rainbow colours, and activation and cytokine markers (CD25, CD44, TFR1, CD98, IL-2, TNF, IFN-γ). Each plot has the p-value above it. Panel k is a volcano plot of the proteome with labelled hits. Panel l correlates RNA-seq and protein fold changes. Panel m is a lollipop plot of Hallmark pathways. Panel n is a tiny P53 → CDKN1A ⊣ cell cycle diagram. Panels o to q show Cdkn1a mRNA, CDKN1A protein and viability. Down and up labels in blue and red guide the omics panels.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12181297.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12181297.webp",
+ "img": "cc-by"
+}

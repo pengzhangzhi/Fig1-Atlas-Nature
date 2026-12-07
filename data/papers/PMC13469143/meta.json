@@ -1,0 +1,47 @@
+{
+ "id": "PMC13469143",
+ "pmcid": "PMC13469143",
+ "doi": "10.1038/s41467-026-75278-0",
+ "pmid": 42399254,
+ "title": "Ectomesenchyme contributes to epidermal stem cell formation through mesenchymal-to-epithelial transition",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Jul 4;17:8301. doi: 10.1038/s41467-026-75278-0",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-75278-0",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13469143/",
+ "caption": "a Immunostaining for E-cadherin in head skin at 9-week-old of PdgfraEGFP; PdgfraCre; ROSAtdTomato. tdTomato fluorescence image of Pdgfra-lineage cells in interfollicular epidermis of PdgfraCre; ROSAtdTomato mice. EGFP fluorescence image of ongoing Pdgfra expression (n = 3 biological replicates) (scale bars: 50 μm). b tdTomato fluorescence expression of each part of the 9-week-old PdgfraCre; ROSAtdTomato mouse skin (n = 3 biological replicates) (scale bars: 10 μm). c UMAP plots for 7836 cells (Pdgfra-lineage, 4342 cells; non-Pdgfra-lineage cells, 3494 cells) annotated with 16 cell types in the head, back, and abdominal skin (pooled samples from two mice skin). d UMAP plots showing Pdgfra- and non-Pdgfra-lineage populations, respectively, in the back skin. e Bar charts showing the proportions of each cell type in each part of the skin. IFE Inter follicular epidermis, HF Hair follicle, TA Transient amplifying, LEC Lymphatic endothelial cell.",
+ "caption_title": "Pdgfra-lineage cells contribute to interfollicular epidermis under physiological conditions.",
+ "abstract": "Cutaneous development is initiated by crosstalk between non-neural ectodermal epithelium and underlying mesenchymal cells. Recent studies have shown that some mesenchymal cells contribute to keratinocyte regeneration in injured skin. However, whether mesenchymal cells contribute to keratinocyte formation in physiologically normal skin remains unclear. Here we show, using lineage tracing, single-cell transcriptome and epigenome analyses of mouse skin, that the interfollicular epidermis consists largely of mesenchymal-lineage cells. Further lineage-tracing and live-imaging analysis of mouse embryos indicate that these mesenchymal-lineage epidermal progenitor cells arise from ectomesenchyme and contribute to the surface ectoderm through a mesenchymal-to-epithelial transition-like process between embryonic days 8.5 and 9.5. We also establish human induced pluripotent stem cell-derived ectomesenchyme and demonstrate that it generates p63-expressing keratinocytes. These data reveal a previously unappreciated contribution of ectomesenchyme to cutaneous development and provide insight into skin diseases involving epidermal mosaicism.",
+ "n_figs": 7,
+ "quote": "Pdgfra-lineage cells contribute to interfollicular epidermis under physiological conditions.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "Lineage tracing plus single-cell profiling shows that a cell population not expected to form the tissue contributes a large share of its normal, uninjured cells.",
+ "layout": "5 panels: fluorescence micrographs top, UMAP embeddings middle-left, stacked comparison bar charts right",
+ "tags": [
+  "lineage-tracing",
+  "single-cell-transcriptomics",
+  "epidermal-stem-cells",
+  "unexpected-cell-origin",
+  "homeostasis-contribution"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "The top row has fluorescence micrographs of skin sections on black backgrounds. Panel a is a large head-skin image with multichannel labels (lineage reporter in orange, ongoing-expression reporter in green, E-cadherin in magenta, nuclei in white). Beside it are two split single-channel views. A dotted line marks the epidermal boundary. Panel b is a 2x2 grid of reporter-only images from back, abdomen, tail and hand skin. Below are panel c, a UMAP scatter with 16 colour-coded cell-type clusters and a legend, and panel d, two smaller UMAPs that highlight lineage-positive and lineage-negative cells with dashed ovals. Panel e is three stacked horizontal bar charts for head, back and abdomen. They compare red lineage-positive bars with blue lineage-negative bars across keratinocyte subtypes. The eye goes first to the bright orange and magenta epidermis in panel a.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13469143.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13469143.webp",
+ "img": "cc-by"
+}

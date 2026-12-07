@@ -1,0 +1,48 @@
+{
+ "id": "PMC12586698",
+ "pmcid": "PMC12586698",
+ "doi": "10.1038/s41467-025-64702-6",
+ "pmid": 41188222,
+ "title": "Computational signatures of uncertainty are reflected in motor cortex excitatory neurochemistry",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Nov 4;16:9737. doi: 10.1038/s41467-025-64702-6",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-64702-6",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586698/",
+ "caption": "a Schematic representation of the stimuli and paradigm. Participants were instructed to indicate the location of the stimulus by means of a button press corresponding to each of the 4 possible locations. The task consisted of two sessions (Pre- and Post-reversal), comprising 960 trials each. b Transition probabilities of the stimulus locations. The location of the stimulus on each trial was decided by two Markov chain sequences. The two sequences differed in the second-order conditional occurrence, with one sequence occurring 85% of the time and the other 15%, leading to High and Low Probability trials (indicated by dark and light green shading, respectively). c The two deciding sequences, with example transitions between sequences. Here, Sequence A (85%) has a high probability of occurring, while Sequence B has a low probability of occurring (15%). Following one session (960 trials) of the task, the probabilities of each sequence occurring were reversed, leading to Sequence A as the low-probability sequence and Sequence B as the high-probability one. d An example transition leading to High and Low Probability trials.",
+ "caption_title": "Probabilistic Serial Reaction Time task.",
+ "abstract": "How individuals process and respond to uncertainty has important implications for cognition and mental health. Here, we use computational phenotyping to examine inter-individual differences in uncertainty processing in relation to neurometabolites and trait anxiety in humans. We introduce a categorical state-transition extension of the Hierarchical Gaussian Filter to model individuals’ evolving beliefs about transition probabilities in a four-choice probabilistic sensorimotor learning task with a reversal. Using 7-Tesla Magnetic Resonance Spectroscopy, we measure neurotransmitter levels in the primary motor cortex. Model-based results reveal dynamic belief updating in response to environmental changes. We further find region-specific relationships between baseline primary motor cortex glutamate+ glutamine levels and prediction errors and volatility beliefs. High trait anxiety is associated with faster post-reversal responses. This study establishes a direct neurochemical correlate of hierarchical belief updating, identifying motor cortex glutamate + glutamine as an important neural marker of inter-individual differences in uncertainty processing.",
+ "n_figs": 6,
+ "quote": "The location of the stimulus on each trial was decided by two Markov chain sequences.",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.9,
+ "claim": "A trial-by-trial task with hidden, reversible transition probabilities is set up so that learning and belief updating can be measured from responses.",
+ "layout": "4 panels: task timeline top, probability table bottom-left, sequence graphs right, example transition bottom-right",
+ "tags": [
+  "probabilistic-learning-task",
+  "experimental-paradigm",
+  "hidden-transition-probabilities",
+  "reversal-learning",
+  "task-design"
+ ],
+ "panel_mix": [
+  "schematic",
+  "table",
+  "flow/consort diagram"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Four panels describe a behavioural task. Panel a, along the top, is a left-to-right timeline of screen frames. Each frame shows four white boxes with an X in one location, and a hand presses the matching button below. Timings (3000 ms, 200 ms) are labelled, and a bell with 'Wrong!' marks an error trial. Panel b, lower left, is a table of second-order transition probabilities (t-2, t-1 to t). The 0.85 cells are shaded dark teal and the 0.15 cells light teal, and one row is boxed. Panel c, right, shows two looped number sequences (A and B) joined by orange dotted arrows that mark 85% and 15% transitions. Panel d, lower right, expands the boxed row into three screens with 0.85 and 0.15 branches. The eye goes first to the dark teal table cells and the screen frames.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12586698.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12586698.webp",
+ "img": "cc-by"
+}

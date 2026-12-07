@@ -1,0 +1,48 @@
+{
+ "id": "PMC13389063",
+ "pmcid": "PMC13389063",
+ "doi": "10.1038/s41467-026-73480-8",
+ "pmid": 42204174,
+ "title": "Direct imaging of magnetotransport at graphene-metal interfaces with a single-spin quantum sensor",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 May 28;17:6913. doi: 10.1038/s41467-026-73480-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-73480-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13389063/",
+ "caption": "a Hall effect in a uniform semiconductor. No current deflection occurs because the Lorentz force and opposing Hall potential gradient are exactly balanced. Bext is the out-of-plane external magnetic field. b In a semiconductor-metal hybrid, current is attracted to the metal disc at low field (left panel) while being deflected at elevated field (right panel). c Topography of the sample, showing the van-der-Pauw geometry with an inner metal disc (radius r), outer graphene ring (radius R), and eight contacts labeled P to W. Dashed contours mark the edge of the graphene sheet. Scale bar, 1 μm. d Experimental arrangement for imaging current flow through the device using a scanning NV microscope. e Two-terminal resistance R (Q-V source-drain configuration) and computed magnetoresistance MR as a function of the out-of-plane magnetic bias field Bext. Each triangle corresponds to the resistance measured concurrently with a magnetometry scan (Methods). The dotted line indicates the zero-field resistance and the dashed line represents the simulated resistances (Supplementary Information).",
+ "caption_title": "Concept of the experiment and the graphene-metal hybrid device.",
+ "abstract": "Magnetotransport underlines many important phenomena in condensed matter physics, such as the Hall effect and magnetoresistance (MR) effect. Thus far, most magnetotransport studies are based on bulk resistance measurements without direct access to microscopic details of the spatial transport pattern. Here, we report nanoscale imaging of magnetotransport using a scanning single-spin quantum magnetometer, which is demonstrated in a graphene-metal hybrid device at room temperature. By visualizing the current flow at elevated magnetic fields (~ 0.5 T), we directly observe the Lorentz deflection of current near the graphene-metal interface, which is a hallmark of magnetotransport. Combining the local current distribution with global resistance measurements, we reveal that transport properties of the hybrid are governed by a complex interplay of intrinsic MR around the Dirac cone, carrier hydrodynamics, interface resistance, and the nanoscale device geometry. Furthermore, accessing the local transport pattern across the interface enables quantitative mapping of spatial variations in contact resistance, which is commonly present in electronic devices made from two-dimensional materials yet non-trivial to characterize. Our work demonstrates the potential of nanoscale current imaging techniques for studying complex electronic transport phenomena that are difficult to probe by resistance-based measurements.",
+ "n_figs": 4,
+ "quote": "In a semiconductor-metal hybrid, current is attracted to the metal disc at low field (left panel) while being deflected at elevated field",
+ "role": "concept-schematic",
+ "role2": "tool-validation",
+ "role_confidence": 0.55,
+ "claim": "A new imaging probe can reveal how a hidden flow is deflected at a material interface under a field, using a purpose-built hybrid device.",
+ "layout": "5 panels: two simulation schematics top-left, topography map top-right, device render and plot below",
+ "tags": [
+  "scanning-nv-magnetometry",
+  "current-imaging",
+  "lorentz-deflection",
+  "graphene-metal-interface",
+  "device-concept"
+ ],
+ "panel_mix": [
+  "schematic",
+  "map",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Five panels. Panels a and b are simulated flow-line schematics on a yellow-to-red heat colour scale. Panel a shows a uniform semiconductor with straight, undeflected current lines at zero and nonzero field. Panel b adds a metal disc: at zero field, current is drawn into the disc, and at nonzero field it bends around the disc. Panel c is a false-colour topography map of the device, with a central disc, an outer ring, and eight labelled contacts around it. It has a scale bar and a height colour bar. Panel d is a 3D render of the layered device, with a scanning diamond probe above it. The probe tip carries a red point marking the sensing spin. Layers are labelled. Panel e plots resistance and magnetoresistance against field, with triangle markers and a dashed simulation curve. The eye goes first to the colourful flow simulations and then to the 3D device.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13389063.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13389063.webp",
+ "img": "cc-by"
+}

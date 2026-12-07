@@ -1,0 +1,50 @@
+{
+ "id": "PMC10901793",
+ "pmcid": "PMC10901793",
+ "doi": "10.1038/s41467-024-45897-6",
+ "pmid": 38418817,
+ "title": "Synthetic microbe-to-plant communication channels",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Feb 28;15:1817. doi: 10.1038/s41467-024-45897-6",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-45897-6",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10901793/",
+ "caption": "a Bacteria receive a signal in the soil (grey diamonds) that induces the release of the communication signal (orange circles) to be sensed by regulatory proteins in the plant cell. b The communication channel is modular. To change the signals to which the plant responds, it simply can be grown with different bacteria engineered to connect different sensors (A or B) to the synthesis of the chemical used for communication. The bacterium can also integrate these signals using genetic circuits; an OR gate is shown. c The plant pC-HSL receiver device. The genetic part DNA sequences are provided in Supplementary Data 1. d The modifications to the prokaryotic RpaR regulator (orange) are shown to make it functional in plants. e Phenotypic comparison of A. thaliana wild-type to that carrying the pC-HSL receiver (A. thaliana 315_14_5). The plants were induced for 24 h in MS media in the hydroponic system. f Phenotypic comparison of wild-type A. thaliana with that carrying the pC-HSL receiver (A. thaliana 315_14_5_1) grown in soil. The data points represent replicates performed with different plants (n = 6 for height, fresh weight, dry weight, number of rosette leaves, number of primary shoots and primary root length; n = 13–14 for primary root length and lateral root density) and the bars represent the means of these points. Statistically significant differences were determined using two-tailed Student’s t test (ns, not significant P > 0.05). Source data are provided as a Source Data file.",
+ "caption_title": "Design of bacteria-to-plant communication.",
+ "abstract": "Plants and microbes communicate to collaborate to stop pests, scavenge nutrients, and react to environmental change. Microbiota consisting of thousands of species interact with each other and plants using a large chemical language that is interpreted by complex regulatory networks. In this work, we develop modular interkingdom communication channels, enabling bacteria to convey environmental stimuli to plants. We introduce a “sender device” in Pseudomonas putida and Klebsiella pneumoniae, that produces the small molecule p-coumaroyl-homoserine lactone (pC-HSL) when the output of a sensor or circuit turns on. This molecule triggers a “receiver device” in the plant to activate gene expression. We validate this system in Arabidopsis thaliana and Solanum tuberosum (potato) grown hydroponically and in soil, demonstrating its modularity by swapping bacteria that process different stimuli, including IPTG, aTc and arsenic. Programmable communication channels between bacteria and plants will enable microbial sentinels to transmit information to crops and provide the building blocks for designing artificial consortia.",
+ "n_figs": 4,
+ "quote": "The communication channel is modular. To change the signals to which the plant responds, it simply can be grown with different bacteria",
+ "role": "concept-schematic",
+ "role2": "system-qualification",
+ "role_confidence": 0.7,
+ "claim": "A proposed modular signalling channel lets one organism sense and relay information to another through a swappable chemical message, and the receiving host is shown to be unperturbed.",
+ "layout": "6 panels: cartoon and modular schematics top, construct maps middle, phenotype photo and plots bottom",
+ "tags": [
+  "interkingdom-signaling",
+  "modular-sender-receiver",
+  "synthetic-biology",
+  "engineered-receiver-neutrality",
+  "genetic-circuit-design"
+ ],
+ "panel_mix": [
+  "schematic",
+  "cartoon organism",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "data-dense"
+ ],
+ "description": "The top half is schematic. Panel a is a cartoon of a plant in soil with a three-step zoom sequence: bacteria sense a signal, release orange signal molecules, and the plant cell responds. Panel b shows three grey-and-green block diagrams of sensor, sender, receiver and response boxes. Wavy lines link the bacterium to the plant, and the third row adds an OR logic gate. Panel c is a genetic construct map with a GFP reporter, and panel d is a domain cartoon of the engineered regulator. The bottom half has data. Panel e is a photo of three hydroponic wells with wild-type and receiver-bearing seedlings at 0 or 100 µM inducer. Panel f is a grid of seven bar plots with scatter points, each labelled 'ns'. Orange marks the signal molecule throughout.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10901793.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10901793.webp",
+ "img": "cc-by"
+}

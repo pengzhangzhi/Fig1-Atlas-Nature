@@ -1,0 +1,47 @@
+{
+ "id": "PMC10282060",
+ "pmcid": "PMC10282060",
+ "doi": "10.1038/s41467-023-39428-y",
+ "pmid": 37339949,
+ "title": "Epistatic interactions between the high pathogenicity island and other iron uptake systems shape Escherichia coli extra-intestinal virulence",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jun 20;14:3667. doi: 10.1038/s41467-023-39428-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-39428-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10282060/",
+ "caption": "The five CC87 subgroups (STWU58-STIP186, STWU58-STIP87-A, STWU155-STIP21, STWU58-STIP87-B, STWU58-STIP24) based on the Warwick University and Institut Pasteur MLST schemes are highlighted in color. The presence of the high pathogenicity island (HPI) is highlighted by red stars and ColV plasmid (defined as proposed by Reid et al.19) by green triangles. In the outermost circle, colored squares represent the number of mice killed over ten in the mouse model of sepsis11. The 26 ST58 genomes obtained from the study by Reid et al. are in bold. The tree is rooted on IAI1 (non-CC87, phylogroup B1). For the sake of readability, branch lengths are ignored and local support values higher than 0.7 are shown.",
+ "caption_title": "Maximum likelihood core genome phylogenetic tree of the 232 B1 phylogroup CC87 (Institut Pasteur scheme numbering) strains.",
+ "abstract": "The intrinsic virulence of extra-intestinal pathogenic Escherichia coli is associated with numerous chromosomal and/or plasmid-borne genes, encoding diverse functions such as adhesins, toxins, and iron capture systems. However, the respective contribution to virulence of those genes seems to depend on the genetic background and is poorly understood. Here, we analyze genomes of 232 strains of sequence type complex STc58 and show that virulence (quantified in a mouse model of sepsis) emerged in a sub-group of STc58 due to the presence of the siderophore-encoding high-pathogenicity island (HPI). When extending our genome-wide association study to 370 Escherichia strains, we show that full virulence is associated with the presence of the aer or sit operons, in addition to the HPI. The prevalence of these operons, their co-occurrence and their genomic location depend on strain phylogeny. Thus, selection of lineage-dependent specific associations of virulence-associated genes argues for strong epistatic interactions shaping the emergence of virulence in E. coli.",
+ "n_figs": 7,
+ "quote": "The presence of the high pathogenicity island (HPI) is highlighted by red stars and ColV plasmid",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.62,
+ "claim": "A strain collection is placed on a phylogeny, with subgroups, candidate virulence genes and phenotype mapped, to frame the analyses that follow.",
+ "layout": "Single circular tree, colored subgroup wedges, concentric marker rings, legends at left",
+ "tags": [
+  "phylogenetic-tree",
+  "strain-collection",
+  "genotype-phenotype-mapping",
+  "virulence-association",
+  "lineage-structure"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "One large circular phylogenetic tree fills the figure. Leaf labels (strain names) run around the rim, and the branching tree sits in the middle. Five subgroups are shaded as colored wedges: grey, green, blue, olive and red-pink. A legend at upper left gives the subgroup colors. Outside the tree, red stars mark strains with one virulence island, and green triangles mark strains with a plasmid. The outermost ring has small squares shaded from white to deep red to show how many of ten mice died in a sepsis test. These squares appear only for the subset of strains that were tested. Legends for the virulence markers and the mouse-death scale sit at lower left. The eye goes first to the big colored wedges. It then moves to the dense red-star and green-triangle band along the bottom red-pink subgroup.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10282060.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10282060.webp",
+ "img": "cc-by"
+}

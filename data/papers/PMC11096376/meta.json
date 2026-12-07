@@ -1,0 +1,46 @@
+{
+ "id": "PMC11096376",
+ "pmcid": "PMC11096376",
+ "doi": "10.1038/s41467-024-48248-7",
+ "pmid": 38750018,
+ "title": "Macro-scale relationship between body mass and timing of bird migration",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 May 15;15:4111. doi: 10.1038/s41467-024-48248-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-48248-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11096376/",
+ "caption": "The figure shows data from 1531 individuals and 177 populations, obtained from 306 studies of 186 species. Each dot represents the median longitude and latitude for each species in each study.",
+ "caption_title": "Distribution of the breeding (red dots) and non-breeding (blue dots) sites of birds included in this study.",
+ "abstract": "Clarifying migration timing and its link with underlying drivers is fundamental to understanding the evolution of bird migration. However, previous studies have focused mainly on environmental drivers such as the latitudes of seasonal distributions and migration distance, while the effect of intrinsic biological traits remains unclear. Here, we compile a global dataset on the annual cycle of migratory birds obtained by tracking 1531 individuals and 177 populations from 186 species, and investigate how body mass, a key intrinsic biological trait, influenced timings of the annual cycle using Bayesian structural equation models. We find that body mass has a strong direct effect on departure date from non-breeding and breeding sites, and indirect effects on arrival date at breeding and non-breeding sites, mainly through its effects on migration distance and a carry-over effect. Our results suggest that environmental factors strongly affect the timing of spring migration, while body mass affects the timing of both spring and autumn migration. Our study provides a new foundation for future research on the causes of species distribution and movement.",
+ "n_figs": 4,
+ "quote": "Each dot represents the median longitude and latitude for each species in each study.",
+ "role": "study-design",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "The data come from a broad, geographically spread set of sampled populations, with seasonal sites and a key trait shown, so later analyses can be trusted.",
+ "layout": "Single world map, point layer coloured by season, size legend at left",
+ "tags": [
+  "global-tracking-dataset",
+  "sampling-coverage-map",
+  "seasonal-sites",
+  "body-mass-gradient",
+  "study-provenance"
+ ],
+ "panel_mix": [
+  "map"
+ ],
+ "style": [
+  "minimal",
+  "colorful"
+ ],
+ "description": "A single grey world map on a white background. Semi-transparent circles mark the sites studied. Red circles are breeding sites and blue circles are non-breeding sites. Circle size shows body mass. Red circles cluster across the northern temperate and boreal zones of North America, Europe and Asia, with the densest cluster in East Asia. Blue circles lie further south, concentrated in West Africa, South and East Asia, the southern United States and Central America. Smaller blue dots are scattered over South America, southern Africa and Australia. A legend at the lower left gives circle sizes (2000, 4000 and 6000 g) and the colour key for Breeding and Non-breeding. Overlap of the translucent circles shows where sampling is dense. The eye goes first to the dense red and blue clusters in the Northern Hemisphere.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11096376.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11096376.webp",
+ "img": "cc-by"
+}

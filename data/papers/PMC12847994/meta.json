@@ -1,0 +1,46 @@
+{
+ "id": "PMC12847994",
+ "pmcid": "PMC12847994",
+ "doi": "10.1038/s41467-025-67801-6",
+ "pmid": 41423693,
+ "title": "MINFLUX microscopy resolves subunits of the cardiac ryanodine receptor and its 3D orientation in cells",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Dec 21;17:1044. doi: 10.1038/s41467-025-67801-6",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-67801-6",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12847994/",
+ "caption": "A. x-y overview of anti-GFP sdAB labeled RyR2s in a HEK293 cell stably expressing RyR2D4365-GFP. B. The corresponding x-z view illustrates the complex 3D distribution of the localizations. C. A small region (dashed rectangle in A), shows that localizations that appear adjacent in an x-y view extend over considerable distances along the z-axis (D). Color indicates z-elevation. Scale bars A, B: 500 nm; C, D: 100 nm.",
+ "caption_title": "3D MINFLUX images of RyR2 sdAB labeling in HEK293 cells.",
+ "abstract": "The cardiac ryanodine receptor (RyR2) constitutes the molecular basis of the process of calcium-induced calcium release where activation of RyR2s can be locally regenerative. Here, we present purely optical data of RyR2 distribution with sub-molecular resolution by applying 3D MINFLUX microscopy. Using single-domain antibodies and DNA-PAINT we determine the location of individual RyR2 subunits with high precision (~3 nm) and resolve the 3D orientations of RyR2s in-situ. We measured labeling efficiencies of ~50%, implying RyR2 tetramer detection probability approaching 95%. In HEK293 cells, RyR2 expression was dense, with some clusters containing several hundred RyR2s. Ventricular myocytes from mice contained large clusters containing many tens of close-packed RyR2s, resolving apparent discrepancies between electron microscopy and previous super-resolution microscopy data. The methodology developed here reveals the full 3D morphological complexity of RyR2 channels and is applicable to other multi-subunit complexes in a variety of cell types.",
+ "n_figs": 6,
+ "quote": "localizations that appear adjacent in an x-y view extend over considerable distances along the z-axis",
+ "role": "headline-result",
+ "role2": "system-qualification",
+ "role_confidence": 0.55,
+ "claim": "A new imaging method yields dense, nanometre-scale 3D point data from a cell, showing structure that a flat 2D projection would hide.",
+ "layout": "4 panels: wide overview, side view, two zoomed insets below; shared depth colour scale",
+ "tags": [
+  "single-molecule-localization",
+  "3d-imaging",
+  "depth-colour-coding",
+  "in-situ-labeling",
+  "axial-extent"
+ ],
+ "panel_mix": [
+  "micrograph/photo"
+ ],
+ "style": [
+  "minimal",
+  "colorful"
+ ],
+ "description": "Four panels on black backgrounds show single-molecule localization point clouds coloured by height (z) from dark red at 0 nm through orange and yellow to white at 450 nm. A tall colour bar sits at the left of panel A. Panel A, the largest, is an x-y overview of clustered, branching speckles with a dashed box around one cluster. Panel B is a thin x-z/y-z side view where the points form a sloping band that rises from red to yellow and white. Panels C and D are zoomed views of the boxed cluster, seen from the top (x-y) and from the side (y-z). Each panel has white axis arrows and a white scale bar. The eye goes first to the bright, speckled overview.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12847994.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12847994.webp",
+ "img": "cc-by"
+}

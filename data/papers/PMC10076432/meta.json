@@ -1,0 +1,48 @@
+{
+ "id": "PMC10076432",
+ "pmcid": "PMC10076432",
+ "doi": "10.1038/s41467-023-37602-w",
+ "pmid": 37019973,
+ "title": "Role of TMEM100 in mechanically insensitive nociceptor un-silencing",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Apr 5;14:1899. doi: 10.1038/s41467-023-37602-w",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-37602-w",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10076432/",
+ "caption": "a Cartoon depicting the RNAseq screen workflow. b Volcano plot showing the mean fold-change of expression upon 24 h NGF treatment (log2FC) vs. the log P-value determined by paired-end RNAseq (n = 3 biologically independent samples, 20 cells per sample, from three different mice; two-sided Student’s T-test). c Comparison of the mean ± SEM expression levels (counts per million, CPM) of peptidergic nociceptor subclass markers and d mechanically-gated ion channels and PIEZO2 modulators, determined by RNAseq in CHRNA3-EGFP+ neurons cultured with and without NGF, using two-sided Students t-test (***, P = 4.59843E-05; N-numbers are the same as in b). e Comparison of the mean ± SEM expression levels of TMEM100 (normalized to GAPDH expression) determined by qPCR in the indicated nociceptor subclasses, cultured without (CTL) and with NGF. To enable identification of peptidergic C-fiber nociceptors, non-peptidergic C-fiber nociceptors and Aδ-fiber nociceptors for sample collection, cultures were prepared from Tg(Npy2r-cre)SM19Gsat/Mmucd x B6;129S-Gt(ROSA)26Sortm32(CAG-COP4*H134R/EYFP)Hze/J (Npy2rCre;ChR2-EYFP) mice, in which Aδ-fiber nociceptors express EYFP and were additionally labeled with Alex-Fluor-568 conjugated Isolectin B4 (IB4), which selectively binds to non-peptidergic C-fiber nociceptors. Numbers of samples (20 cells each) per subpopulation are indicated in brackets above the bars and individual values are shown as dots (two-sided Mann-Whitney test: P-values provided above bars). f Image showing cultured DRG neurons from CHRNA3-EGFP mice transfected with TMEM100-dsRed. g Cartoon depicting the mechano-clamp configuration of the patch-clamp technique (left, originally published in Verkest et al. 10.1038/s41467-022-28974-6 Nat Commun), example traces of mechanically-evoked currents in CHRNA3-EGFP+ control cells (middle, top) and in TMEM100-dsRed-transfected CHRNA3-EGFP+ cells (middle, bottom) as well as bar graph showing the proportion of cells responding to mechanical stimulation. Proportions were compared with two-sided Fisher’s exact test (P = 0.023). h Mean ± SEM peak amplitudes of mechanically-evoked currents are shown as a function of membrane displacement for control (white circles) and TMEM100 transfected cells (red squares). Current amplitudes were compared using multiple two-sided Mann-Whitney tests (P-values are provided above the symbols). N-numbers differ from g, because some recordings crashed before maximal mechanical stimulation. Source data are provided as a Source Data file.",
+ "caption_title": "NGF treatment selectively upregulates TMEM100 in silent nociceptors.",
+ "abstract": "Mechanically silent nociceptors are sensory afferents that are insensitive to noxious mechanical stimuli under normal conditions but become sensitized to such stimuli during inflammation. Using RNA-sequencing and quantitative RT-PCR we demonstrate that inflammation upregulates the expression of the transmembrane protein TMEM100 in silent nociceptors and electrophysiology revealed that over-expression of TMEM100 is required and sufficient to un-silence silent nociceptors in mice. Moreover, we show that mice lacking TMEM100 do not develop secondary mechanical hypersensitivity—i.e., pain hypersensitivity that spreads beyond the site of inflammation—during knee joint inflammation and that AAV-mediated overexpression of TMEM100 in articular afferents in the absence of inflammation is sufficient to induce mechanical hypersensitivity in remote skin regions without causing knee joint pain. Thus, our work identifies TMEM100 as a key regulator of silent nociceptor un-silencing and reveals a physiological role for this hitherto enigmatic afferent subclass in triggering spatially remote secondary mechanical hypersensitivity during inflammation.",
+ "n_figs": 7,
+ "quote": "NGF treatment selectively upregulates TMEM100 in silent nociceptors.",
+ "role": "discovery-screen",
+ "role2": "headline-result",
+ "role_confidence": 0.6,
+ "claim": "An unbiased transcriptome comparison singles out one candidate that rises only in the target cell class, and it alone confers the missing function.",
+ "layout": "8 panels, workflow cartoon then volcano and bar plots, validation panels last, left-to-right",
+ "tags": [
+  "transcriptome-screen",
+  "candidate-gene-identification",
+  "gain-of-function-validation",
+  "cell-subtype-specificity",
+  "sensory-neuron-sensitization"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "micrograph/photo"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Eight lettered panels. Panel a is a cartoon of primary neuron culture, control versus treated, with example current traces and a pipette collecting cells for differential expression analysis. Panel b is a grey volcano plot with one red-highlighted outlier gene at the top right and a few labelled black dots for expected candidates that did not change. Panels c and d are grouped bar charts with dots comparing control (light grey) and treated (dark grey) expression for marker genes and channels. Only the candidate bar is red and carries a significance star. Panel e shows the candidate's expression across cell subclasses, with the target class in red. Panel f is a fluorescence micrograph of transfected cells. Panel g has a patch-clamp cartoon, current traces, and a stacked bar of responders versus non-responders. Panel h is a red versus open-circle line plot of current against displacement. Red marks the candidate throughout.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10076432.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10076432.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "PMC10923925",
+ "pmcid": "PMC10923925",
+ "doi": "10.1038/s41467-024-46061-w",
+ "pmid": 38459010,
+ "title": "Retinal photoisomerization versus counterion protonation in light and dark-adapted bacteriorhodopsin and its primary photoproduct",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Mar 8;15:2136. doi: 10.1038/s41467-024-46061-w",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-46061-w",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10923925/",
+ "caption": "A Different initial resting states of the same microbial retinal protein (MRP), i.e. bacteriorhodopsin (BR), including dark-adapted (DA, in gray), light-adapted (LA, in blue) and K590 photo-intermediate (K, in red). The gray cube and the shading rectangles show the membrane and embedded chromophoric species inside the active site of corresponding protein, respectively. B The corresponding chromophoric species.",
+ "caption_title": "The chromophoric species in BR.",
+ "abstract": "Discovered over 50 years ago, bacteriorhodopsin is the first recognized and most widely studied microbial retinal protein. Serving as a light-activated proton pump, it represents the archetypal ion-pumping system. Here we compare the photochemical dynamics of bacteriorhodopsin light and dark-adapted forms with that of the first metastable photocycle intermediate known as “K”. We observe that following thermal double isomerization of retinal in the dark from bio-active all-trans 15-anti to 13-cis, 15-syn, photochemistry proceeds even faster than the ~0.5 ps decay of the former, exhibiting ballistic wave packet curve crossing to the ground state. In contrast, photoexcitation of K containing a 13-cis, 15-anti chromophore leads to markedly multi-exponential excited state decay including much slower stages. QM/MM calculations, aimed to interpret these results, highlight the crucial role of protonation, showing that the classic quadrupole counterion model poorly reproduces spectral data and dynamics. Single protonation of ASP212 rectifies discrepancies and predicts triple ground state structural heterogeneity aligning with experimental observations. These findings prompt a reevaluation of counter ion protonation in bacteriorhodopsin and contribute to the broader understanding of its photochemical dynamics.",
+ "n_figs": 8,
+ "quote": "Different initial resting states of the same microbial retinal protein (MRP), i.e. bacteriorhodopsin (BR)",
+ "role": "background-primer",
+ "role2": null,
+ "role_confidence": 0.6,
+ "claim": "Several starting states of the same system are laid out, with the structural species that differ between them, so later comparisons make sense.",
+ "layout": "2 panels: top state-transition cartoon, bottom three species boxes; left-to-right, colour-coded",
+ "tags": [
+  "bacteriorhodopsin",
+  "retinal-isomerization",
+  "initial-states",
+  "photocycle-intermediate",
+  "chromophore-structures"
+ ],
+ "panel_mix": [
+  "schematic",
+  "molecular structure"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Panel A is a cartoon of one membrane protein in three resting states, drawn left to right. The dark-adapted state sits in a grey 3D membrane box, the light-adapted state is blue, and the K intermediate is red. Lightning-bolt icons marked hv show photon excitation. A bold arrow runs from the light-adapted state to the K intermediate and is labelled with a ~0.5 ps timescale. A curved return arrow shows the ~15 ms photocycle and proton pumping, with the cytoplasmic and extracellular sides marked. Panel B shows the chemical structures of the retinal chromophore for each state, in boxes whose colours match panel A. The grey box holds two isomers joined by a plus sign. Arrows lead from them to the blue light-adapted box, labelled light-adaptation ~3%. A red box holds the K chromophore. Positive charges and double bonds are highlighted. The eye goes first to the coloured proteins at the top.",
+ "evidence": false,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10923925.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10923925.webp",
+ "img": "cc-by"
+}

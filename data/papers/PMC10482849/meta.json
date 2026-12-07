@@ -1,0 +1,48 @@
+{
+ "id": "PMC10482849",
+ "pmcid": "PMC10482849",
+ "doi": "10.1038/s41467-023-41147-3",
+ "pmid": 37673874,
+ "title": "Exosomal circEZH2_005, an intestinal injury biomarker, alleviates intestinal ischemia/reperfusion injury by mediating Gprc5a signaling",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Sep 6;14:5437. doi: 10.1038/s41467-023-41147-3",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-41147-3",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10482849/",
+ "caption": "a Characterization of exosomes isolated from mice intestinal tissue, TEM was performed to confirm the shape of the exosomes. b The size of exosomes was measured by NTA. c The exosome-specific markers CD9, CD63, TSG101, and Calnexin were shown by western blot. d Heatmap showed twenty differentially expressed circRNAs in the ischemic intestinal tissues by circRNA-seq of intestinal tissue exosomes. e The volcano plot analyzed the significantly up-(red) and down-regulated (green) circRNAs based on fold-change (FC ≥ |2| and p < 0.05). The statistical model used for the volcano map data was negative binomial models, and the test method was generalized linear models, Benjamini & Hochberg for adjustments were made for multiple comparisons. f Differential expression analysis of circRNAs in results described in values is the means from 4 animals. g Correlation between circEZH2_005 and chiu’s score was performed (n = 54 biological animals) using Spearman correlation analysis, r = −0.5414, p < 0.0001, 95% confidence interval (−0.7107 to −0.3127). h Correlation between circEZH2_005 and IFABP was performed (n = 45 biologically animals) using Spearman correlation analysis, r = −0.5391, p = 0.0001, 95% confidence interval (−0.7232 to −0.2836). Results are expressed as the means ± SD. (*p < 0.05, **p < 0.01, ***p < 0.001). Source data are provided as a Source data file.",
+ "caption_title": "Identification and screening of exosomal circRNAs that are associated with intestinal injury in intestinal I/R mode mice.",
+ "abstract": "Intestinal ischemia/reperfusion (I/R) injury is a severe clinical condition without optimal diagnostic markers nor clear molecular etiological insights. Plasma exosomal circular RNAs (circRNAs) are valuable biomarkers and therapeutic targets for various diseases, but their role in intestinal I/R injury remains unknown. Here we screen the expression profile of circRNAs in intestinal tissue exosomes collected from intestinal I/R mice and identify circEZH2_005 as a significantly downregulated exosomal circRNA. In parallel, circEZH2_005 is also reduced in the plasma of clinical cardiac surgery patients who developed postoperative intestinal I/R injury. Exosomal circEZH2_005 displays a significant diagnostic value for intestinal injury induced by I/R. Mechanistically, circEZH2_005 is highly expressed in intestinal crypt cells. CircEZH2_005 upregulation promotes the proliferation of Lgr5+ stem cells by direct interaction with hnRNPA1, and enhanced Gprc5a stability, thereby alleviating I/R-induced intestinal mucosal damage. Hence, exosomal circEZH2_005 may serve as a biomarker for intestinal I/R injury and targeting the circEZH2_005/hnRNPA1/Gprc5a axis may be a potential therapeutic strategy for intestinal I/R injury.",
+ "n_figs": 8,
+ "quote": "Heatmap showed twenty differentially expressed circRNAs in the ischemic intestinal tissues by circRNA-seq of intestinal tissue exosomes.",
+ "role": "system-qualification",
+ "role2": "discovery-screen",
+ "role_confidence": 0.5,
+ "claim": "Vesicles are shown to be authentic, and profiling them yields one candidate RNA whose level tracks injury severity.",
+ "layout": "8 panels: vesicle characterization top row, profiling heatmap and volcano middle, bar chart and two correlation scatters bottom",
+ "tags": [
+  "exosome-characterization",
+  "circrna-profiling",
+  "biomarker-discovery",
+  "ischemia-reperfusion-injury",
+  "differential-expression-screen"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "gel/blot",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Eight-panel data figure read left to right, top to bottom. The top row confirms the isolated vesicles. Panel a is a grayscale electron micrograph with arrows marking vesicles. Panel b is a size-distribution curve with a peak near 48 nm. Panel c is a western blot comparing sham, I/R and cell lysate, with positive markers CD9, CD63 and TSG101 and negative marker Calnexin. The middle row shows the profiling. Panel d is a clustered heatmap with normal and disease samples in red-to-green shading. Panel e is a volcano plot with 4 up (red) and 16 down (green) circRNAs, and the top hit is highlighted in magenta. The bottom row shows the fold-change bar chart in red and blue (f) and two red-dot scatter plots with regression lines. These show the candidate's level falling as Chiu's score (g) and IFABP (h) rise.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10482849.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10482849.webp",
+ "img": "cc-by"
+}

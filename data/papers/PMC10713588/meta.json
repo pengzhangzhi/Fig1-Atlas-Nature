@@ -1,0 +1,47 @@
+{
+ "id": "PMC10713588",
+ "pmcid": "PMC10713588",
+ "doi": "10.1038/s41467-023-43562-y",
+ "pmid": 38081806,
+ "title": "The Helicobacter pylori Genome Project: insights into H. pylori population structure from analysis of a worldwide collection of complete genomes",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Dec 11;14:8184. doi: 10.1038/s41467-023-43562-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-43562-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713588/",
+ "caption": "The area of each pie is proportional to the number of HpGP genomes from each country and colored by the H. pylori population (hp) and subpopulation (hsp) as assigned by fineSTRUCTURE (Supplementary Figs. 1 and 2).",
+ "caption_title": "World map of HpGP strain origins and population assignments.",
+ "abstract": "Helicobacter pylori, a dominant member of the gastric microbiota, shares co-evolutionary history with humans. This has led to the development of genetically distinct H. pylori subpopulations associated with the geographic origin of the host and with differential gastric disease risk. Here, we provide insights into H. pylori population structure as a part of the Helicobacter pylori Genome Project (HpGP), a multi-disciplinary initiative aimed at elucidating H. pylori pathogenesis and identifying new therapeutic targets. We collected 1011 well-characterized clinical strains from 50 countries and generated high-quality genome sequences. We analysed core genome diversity and population structure of the HpGP dataset and 255 worldwide reference genomes to outline the ancestral contribution to Eurasian, African, and American populations. We found evidence of substantial contribution of population hpNorthAsia and subpopulation hspUral in Northern European H. pylori. The genomes of H. pylori isolated from northern and southern Indigenous Americans differed in that bacteria isolated in northern Indigenous communities were more similar to North Asian H. pylori while the southern had higher relatedness to hpEastAsia. Notably, we also found a highly clonal yet geographically dispersed North American subpopulation, which is negative for the cag pathogenicity island, and present in 7% of sequenced US genomes. We expect the HpGP dataset and the corresponding strains to become a major asset for H. pylori genomics.",
+ "n_figs": 5,
+ "quote": "The area of each pie is proportional to the number of HpGP genomes from each country",
+ "role": "headline-result",
+ "role2": "study-design",
+ "role_confidence": 0.5,
+ "claim": "A worldwide sample collection, drawn as proportional pies coloured by assigned population, shows how lineages are geographically distributed and mixed across regions.",
+ "layout": "Single full-width world map with proportional pie charts, legend and size key at left",
+ "tags": [
+  "population-structure",
+  "geographic-distribution",
+  "genome-collection",
+  "ancestry-mapping",
+  "global-sampling"
+ ],
+ "panel_mix": [
+  "map",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "A single grey world map on a light background, covered with pie-chart glyphs placed at the countries of origin. Pie area scales with the number of genomes per country, and a size key at lower left gives 0, 7, 25, 55 and 100. Slice colours show population and subpopulation assignments, listed in a 15-entry legend at upper left. Red dominates East Asia and Southeast Asia. Magenta and pink dominate Europe and the Middle East. Blue and light blue dominate Latin America. Brown and green mark North America and Africa. Yellow and orange mark South and Central Asia. The largest pie, a pale pink one over Spain, draws the eye first. Colour mixing within a pie shows admixture, such as several lineages coexisting in a country. Nothing else is annotated, and the map has no title or panel labels.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10713588.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10713588.webp",
+ "img": "cc-by"
+}

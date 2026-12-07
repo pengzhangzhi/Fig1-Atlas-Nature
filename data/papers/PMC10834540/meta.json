@@ -1,0 +1,47 @@
+{
+ "id": "PMC10834540",
+ "pmcid": "PMC10834540",
+ "doi": "10.1038/s41467-024-45218-x",
+ "pmid": 38302464,
+ "title": "Carbene organic catalytic planar enantioselective macrolactonization",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Feb 1;15:958. doi: 10.1038/s41467-024-45218-x",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-45218-x",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10834540/",
+ "caption": "A Examples containing macrolactone motif and representative planar chiral macrocycles; B Typical synthetic strategy via macrolactonization; C Preparation of planar chiral macrolactones by enzyme catalysis; D Our proposed carbene organocatalytic strategy for planar enantioselective macrolactonization.",
+ "caption_title": "Importance of macrolactones and the enantioselective synthesis.",
+ "abstract": "Macrolactones exhibit distinct conformational and configurational properties and are widely found in natural products, medicines, and agrochemicals. Up to now, the major effort for macrolactonization is directed toward identifying suitable carboxylic acid/alcohol coupling reagents to address the challenges associated with macrocyclization, wherein the stereochemistry of products is usually controlled by the substrate’s inherent chirality. It remains largely unexplored in using catalysts to govern both macrolactone formation and stereochemical control. Here, we disclose a non-enzymatic organocatalytic approach to construct macrolactones bearing chiral planes from achiral substrates. Our strategy utilizes N-heterocyclic carbene (NHC) as a potent acylation catalyst that simultaneously mediates the macrocyclization and controls planar chirality during the catalytic process. Macrolactones varying in ring sizes from sixteen to twenty members are obtained with good-to-excellent yields and enantiomeric ratios. Our study shall open new avenues in accessing macrolactones with various stereogenic elements and ring structures by using readily available small-molecule catalysts.",
+ "n_figs": 6,
+ "quote": "Our proposed carbene organocatalytic strategy for planar enantioselective macrolactonization.",
+ "role": "gap-framing",
+ "role2": "concept-schematic",
+ "role_confidence": 0.6,
+ "claim": "Existing macrocyclization routes either rely on substrate-controlled stereochemistry or use enzymes with limited scope; a small-molecule catalyst that closes the ring and sets planar chirality fills that gap.",
+ "layout": "4 stacked panels, A–D top-to-bottom, B and C side by side, arrow to D",
+ "tags": [
+  "macrolactonization",
+  "planar-chirality",
+  "organocatalysis",
+  "prior-vs-this-work",
+  "catalyst-controlled-stereochemistry"
+ ],
+ "panel_mix": [
+  "molecular structure",
+  "schematic"
+ ],
+ "style": [
+  "minimal",
+  "icon-heavy"
+ ],
+ "description": "A four-panel chemical scheme with no data plots. Panel A, at the top, shows line-drawn structures of macrolactone drugs (erythromycin, avermectin, spinosad, lorlatinib) and planar chiral macrocycles, with the lactone ester highlighted in purple. Panel B (left, middle row) shows the classical route: a seco-acid is activated and then cyclized. A bullet list notes that prior methods depend on substrate chirality and that catalyst-controlled stereoselection is 'rarely studied' (in bold). Panel C (right, middle row) shows the enzyme route, in which CALB lipase joins a diol and a diacid to form a planar chiral macrolactone. A large open arrow points down to panel D, 'This Work'. Panel D shows an NHC catalyst turning an aldehyde-bearing naphthalene substrate, through an acyl azolium intermediate, into a 16–20-membered macrolactone. Blue circles, purple highlights and a caption box ('NHC as catalytic activating reagent and chirality inducer') draw the eye. A bottom banner lists three advantages.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10834540.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10834540.webp",
+ "img": "cc-by"
+}

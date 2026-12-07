@@ -1,0 +1,49 @@
+{
+ "id": "PMC11971459",
+ "pmcid": "PMC11971459",
+ "doi": "10.1038/s41467-025-58343-y",
+ "pmid": 40185723,
+ "title": "A human model to deconvolve genotype-phenotype causations in lung squamous cell carcinoma",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Apr 4;16:3215. doi: 10.1038/s41467-025-58343-y",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-58343-y",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11971459/",
+ "caption": "a The combinatorial approach to modelling LUSC pathway dysregulation in primary hBECs. Eight mutant groups with increasing numbers of alterations were generated. All mutants harboured disruption of the TP53 and CDKN2A genes. KEAP1, PTEN and SOX2 alterations were included to target the oxidative stress response, PI3K signalling and squamous differentiation pathways, respectively. T = TP53, C = CDKN2A, P = PTEN, K = KEAP1, S = SOX2. Red letters indicate the pathways targeted in each mutant. O = the oxidative stress response, P = PI3K signalling, and S = squamous differentiation. b Gene editing strategy for the disruption of tumour suppressor genes by electroporation with multiplex CRISPR/Cas9 vectors and lentiviral mediated SOX2 overexpression. Five electroporations were carried out per donor: Control vector = CRISPR/cas9 vector lacking gRNA, TC = TP53/CDKN2A gRNAs, TC + P = TP53/CDKN2A/PTEN gRNAs, TC + K = TP53/CDKN2A/KEAP1 gRNAs, TC + PK = TP53/CDKN2A/PTEN/KEAP1 gRNAs. Those mutants with SOX2OE were transduced with the pUltrahot vector carrying an mCherry reporter and SOX2 cDNA and those without SOX2OE were transduced with the empty pUltrahot vector with mCherry reporter. c Next generation amplicon sequencing of CRISPR/Cas9 target loci for each gene of interest. Example mutant reads are aligned to a wild type reference sequence. gRNA target sequences are identified in blue. Red text indicates nucleotide insertions. Deleted single nucleotides are indicated (-). Right panel displays % mutant reads. d–g Tumour suppressor knockouts, mCherry and SOX2 protein expression were confirmed by western blotting for target genes. pAKT(ser473) and NQO1 were used as surrogates for activation of PI3K signalling and the OSR, respectively. This analysis was also performed for the other two donors. Panels d, e and g contain loading controls for all targets. Vinculin in panel f is the loading control for NQO1 and sample processing control for KEAP1, which was run in the blot for panel d. Panels d and f contain the same loading control. Total AKT and pAKT (ser478) were re-probed after sequential stripping of the membrane. h qPCR analysis of the SOX2 target ETV4 in mutants with SOX2 overexpression. Mean +/- SD (n = 3 ALI cultures from donor 1). Adj.P values were calculated by one-way ANOVA with multiple comparisons and Dunnett’s post hoc test. ns = not significant (95% CI). Figure 1b created in BioRender52. Source data are provided as a Source Data file.",
+ "caption_title": "Experimental design and genetic modification strategy of hBECs.",
+ "abstract": "Tractable, patient-relevant models are needed to investigate cancer progression and heterogeneity. Here, we report an alternative in vitro model of lung squamous cell carcinoma (LUSC) using primary human bronchial epithelial cells (hBECs) from three healthy donors. The co-operation of ubiquitous alterations (TP53 and CDKN2A loss) and components of commonly deregulated pathways including squamous differentiation (SOX2), PI3K signalling (PTEN) and the oxidative stress response (KEAP1) is investigated by generating hBECs harbouring cumulative alterations. Our analyses confirms that SOX2-overexpression initiates early preinvasive LUSC stages, and co-operation with the oxidative stress response and PI3K pathways to drive more aggressive phenotypes, with expansion of cells expressing LUSC biomarkers and invasive properties. This cooperation is consistent with the classical LUSC subtype. Importantly, we connect pathway dysregulation with gene expression changes associated with cell-intrinsic processes and immunomodulation. Our approach constitutes a powerful system to model LUSC and unravel genotype-phenotype causations of clinical relevance.",
+ "n_figs": 7,
+ "quote": "Eight mutant groups with increasing numbers of alterations were generated. All mutants harboured disruption of the TP53 and CDKN2A genes.",
+ "role": "study-design",
+ "role2": "tool-validation",
+ "role_confidence": 0.7,
+ "claim": "A combinatorial set of cumulative genetic alterations is engineered in primary cells, and sequencing and blots confirm each edit works before phenotypes are analysed.",
+ "layout": "8 panels: design schematics top, sequence alignments middle, blots bottom, plus one bar plot",
+ "tags": [
+  "combinatorial-genetic-design",
+  "primary-cell-model",
+  "crispr-knockout-validation",
+  "pathway-cooperation",
+  "experimental-design"
+ ],
+ "panel_mix": [
+  "schematic",
+  "sequence/alignment",
+  "gel/blot",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Top left (a) is a boxed tree of eight mutant groups. Columns give the number of alterations, from wild type through TC to five-hit TC+PKS. Each box is labelled with red pathway letters and lists its gene alterations in italics. A bottom-left inset gives the percentage of patients with each pathway altered. Top right (b) shows culture-dish cartoons with blue wild-type cells, pink knockout cells and red knockout-plus-overexpression cells. Arrows link the steps: multiplex CRISPR, Nutlin selection, then lentiviral transduction. Middle (c) shows gene diagrams for CDKN2A, TP53, PTEN and KEAP1. Under each, a reference sequence is aligned to mutant reads, with blue guide sites and red insertions, and the percentage of mutant reads is given. Bottom (d–g) has four western blot strips with labelled bands and loading controls. Panel h is a bar plot with dots and p-values showing ETV4 expression across mutants.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11971459.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11971459.webp",
+ "img": "cc-by"
+}

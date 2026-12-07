@@ -1,0 +1,47 @@
+{
+ "id": "PMC10590392",
+ "pmcid": "PMC10590392",
+ "doi": "10.1038/s41467-023-42265-8",
+ "pmid": 37865649,
+ "title": "The squeezed dark nuclear spin state in lead halide perovskites",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Oct 21;14:6683. doi: 10.1038/s41467-023-42265-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-42265-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10590392/",
+ "caption": "a Formation of the DNSS: after optical orientation (green light pulse) of a localized hole (magenta arrow), individual nuclear spins Ik (small coral arrows) rotate through the hyperfine interaction, each by the same angle, so that the total nuclear spin polarization I (large red arrow) is directed along the optical axis. b Time-resolved Kerr ellipticity dynamics measured for σ+ and σ− pump pulse polarization measured at 2.191 eV photon energy, in which the oscillations associated with electron and hole spin precession about the magnetic field are superimposed. Arrows mark the second oscillation minimum in the hole signal after the pump pulse at time zero. c Illustration of nuclear spin polarization in tilted magnetic field for σ+ (left) and σ− (right) pump polarization. d Time-resolved measurement of the Overhauser field rise and decay, showing changes on time scales below 100 ms. Experimental parameters: T = 1.6 K, P = 2 mW, B = 0.1 T, θ = 60∘, Δt = 3.6 ns. e Time-resolved Kerr ellipticity dynamics measured at two different pump powers for fixed pump polarization. Dashed line indicates the temporal shift of the hole oscillation for increased pump power. f, g Pump power dependence of the Overhauser field for holes and electrons, respectively, extracted from the Kerr ellipticity dynamics, using the hole and electron g-factors of gh = + 0.4 and ge = + 2.4.",
+ "caption_title": "Measurement of the nuclear spin polarization in FAPbBr3.",
+ "abstract": "Coherent many-body states are highly promising for robust quantum information processing. While far-reaching theoretical predictions have been made for various implementations, direct experimental evidence of their appealing properties can be challenging. Here, we demonstrate optical manipulation of the nuclear spin ensemble in the lead halide perovskite semiconductor FAPbBr3 (FA = formamidinium), targeting a long-postulated collective dark state that is insensitive to optical pumping after its build-up. Via optical orientation of localized hole spins we drive the nuclear many-body system into this entangled state, requiring a weak magnetic field of only a few milli-Tesla strength at cryogenic temperatures. During its fast establishment, the nuclear polarization along the optical axis remains small, while the transverse nuclear spin fluctuations are strongly reduced, corresponding to spin squeezing as evidenced by a strong violation of the generalized nuclear squeezing-inequality with ξs < 0.5. The dark state corresponds to an ~35-body entanglement between the nuclei. Dark nuclear spin states can be exploited to store quantum information benefiting from their long-lived many-body coherence and to perform quantum measurements with a precision beyond the standard limit.",
+ "n_figs": 4,
+ "quote": "Time-resolved measurement of the Overhauser field rise and decay, showing changes on time scales below 100 ms.",
+ "role": "headline-result",
+ "role2": "concept-schematic",
+ "role_confidence": 0.6,
+ "claim": "A proposed collective spin state is introduced by a schematic, then supported by time-resolved optical measurements of its fast, power-dependent, saturating signature.",
+ "layout": "7 panels: schematic top-left, transient traces middle, power-dependence plots right, left-to-right",
+ "tags": [
+  "collective-quantum-state",
+  "optical-pumping",
+  "time-resolved-spectroscopy",
+  "state-formation-evidence",
+  "saturation-with-drive-power"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "Seven panels. Panel a, top left, is a cartoon of a crystal lattice of grey octahedra with red nodes. Coral arrows mark individual nuclear spins, and a green light pulse hits a magenta hole spin. Below it, a black arrow labelled 'DNSS formation' shows the spins reorienting into one large red arrow along the optical axis. Panel c is a small vector diagram of tilted-field geometry for the two pump polarizations, with red and blue labels. Panels b and e are oscillating Kerr-ellipticity traces, red and blue for opposite pump polarizations in b, and green with dashed orange fits at two pump powers in e. Panel d shows a signal rising and falling when a shutter opens and closes. Panels f and g are scatter plots with dashed orange saturation fits. The eye goes first to the lattice cartoon, then to the oscillating traces.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10590392.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10590392.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "PMC11611912",
+ "pmcid": "PMC11611912",
+ "doi": "10.1038/s41467-024-54556-9",
+ "pmid": 39622818,
+ "title": "EF-P and its paralog EfpL (YeiP) differentially control translation of proline-containing sequences",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Dec 2;15:10465. doi: 10.1038/s41467-024-54556-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-54556-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11611912/",
+ "caption": "A Phylogenetic tree of EfpL (purple) and co-occurring EF-Ps (green). Colors of tip ends depict bacterial clades. Comparison of the KOW β3Ωβ4 loop in E. coli EF-P (taken from PDB: 6ENU; green) and EfpL (PDB: 8S8U, this study; purple). B Sequence logos104 of β3Ωβ4 loop of EfpL and co-occurring EF-Ps. C Comparison of structures of E. coli EF-P (taken from PDB: 6ENU) and EfpL (PDB: 8S8U, chain B, this study) with overall fold views and three domains.",
+ "caption_title": "Structural and phylogenetic analysis of the EfpL subgroup.",
+ "abstract": "Polyproline sequences are deleterious to cells because they stall ribosomes. In bacteria, EF-P plays an important role in overcoming such polyproline sequence-induced ribosome stalling. Additionally, numerous bacteria possess an EF-P paralog called EfpL (also known as YeiP) of unknown function. Here, we functionally and structurally characterize EfpL from Escherichia coli and demonstrate its role in the translational stress response. Through ribosome profiling, we analyze the EfpL arrest motif spectrum and find additional sequences beyond the canonical polyproline motifs that both EF-P and EfpL can resolve. Notably, the two factors can also induce pauses. We further report that EfpL can sense the metabolic state of the cell via lysine acylation. Overall, our work characterizes the role of EfpL in ribosome rescue at proline-containing sequences, and provides evidence that co-occurrence of EF-P and EfpL is an evolutionary driver for higher bacterial growth rates.",
+ "n_figs": 5,
+ "quote": "Comparison of structures of E. coli EF-P (taken from PDB: 6ENU) and EfpL (PDB: 8S8U, chain B, this study)",
+ "role": "background-primer",
+ "role2": "headline-result",
+ "role_confidence": 0.4,
+ "claim": "A protein subfamily forms a distinct evolutionary branch and has a conserved functional loop and fold that differ subtly from its better-known relative.",
+ "layout": "3 stacked panels: tree, sequence logos, side-by-side structures; colour-coded green versus purple",
+ "tags": [
+  "phylogenetic-analysis",
+  "paralog-divergence",
+  "structural-comparison",
+  "sequence-conservation",
+  "translation-factor"
+ ],
+ "panel_mix": [
+  "schematic",
+  "sequence/alignment",
+  "molecular structure"
+ ],
+ "style": [
+  "colorful",
+  "data-dense"
+ ],
+ "description": "Three stacked panels compare two related protein families, green for the established one and purple for the paralog. Panel A is a large unrooted phylogenetic tree on shaded green and purple backgrounds. Tip dots are coloured by bacterial clade, with a legend at top right. Two example species are labelled on both branches, and an inset overlays the functional loop from each family. Panel B shows paired sequence logos of that loop, with residue positions numbered and the key residue in bold. Panel C places ribbon-and-surface models of the two proteins side by side, with the three domains labelled. The eye goes first to the tree, then down to the matching green and purple structures.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC11611912.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC11611912.webp",
+ "img": "cc-by"
+}

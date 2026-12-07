@@ -1,0 +1,50 @@
+{
+ "id": "PMC10632366",
+ "pmcid": "PMC10632366",
+ "doi": "10.1038/s41467-023-43024-5",
+ "pmid": 37940702,
+ "title": "The transcriptional legacy of developmental stochasticity",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Nov 9;14:7226. doi: 10.1038/s41467-023-43024-5",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-43024-5",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10632366/",
+ "caption": "a Samples were collected from 5 unrelated armadillo quadruplets. b An armadillo quadruplet. c Schematic of the study design (top): blood samples were collected and sequenced at 3 time points for each armadillo quadruplet. Within each quadruplet, we assess sibling identity from allelic expression (bottom). d Transcriptional similarity is higher between siblings than across armadillo quadruplets. Heatmap of sample-sample Spearman’s correlations across all genes for the first time point. The leftmost row annotations and top column annotations indicate quadruplet identity with color, the lower column annotation marks sex (red = female, blue = male) and sequencing lanes for each sample are shown in the second-row annotation bar. e Developmental timing of epigenetic marks can be estimated by calculating the starting number of cells required to generate the range of allelic imbalances observed. f Densities of allelic ratios (x-axis) plotted against the number of starting cells (y-axis) illustrate that high variance in allelic ratios is associated with early inactivation timing (few cells). Source data are provided as a Source Data file.",
+ "caption_title": "Defining transcriptional identity.",
+ "abstract": "Genetic and environmental variation are key contributors during organism development, but the influence of minor perturbations or noise is difficult to assess. This study focuses on the stochastic variation in allele-specific expression that persists through cell divisions in the nine-banded armadillo (Dasypus novemcinctus). We investigated the blood transcriptome of five wild monozygotic quadruplets over time to explore the influence of developmental stochasticity on gene expression. We identify an enduring signal of autosomal allelic variability that distinguishes individuals within a quadruplet despite their genetic similarity. This stochastic allelic variation, akin to X-inactivation but broader, provides insight into non-genetic influences on phenotype. The presence of stochastically canalized allelic signatures represents a novel axis for characterizing organismal variability, complementing traditional approaches based on genetic and environmental factors. We also developed a model to explain the inconsistent penetrance associated with these stochastically canalized allelic expressions. By elucidating mechanisms underlying the persistence of allele-specific expression, we enhance understanding of development’s role in shaping organismal diversity.",
+ "n_figs": 4,
+ "quote": "Transcriptional similarity is higher between siblings than across armadillo quadruplets.",
+ "role": "study-design",
+ "role2": "system-qualification",
+ "role_confidence": 0.6,
+ "claim": "Genetically identical siblings sampled repeatedly over time form a natural system for testing whether random developmental events leave lasting, measurable expression differences.",
+ "layout": "6 panels: sampling and design schematics top, correlation heatmap right, lineage cartoons and density ridges bottom",
+ "tags": [
+  "monozygotic-quadruplets",
+  "longitudinal-sampling",
+  "allele-specific-expression",
+  "stochastic-variation",
+  "study-design-and-model-system"
+ ],
+ "panel_mix": [
+  "schematic",
+  "cartoon organism",
+  "quantitative plot",
+  "micrograph/photo"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy",
+  "data-dense"
+ ],
+ "description": "Panel a shows five colour-coded groups of armadillo quadruplets, each labelled with an ID, as the sample collection. Panel b is a photograph of one quadruplet of four armadillos lying side by side. Panel c is the study-design schematic. Blood is drawn from identical quadruplets, giving RNA-seq expression and DNA-seq variants. A timeline from 2017 to 2019 marks three sampling points with coloured dots. Two cartoons below contrast allele-specific expression with X-inactivation skewing. Panel d is a red Spearman correlation heatmap of samples, with dendrograms and colour bars for quadruplet, sex and sequencing lane. It shows siblings clustering together. Panel e shows two cell-lineage trees, early and late inactivation, with cells marked as set or unset. Panel f stacks density ridges of allelic ratios against starting cell number, with arrows for few versus many cells.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10632366.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10632366.webp",
+ "img": "cc-by"
+}

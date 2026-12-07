@@ -1,0 +1,48 @@
+{
+ "id": "PMC12394721",
+ "pmcid": "PMC12394721",
+ "doi": "10.1038/s41467-025-62858-9",
+ "pmid": 40877293,
+ "title": "Cortex folding by combined progenitor expansion and adhesion-controlled neuronal migration",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Aug 28;16:8048. doi: 10.1038/s41467-025-62858-9",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-62858-9",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12394721/",
+ "caption": "a Quantification of cortical areas. Data are represented as a box plot, with median (center line), interquartile range (box) and minimum and maximum values (whiskers); Flrt1 −/−Flrt3 lx/+, n = 9 brains; Emx1-Cre;Flrt1/3 dKO, n = 13 brains from 7 litters, two-tailed t-test with Welch correction. b E17.5 Flrt1 −/−Flrt3 lx/+ and Emx1-Cre;Flrt1/3 dKO brain sections labeled with Satb2 (green), Ctip2 (red), and DAPI (blue). Area in dashed rectangle is shown with higher magnification on the right. Scale bars, 100 μm. c Quantification of E17.5 cortical areas. Cep83 lx/lx, n = 14 brains; Cep83 cKO, n = 16 brains from 4 litters. Data are represented as a box plot (as above). d Representative whole-mount images of E17.5 CTL, Cep83 dKO, and Cep83 tKO brains. Dashed areas were measured to obtain quantification in (e). Scale bar, 1 mm. e Quantification of cortical areas. CTL, n = 11 brains; Cep83 dKO, n = 13 brains; Cep83 tKO n = 19 brains from 10 litters. Data are represented as a box plot (as above).",
+ "caption_title": "Cortex enlargement induced by Cep83 and Flrt1/Flrt3 deletion.",
+ "abstract": "Folding of the mammalian cerebral cortex into sulcal fissures and gyral peaks is the result of complex processes that are incompletely understood. Previously we showed that genetic deletion of Flrt1/3 adhesion molecules causes folding of the smooth mouse cortex into sulci resulting from increased lateral dispersion and faster neuron migration, without progenitor expansion. Here, we show in mice that combining the Flrt1/3 double knockout with an additional genetic deletion that causes progenitor expansion, greatly enhances cortex folding. Expansion of intermediate progenitors by deletion of Cep83 leads to a relative increase in Flrt-mutant neurons resulting in enhanced formation of sulci. Expansion of apical progenitors by deletion of Fgf10 leads to a relative reduction in Flrt-mutant neurons resulting in enhanced formation of gyri. These results together with computational modeling identify key developmental mechanisms, such as adhesive properties, cell densities and migration of cortical neurons, that cooperate to promote cortical gyrification.",
+ "n_figs": 10,
+ "quote": "Representative whole-mount images of E17.5 CTL, Cep83 dKO, and Cep83 tKO brains. Dashed areas were measured",
+ "role": "headline-result",
+ "role2": "system-qualification",
+ "role_confidence": 0.55,
+ "claim": "Removing one factor leaves tissue size unchanged, while removing a second factor enlarges it, establishing the baseline and the expansion manipulation that later combined effects build on.",
+ "layout": "5 panels: box plot, sections, box plot, whole-mount images, box plot; left-to-right, two rows",
+ "tags": [
+  "genetic-perturbation-baseline",
+  "organ-size-quantification",
+  "progenitor-expansion",
+  "mutant-vs-control",
+  "cortex-folding"
+ ],
+ "panel_mix": [
+  "quantitative plot",
+  "micrograph/photo"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "minimal"
+ ],
+ "description": "Five panels in two rows. Panel a is a box plot comparing cortical area in a control and a double-knockout line. The two boxes overlap closely, with p = 0.916. Panel b shows two fluorescence coronal brain sections stained green, red and blue, with the layer markers labelled above. A dashed box on the knockout section links to a high-magnification inset on the right. The inset has a dashed outline tracing a single fold in the tissue. Panel c is a box plot where the single-knockout cortex area is larger than control (p = 0.002). Panel d shows three grayscale whole-mount brain images labelled CTL, dKO and tKO. A dashed white outline marks one hemisphere's cortex in each image. Panel e is a three-group box plot in grey and blues, with a significant increase in the triple knockout (p = 0.021). Eyes land first on the bright fluorescence sections and the brain images.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12394721.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12394721.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "PMC10730525",
+ "pmcid": "PMC10730525",
+ "doi": "10.1038/s41467-023-44306-8",
+ "pmid": 38114491,
+ "title": "A histone demethylase links the loss of plasticity to nongenetic inheritance and morphological change",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Dec 19;14:8439. doi: 10.1038/s41467-023-44306-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-44306-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10730525/",
+ "caption": "A In a nematode family in which polyphenism in feeding morphology evolved once and persisted across several lineages (black), some lineages (pink) independently assimilated a single morph. Phylogeny is summarized from those previously inferred6,21. B In P. fissidentatus (Pfi), ablation of putative switch genes fix alternative forms of the polyphenism. 300 individuals were observed per mutant with similar binary phenotypic output. Scale bar, 10 µm. C RNA-seq on constitutively Eu and St lines in P. fissidentatus (yellow) and P. pacificus (blue) revealed a core set of genes exhibiting the same morph bias across a deep divergence in Pristionchus (green). Morph-biased genes for P. pacificus were inferred previously62,63.",
+ "caption_title": "Diplogastrid nematodes for comparing mechanisms of plasticity evolution.",
+ "abstract": "Plasticity is a widespread feature of development, enabling phenotypic change based on the environment. Although the evolutionary loss of plasticity has been linked both theoretically and empirically to increased rates of phenotypic diversification, molecular insights into how this process might unfold are generally lacking. Here, we show that a regulator of nongenetic inheritance links evolutionary loss of plasticity in nature to changes in plasticity and morphology as selected in the laboratory. Across nematodes of Diplogastridae, which ancestrally had a polyphenism, or discrete plasticity, in their feeding morphology, we use molecular evolutionary analyses to screen for change associated with independent losses of plasticity. Having inferred a set of ancestrally polyphenism-biased genes from phylogenetically informed gene-knockouts and gene-expression comparisons, selection signatures associated with plasticity’s loss identify the histone H3K4 di/monodemethylase gene spr-5/LSD1/KDM1A. Manipulations of this gene affect both sensitivity and variation in plastic morphologies, and artificial selection of manipulated lines drive multigenerational shifts in these phenotypes. Our findings thus give mechanistic insight into how traits are modified as they traverse the continuum of greater to lesser environmental sensitivity.",
+ "n_figs": 4,
+ "quote": "revealed a core set of genes exhibiting the same morph bias across a deep divergence in Pristionchus",
+ "role": "headline-result",
+ "role2": "system-qualification",
+ "role_confidence": 0.4,
+ "claim": "A phylogeny with independent losses of a trait, plus genetic mutants and overlapping expression signatures, establishes the comparative system and a core gene set for later analysis.",
+ "layout": "3 panels stacked: phylogeny top, paired micrographs middle, Venn diagram bottom",
+ "tags": [
+  "plasticity-loss",
+  "comparative-phylogeny",
+  "mutant-phenotypes",
+  "gene-expression-overlap",
+  "model-system-setup"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "minimal"
+ ],
+ "description": "Three stacked panels. Panel A is a cladogram of nematode species. Black branches mark lineages that kept the plastic trait, and pink branches and names mark lineages that independently lost it. Species groups are collapsed into black triangles with species counts. Panel B shows two grayscale differential-interference-contrast micrographs of nematode heads, labelled as fixed stenostomatous (St) and fixed eurystomatous (Eu) mutants, with a white scale bar. Panel C is a two-circle Venn diagram. A large yellow circle shows 7317 genes from one species and a smaller blue circle shows 2666 genes from a second species. The green overlap shows 838 core genes, which a pointer line labels. Pink highlighting on the tree draws the eye first.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10730525.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10730525.webp",
+ "img": "cc-by"
+}

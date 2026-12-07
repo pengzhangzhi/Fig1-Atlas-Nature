@@ -1,0 +1,49 @@
+{
+ "id": "PMC12238238",
+ "pmcid": "PMC12238238",
+ "doi": "10.1038/s41467-025-61425-6",
+ "pmid": 40628728,
+ "title": "Identification of gut bacteria reductases that biotransform steroid hormones",
+ "journal": "Nat Commun",
+ "year": 2025,
+ "citation": "Nat Commun. 2025 Jul 8;16:6285. doi: 10.1038/s41467-025-61425-6",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-025-61425-6",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12238238/",
+ "caption": "a Pathway for the conversion of progesterone to pregnanolone or epipregnanolone. b Detection of 5β-dihydroprogesterone in cultures of seven bacterial strains incubated with progesterone. c Phylogenetic tree and heatmap illustrating the distribution of Old Yellow Enzyme family genes across various bacterial strains. The red-highlighted strains (Clostridium innocuum 6_1_30, Clostridium paraputrificum NCTC11833, and Ruminococcus gnavus CC55_001C) indicate strains with detected enzymatic activity of 5β-reductase. In the heatmap, filled red boxes represent the presence of the corresponding gene, whereas empty red boxes represent the absence of the corresponding gene. d Comparative chromatograms showing the presence of 5β-dihydroprogesterone in the cultures of ci2350 transformed E. coli with the strongest activity (highlighted in red) compared to other Old Yellow Enzyme-transformed E. coli. The chromatograms demonstrated distinct peaks corresponding to 5β-dihydroprogesterone, confirming the enzymatic activity of ci2350.",
+ "caption_title": "Identification of the progesterone 5β-reductase gene family.",
+ "abstract": "The metabolism of steroid hormones by the gut microbiome is increasingly recognized as a key factor in human health; however, the specific enzymes mediating these transformations remain largely unidentified. In this study, we identify Δ4-3-ketosteroid 5β-reductase, 3β-hydroxysteroid dehydrogenase/Δ5-4 isomerase, and Δ6-3-ketosteroid reductase enzyme families encoded by common human gut bacteria. Through phylogenetic reconstruction and mutagenesis, we show that 5β-reductase evolved to specialize in converting both natural and synthetic 3-ketosteroid hormones into their 5β-reduced derivatives, while Δ6-3-ketosteroid reductase adapted to produce Δ6-reduced derivatives. We also find that the novel 3β-hydroxysteroid dehydrogenase/Δ5-4 isomerase is fused with 5β-reductase in multiple species, streamlining the conversion of pregnenolone, a 3β-hydroxy-5-ene and steroid hormone precursor, into epipregnanolone. Through metagenomic analysis, we reveal that these enzymes are prevalent in healthy populations and enriched in females compared to males. These findings lay the groundwork for mechanistic investigations into how microbial steroid metabolism modulates host hormonal physiology.",
+ "n_figs": 6,
+ "quote": "Comparative chromatograms showing the presence of 5β-dihydroprogesterone in the cultures of ci2350 transformed E. coli with the strongest activity",
+ "role": "discovery-screen",
+ "role2": null,
+ "role_confidence": 0.6,
+ "claim": "A known reaction is redrawn, then a systematic narrowing from tested organisms to candidate gene families to one active candidate identifies the enzyme responsible.",
+ "layout": "4 panels, 2x2 grid: pathway, activity traces, tree-heatmap, candidate traces",
+ "tags": [
+  "enzyme-discovery",
+  "candidate-narrowing",
+  "gut-microbiome",
+  "heterologous-expression",
+  "phylogenetic-screen"
+ ],
+ "panel_mix": [
+  "schematic",
+  "quantitative plot",
+  "sequence/alignment"
+ ],
+ "style": [
+  "data-dense",
+  "colorful",
+  "minimal"
+ ],
+ "description": "A four-panel figure in a 2x2 grid. Panel a, top left, is a chemical pathway: the starting steroid is drawn as skeletal structures, with the transformed site in red. It leads through a reductase step to an intermediate, which then branches into two alternative products via two dehydrogenases. Panel b, top right, shows stacked 3D-offset chromatograms. A reference standard peak sits at the back, and traces for seven bacterial strains sit in front. Active strains are labelled in red and show peaks at the product retention time. Panel c, bottom left, pairs a phylogenetic tree of the strains with a presence/absence heatmap of seven candidate gene columns. Filled red boxes mark genes present in the active strains, which are also named in red. Panel d, bottom right, repeats the chromatogram layout for E. coli expressing each candidate gene. Only one trace, in red, shows the product peak.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC12238238.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC12238238.webp",
+ "img": "cc-by"
+}

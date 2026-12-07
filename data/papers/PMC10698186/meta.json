@@ -1,0 +1,47 @@
+{
+ "id": "PMC10698186",
+ "pmcid": "PMC10698186",
+ "doi": "10.1038/s41467-023-43753-7",
+ "pmid": 38052794,
+ "title": "Copper assisted sequence-specific chemical protein conjugation at a single backbone amide",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Dec 5;14:8063. doi: 10.1038/s41467-023-43753-7",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-43753-7",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698186/",
+ "caption": "a The principle of using a “metal binding targeting” strategy to develop a unique peptide sequence for single site-specific chemical protein conjugation. M is a transition metal ion, L is a metal ion ligand, and R-X is a reacting small molecule. b The development procedure of the CAST conjugation.",
+ "caption_title": "The principle of the “metal binding targeting” strategy and the development of the CAST conjugation.",
+ "abstract": "Direct, site-specific methods of protein functionalization are highly desirable for biotechnology. However, such methods are challenging due to the difficulty of chemically differentiating a single site within a large protein. Herein, we propose “metal binding targeting” strategy and develop a Copper Assisted Sequence-specific conjugation Tag (CAST) method to achieve rapid (second order rate 8.1 M−1 s−1), site-specific protein backbone chemical modification with pinpoint accuracy. We demonstrate the versatility of CAST conjugation by preparing various on-demand modified recombinant proteins, including a homogeneous antibody-drug conjugate with high plasma stability and potent efficacy in vitro and in vivo. Thus, CAST provides an efficient and quantitative method to site-specifically attach payloads on large, native proteins.",
+ "n_figs": 4,
+ "quote": null,
+ "role": "concept-schematic",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "A new design principle (a binding site that anchors a catalyst to direct a reaction to one position) is proposed, then turned into an optimized sequence by iterative screening.",
+ "layout": "2 panels stacked: concept cartoon on top, reaction and optimization workflow below, left-to-right",
+ "tags": [
+  "metal-binding-targeting",
+  "site-specific-protein-conjugation",
+  "catalyst-directed-reaction",
+  "sequence-optimization",
+  "design-principle"
+ ],
+ "panel_mix": [
+  "schematic",
+  "sequence/alignment"
+ ],
+ "style": [
+  "minimal",
+  "colorful"
+ ],
+ "description": "Two stacked panels. Panel a is a left-to-right cartoon of a gray bead-chain peptide with blue side chains. A metal-ligand complex (ML_n) binds the chain, a reagent R-X (red) then reacts, and a single red group ends up attached to the backbone. The title \"Metal binding targeting\" sits above it. Panel b shows the specific reaction. A colored-bead peptide reacts with a styryl boronic acid (compound 1) under Cu2+, NMM buffer pH 7.4 and 37 °C, which puts a vinyl group on a backbone amide nitrogen. Below this is a boxed list of starting peptide sequences. Arrows lead through a single-position scan with mixed amino acids and then synergetic combinations to an improved sequence, then to point-mutation screens, and finally to the optimized tag \"CAST\". Black line art, with blue and red used as accents.",
+ "evidence": false,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10698186.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10698186.webp",
+ "img": "cc-by"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "PMC10883949",
+ "pmcid": "PMC10883949",
+ "doi": "10.1038/s41467-024-45963-z",
+ "pmid": 38388656,
+ "title": "JAK-STAT-dependent contact between follicle cells and the oocyte controls Drosophila anterior-posterior polarity and germline development",
+ "journal": "Nat Commun",
+ "year": 2024,
+ "citation": "Nat Commun. 2024 Feb 22;15:1627. doi: 10.1038/s41467-024-45963-z",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-024-45963-z",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10883949/",
+ "caption": "Posterior is to the right. A,A’ Stage 9 embryos arising from control follicles and follicles expressing hopTUM in PFCs under the control of E4-Gal4. Max z-projection showing Vasa (black) to identify PGCs. B Quantification of PGC number in stage 5 to 12 embryos. Numbers within bars indicate the percentage of embryos in each category. C Schematic drawing of an ovariole. The different germ and somatic cell types are indicated. oskar mRNA localization appears in pink. D, F, H, K Posterior-most follicle regions are magnified to focus on oskar mRNA anchoring zone (pink dotted rectangles). Yellow, orange, green, red and white stars indicate PCs, PC + 1, +2, +3 and +4 rows respectively. Arrowheads indicate the anchoring zone boundary on oocyte (pink) and FC (white) sides. D Control follicle (fruitless-Gal4/+) stained for F-Actin (gray, phalloidin), DNA (cyan, DAPI) and Staufen (fire filter). E Measure of the number of FCs around PCs facing Staufen signal. F Follicle expressing hopTUM under the control of E4-Gal4. G Anchoring zone size quantified as the number of FCs around PCs facing Staufen signal, and in diameter. H, K, K’ Sum z-projection of 5 consecutive 1 μm confocal sections of follicles expressing 10XSTAT92E-GFP, stained for DNA (gray, DAPI), GFP (royal filter) and, for (K,K’), Staufen (fire filter). JAK-STAT activity is presented in section view of the posterior pole, outlined in blue (H), and in 3D projections of GFP and DNA staining (H’,H”), showing the first FC row around PCs in orange (PC + 1) and the second in green (PC + 2). Quantifications of the number of GFP-positive (GFP + ) PFCs on section views (I, L) and of FCs around PCs on 3D projections of DNA staining (pole view, J). #: number. St stage, nc nurse cells, oo oocyte, fc follicle cells, bc border cells, sc stretch cells, cc centripetal cells. Scale: 30 µm except magnifications of (D–K’) 15 µm. Statistical tests: two-sided Fisher’s exact test for (B); two-sided Mann–Whitney for (E, G) # of FCs around PCs; two-sided unpaired t test for (G) Diameter and (I, L). Information about statistics and reproducibility is provided in Supplementary Tables 1–6. Source data are provided as a Source Data file.",
+ "caption_title": "Restricted JAK-STAT signaling activity to 20 PFCs during oogenesis defines PGC number in the future embryo.",
+ "abstract": "The number of embryonic primordial germ cells in Drosophila is determined by the quantity of germ plasm, whose assembly starts in the posterior region of the oocyte during oogenesis. Here, we report that extending JAK-STAT activity in the posterior somatic follicular epithelium leads to an excess of primordial germ cells in the future embryo. We show that JAK-STAT signaling is necessary for the differentiation of approximately 20 specialized follicle cells maintaining tight contact with the oocyte. These cells define, in the underlying posterior oocyte cortex, the anchoring of the germ cell determinant oskar mRNA. We reveal that the apical surface of these posterior anchoring cells extends long filopodia penetrating the oocyte. We identify two JAK-STAT targets in these cells that are each sufficient to extend the zone of contact with the oocyte, thereby leading to production of extra primordial germ cells. JAK-STAT signaling thus determines a fixed number of posterior anchoring cells required for anterior-posterior oocyte polarity and for the development of the future germline.",
+ "n_figs": 8,
+ "quote": "Restricted JAK-STAT signaling activity to 20 PFCs during oogenesis defines PGC number in the future embryo.",
+ "role": "headline-result",
+ "role2": null,
+ "role_confidence": 0.8,
+ "claim": "Extending a restricted signaling domain in supporting cells enlarges the adjacent anchoring zone and raises offspring cell counts, linking a fixed-size signaling region to a determinant's localization.",
+ "layout": "12 panels (A–L), embryo data top, ovariole schematic middle, stage-wise micrographs and plots below",
+ "tags": [
+  "signaling-gain-of-function",
+  "restricted-signaling-domain",
+  "determinant-anchoring-zone",
+  "germline-cell-number",
+  "perturbation-vs-control"
+ ],
+ "panel_mix": [
+  "micrograph/photo",
+  "quantitative plot",
+  "schematic"
+ ],
+ "style": [
+  "data-dense",
+  "colorful"
+ ],
+ "description": "A dense multi-panel figure. The top row shows grayscale embryo micrographs for control and gain-of-function conditions, each with a boxed magnification, next to a stacked bar chart of germ cell counts. A strip schematic of an ovariole in the middle labels the cell types across developmental stages, with the localized mRNA marked in pink. Below, confocal micrographs of control and perturbed follicles use magenta, cyan and white labels. Colored stars and arrowheads mark rows of cells and the boundary of the anchoring zone. Paired bar and dot plots quantify anchoring-zone size across stages. The lower rows show a signaling reporter in a rainbow heat-map colour scale, in section view and in 3D pole projections. Further plots count reporter-positive cells in control and perturbed follicles.",
+ "evidence": true,
+ "self_contained": true,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC10883949.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC10883949.webp",
+ "img": "cc-by"
+}

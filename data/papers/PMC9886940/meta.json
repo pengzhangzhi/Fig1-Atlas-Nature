@@ -1,0 +1,50 @@
+{
+ "id": "PMC9886940",
+ "pmcid": "PMC9886940",
+ "doi": "10.1038/s41467-023-36127-6",
+ "pmid": 36717581,
+ "title": "Gigahertz optoacoustic vibration in Sub-5 nm tip-supported nano-optomechanical metasurface",
+ "journal": "Nat Commun",
+ "year": 2023,
+ "citation": "Nat Commun. 2023 Jan 30;14:485. doi: 10.1038/s41467-023-36127-6",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-023-36127-6",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9886940/",
+ "caption": "a Concept image showing the vibrational response of the probe signal through optical excitation of the TSNOMS. b Concept image of the TSNOMS. c, d SEM image of the TSNOMS. e Measured reflection spectra of the TSNOMS (black lines) and reflection spectra simulated by the finite element method (red line). f The simulated electric field intensity distribution of the TSNOMS.",
+ "caption_title": "Structural and steady-state optical measurements and simulations.",
+ "abstract": "The gigahertz acoustic vibration of nano-optomechanical systems plays an indispensable role in all-optical manipulation of light, quantum control of mechanical modes, on-chip data processing, and optomechanical sensing. However, the high optical, thermal, and mechanical energy losses severely limit the development of nano-optomechanical metasurfaces. Here, we demonstrated a high-quality 5 GHz optoacoustic vibration and ultrafast optomechanical all-optical manipulation in a sub-5 nm tip-supported nano-optomechanical metasurface (TSNOMS). The physical rationale is that the design of the semi-suspended metasurface supported by nanotips of <5 nm enhances the optical energy input into the metasurface and closes the mechanical and thermal output loss channels, result in dramatically improvement of the optomechanical conversion efficiency and oscillation quality of the metasurface. The design strategy of a multichannel-loss-mitigating semi-suspended metasurface can be generalized to performance improvements of on-chip processed nano-optomechanical systems. Applications include all-optical operation of nanomechanical systems, reconfigurable nanophotonic devices, optomechanical sensing, and nonlinear and self-adaptive photonic functionalities.",
+ "n_figs": 5,
+ "quote": "Measured reflection spectra of the TSNOMS (black lines) and reflection spectra simulated by the finite element method (red line).",
+ "role": "concept-schematic",
+ "role2": "system-qualification",
+ "role_confidence": 0.55,
+ "claim": "A new structural design is introduced as a cartoon, then its fabricated form and optical response are checked against simulation to show it behaves as designed.",
+ "layout": "6 panels, two schematics left, two micrographs middle, spectrum and field maps right",
+ "tags": [
+  "nano-optomechanical-metasurface",
+  "structural-characterization",
+  "simulation-vs-experiment",
+  "pump-probe-concept",
+  "design-rationale"
+ ],
+ "panel_mix": [
+  "schematic",
+  "micrograph/photo",
+  "quantitative plot",
+  "map"
+ ],
+ "style": [
+  "colorful",
+  "data-dense",
+  "photo-real"
+ ],
+ "description": "Six panels. Panel a is a 3D render of a perforated gold sheet resting on sharp pillars. A purple pump beam and white probe beams hit the sheet, and the eye goes to this panel first. Panel b is a cross-section render of the same structure, with a gold layer on top and scalloped, tip-like supports below. Panels c and d are grayscale SEM images, a tilted side view and a large top-down view of the hole array. Each has a zoomed inset and a scale bar. Panel e plots reflectivity against wavelength. A black experimental curve and a red simulated curve are overlaid, with dashed vertical lines marking three resonances. Panel f has paired colour maps of the electric field, shown from the top and in cross-section at three wavelengths, with a blue-to-red scale.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC9886940.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC9886940.webp",
+ "img": "cc-by"
+}

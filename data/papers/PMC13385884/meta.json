@@ -1,0 +1,49 @@
+{
+ "id": "PMC13385884",
+ "pmcid": "PMC13385884",
+ "doi": "10.1038/s41467-026-75729-8",
+ "pmid": 42477355,
+ "title": "Statin-induced lipid carrier stress reveals a conserved vulnerability in β-lactam-resistant Gram-positive bacteria",
+ "journal": "Nat Commun",
+ "year": 2026,
+ "citation": "Nat Commun. 2026 Jul 20;17:6680. doi: 10.1038/s41467-026-75729-8",
+ "license": "cc-by",
+ "license_raw": "CC BY",
+ "license_statement": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not inc",
+ "url": "https://doi.org/10.1038/s41467-026-75729-8",
+ "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13385884/",
+ "caption": "a Schematic illustration of the MRSA response to β-lactams and statins. Under β-lactam exposure, functional membrane microdomain (FMM) integrity and PBP2a-mediated transpeptidation are preserved, enabling bacterial survival. In contrast, statin treatment (e.g., simvastatin [SIM] or zaragozic acid [ZA]) inhibits staphyloxanthin biosynthesis, resulting in FMM destabilization, impaired PBP2a function, and ultimately MRSA cell death. b Schematic workflow of the long-term evolution experiment (LTEE), showing all genetic backgrounds and conditions for each line up to 200 generations, followed by sequencing. c LTEE sequencing results showing the gdpP gene (655 aa) affected by single-nucleotide polymorphisms (SNPs) or frameshifts (fs), relative to the reference sequence, after 200 generations of WT (LAC) exposed to oxacillin (OXA), with or without ZA or SIM, and the crtQ::Tn mutant (4,4′-diaponeurosporenoate glycosyltransferase mutant, which inhibits staphyloxanthin formation, from the Nebraska Transposon Mutant Library). Detailed changes are provided in Supplementary Data 1. d Overview of the c-di-AMP synthesis and degradation pathway in S. aureus. The cyclase DacA synthesizes c-di-AMP from ATP. GdpP phosphodiesterase (marked in red) linearizes c-di-AMP into phosphoadenylyl adenosine (pApA), which is then cleaved to AMP by the phosphatase Pde2. e Disk diffusion assay results with 5 µg/disk OXA, illustrating differences in antibiotic susceptibility among the strains (scale bar: 10 mm). f Growth curves of the gdpP mutant strain treated with or without 25 µM statins in the presence of 16 µg/mL of OXA (top). Data are mean ± standard deviation from n = 3 independent biological replicates. Disk diffusion assay of OXA (5 µg/disk) and statins (25 nmol/disk) using the gdpP mutant strain (scale bar: 10 mm) (bottom). a and b were created in BioRender: https://BioRender.com/v8m4cbb and https://BioRender.com/ttsmp1i. Source data are provided as a Source Data file.",
+ "caption_title": "Statins modulate β-lactam susceptibility and evolutionary dynamics in S. aureus via functional membrane microdomains (FMM) stability, c-di-AMP signaling, and gdpP-mediated mechanisms.",
+ "abstract": "Methicillin-resistant Staphylococcus aureus resists β-lactam antibiotics through the allosteric transpeptidase penicillin-binding protein 2a, which operates within staphyloxanthin-rich membrane microdomains. Statins restore susceptibility by disrupting these microdomains and impairing penicillin-binding protein 2a oligomerization, but the mechanisms enabling resistance to this resensitization remain unclear. Here we show, using evolution experiments in strains lacking a functional staphyloxanthin pathway, that mutations in gdpP, a regulator of cyclic di-adenosine monophosphate signaling, are the predominant route for restoring oxacillin resistance during membrane microdomain disruption. This adaptation is blocked by simvastatin, revealing a synthetic lethal interaction. Mechanistically, simvastatin inhibits the mevalonate pathway, depleting the essential lipid carrier undecaprenyl phosphate and exacerbating peptidoglycan precursor imbalance, an effect phenocopied by lipid carrier–targeting antibiotics such as bacitracin. Although compensatory mutations can restore resistance, they impose a fitness cost in vivo. Importantly, this vulnerability extends to Streptococcus pneumoniae, revealing a conserved strategy to overcome β-lactam resistance in Gram-positive pathogens.",
+ "n_figs": 8,
+ "quote": "statin treatment (e.g., simvastatin [SIM] or zaragozic acid [ZA]) inhibits staphyloxanthin biosynthesis, resulting in FMM destabilization, impaired PBP2a function",
+ "role": "concept-schematic",
+ "role2": "headline-result",
+ "role_confidence": 0.55,
+ "claim": "A drug that destabilizes a membrane-based resistance mechanism is tested by experimental evolution, which finds one regulatory gene as the escape route, and the drug blocks that escape.",
+ "layout": "6 panels in two rows; schematics left, evolution workflow top-right, assays bottom-right",
+ "tags": [
+  "antibiotic-resensitization",
+  "experimental-evolution",
+  "resistance-escape-mutation",
+  "synthetic-lethality",
+  "mechanism-schematic"
+ ],
+ "panel_mix": [
+  "schematic",
+  "sequence/alignment",
+  "micrograph/photo",
+  "quantitative plot"
+ ],
+ "style": [
+  "colorful",
+  "icon-heavy"
+ ],
+ "description": "Six panels. Panel a is a cartoon of a bacterial membrane. Inhibitors (simvastatin, zaragozic acid) block the staphyloxanthin pathway that feeds a membrane microdomain holding the resistance enzyme PBP2a and the scaffold protein flotillin. Panel b shows flasks in four parallel serial-passage lanes. Each lane has a 1% transfer every 24 h, about 200 generations, an increasing antibiotic gradient, and genome sequencing. Panel c is a bar-style map of the gdpP gene with arrowheads marking mutations per condition, above a domain diagram. Panel d is a vertical enzymatic pathway from ATP to AMP with the gdpP step in red. Panel e shows grey disk-diffusion photos with different inhibition zones. Panel f has growth curves with error bars and three small disk photos. The eye goes first to the membrane cartoon, then to the flask workflow.",
+ "evidence": true,
+ "self_contained": false,
+ "annotated_by": "sonnet",
+ "image_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/images/PMC13385884.jpg",
+ "thumb_url": "https://huggingface.co/datasets/fredzzp/fig1-atlas-nature/resolve/main/thumbs/PMC13385884.webp",
+ "img": "cc-by"
+}
